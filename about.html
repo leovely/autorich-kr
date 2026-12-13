@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사이트 소개 | AutoRich</title>
+<meta name="description" content="AutoRich(오토리치)는 1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 사이트입니다. 만든 이유와 계산 원칙, 운영 방식을 소개합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/about">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="사이트 소개 | AutoRich">
+<meta property="og:description" content="AutoRich(오토리치)는 1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 사이트입니다. 만든 이유와 계산 원칙, 운영 방식을 소개합니다.">
+<meta property="og:url" content="https://autorich.kr/about">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="사이트 소개 | AutoRich">
+<meta name="twitter:description" content="AutoRich(오토리치)는 1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 사이트입니다. 만든 이유와 계산 원칙, 운영 방식을 소개합니다.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "사이트 소개", "url": "https://autorich.kr/about", "inLanguage": "ko-KR"}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+  <div class="breadcrumb"><a href="/">홈</a> › 소개</div>
+  <h1>AutoRich 소개</h1>
+  <p class="lead muted">1인 셀러와 크리에이터가 "얼마 남는지"를 30초 안에 확인할 수 있게 만든 무료 계산기 사이트입니다.</p>
+
+  <div class="prose" style="margin-top:24px">
+    <h2 class="mt-0">왜 만들었나</h2>
+    <p>혼자 물건을 팔고 콘텐츠를 만드는 사람은 영업·재고·촬영·편집·정산·세금을 모두 혼자 합니다. 그런데 정작 "이 가격에 팔면 남는가"를 계산하는 일은 뒤로 밀립니다. 판매가를 정할 때는 경쟁 상품 가격만 보고, 정산이 끝난 뒤에야 수수료와 배송비를 확인합니다. 그때는 이미 손해를 본 뒤입니다.</p>
+    <p>AutoRich는 그 계산을 미리, 쉽게, 공짜로 할 수 있게 만들었습니다. 복잡한 회원가입이나 엑셀 양식 없이, 필요한 숫자만 넣으면 결과가 나옵니다.</p>
+
+    <h2>무엇을 제공하나</h2>
+    <ul>
+      <li><b>마진·수수료 계산기</b> — 판매가·매입가·수수료·배송비·광고비로 순수익과 손익분기 판매가 계산</li>
+      <li><b>100바이트 상품명 검사기</b> — 바이트·글자수·중복 단어·키워드 위치 점검</li>
+      <li><b>숏폼 수익 시뮬레이터</b> — 조회수·RPM·협찬비로 월 수익 계산</li>
+      <li><b>해외 플랫폼 실수령 계산기</b> — Etsy·Gumroad·KDP 달러 수익의 원화 실수령액</li>
+      <li><b>3.3%·부가세 실수령 계산기</b> — 프리랜서 계약금액의 실제 입금액</li>
+      <li><b>실무 가이드</b> — 계산식 뒤에 있는 구조를 설명하는 글</li>
+    </ul>
+
+    <h2>계산 원칙</h2>
+    <p>모든 계산은 방문자의 브라우저 안에서 자바스크립트로 실행됩니다. 판매가, 원가, 계약금액 같은 값을 서버로 보내거나 저장하지 않습니다. 회원가입도, 로그인도, 개인정보 입력도 없습니다. 페이지를 닫으면 입력값은 사라집니다.</p>
+    <p>계산식은 국내 마켓의 정산 구조와 해외 플랫폼의 공개된 수수료 정책을 기준으로 만들었습니다. 다만 요율·세율·환율은 계약과 시점에 따라 달라지므로, 각 계산기의 기본값은 <b>예시</b>이며 직접 수정할 수 있게 했습니다. 실제 판매자센터 정산서나 계약서에 적힌 숫자를 넣을 때 가장 정확해집니다.</p>
+
+    <h2>이 사이트가 하지 않는 것</h2>
+    <ul>
+      <li>세무·법률·투자 자문을 제공하지 않습니다. 계산 결과는 참고용이며 신고 자료가 아닙니다.</li>
+      <li>특정 상품이나 플랫폼을 추천해 판매를 유도하지 않습니다.</li>
+      <li>방문자의 개인정보를 수집하거나 판매하지 않습니다.</li>
+    </ul>
+
+    <h2>운영</h2>
+    <p>AutoRich는 개인이 운영하는 무료 정보 사이트입니다. 운영 비용은 광고로 충당하며, 광고 수익은 사이트 유지와 계산기 개선에 사용됩니다. 오류 제보나 개선 제안은 언제든 환영합니다.</p>
+    <p>문의: <a href="mailto:shinhye7425@gmail.com">shinhye7425@gmail.com</a></p>
+    <p class="small muted">시행일: 2026년 12월 14일</p>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="mailto:shinhye7425@gmail.com">shinhye7425@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+        <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+        <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+        <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+        <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+        <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+        <li><a href="/guide/margin-basics">마진 계산 5단계: 수수료·배송비·광고비까지 넣는 법</a></li>
+        <li><a href="/guide/product-name-100byte">100바이트 상품명 작성법: 노출과 클릭을 동시에</a></li>
+        <li><a href="/guide/shortform-income">숏폼 수익 구조: RPM·CPM·협찬 단가 이해하기</a></li>
+        <li><a href="/about">사이트 소개</a></li>
+        <li><a href="/contact">문의하기</a></li>
+        <li><a href="/terms">이용약관</a></li>
+        <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수익·세금은 계약과 정책에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/common.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>해외 플랫폼 실수령 계산기 — Etsy·Gumroad·KDP 원화 환산 | AutoRich</title>
+<meta name="description" content="Etsy·Gumroad·아마존 KDP의 달러 판매가에서 플랫폼 수수료, 결제 수수료, 정산 수수료, 환율을 반영해 실제 원화 실수령액을 계산합니다. 무료.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/global-payout-calculator">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="해외 플랫폼 실수령 계산기 — Etsy·Gumroad·KDP 원화 환산 | AutoRich">
+<meta property="og:description" content="Etsy·Gumroad·아마존 KDP의 달러 판매가에서 플랫폼 수수료, 결제 수수료, 정산 수수료, 환율을 반영해 실제 원화 실수령액을 계산합니다. 무료.">
+<meta property="og:url" content="https://autorich.kr/global-payout-calculator">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="해외 플랫폼 실수령 계산기 — Etsy·Gumroad·KDP 원화 환산 | AutoRich">
+<meta name="twitter:description" content="Etsy·Gumroad·아마존 KDP의 달러 판매가에서 플랫폼 수수료, 결제 수수료, 정산 수수료, 환율을 반영해 실제 원화 실수령액을 계산합니다. 무료.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "해외 플랫폼 실수령 계산기 — Etsy·Gumroad·KDP 원화 환산", "url": "https://autorich.kr/global-payout-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "browserRequirements": "자바스크립트가 켜진 최신 웹 브라우저", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "inLanguage": "ko-KR", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › 해외 플랫폼 실수령 계산기</div>
+  <h1>해외 달러 플랫폼 실수령 계산기</h1>
+  <p class="lead muted" style="max-width:720px">$9.99에 팔면 정말 만 원이 남을까요? 플랫폼 수수료·결제 수수료·정산 수수료·환율을 차례로 빼고 <b>통장에 들어오는 원화</b>를 계산합니다.</p>
+
+  <div class="calc">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">판매 조건 입력</h2>
+
+      <div class="field">
+        <label for="platform">플랫폼</label>
+        <select id="platform">
+          <option value="etsy" selected>Etsy</option>
+          <option value="gumroad">Gumroad</option>
+          <option value="kdp70">Amazon KDP (70% 로열티)</option>
+          <option value="kdp35">Amazon KDP (35% 로열티)</option>
+          <option value="payhip">Payhip</option>
+          <option value="own">자사몰 (PayPal / Stripe)</option>
+        </select>
+        <span class="hint" id="platformNote">플랫폼을 고르면 일반적인 수수료 기본값이 채워집니다. 실제 요율은 정산서에서 확인하세요.</span>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="price">판매가</label>
+          <div class="input-row"><input type="number" id="price" value="9.99" min="0" step="0.01" inputmode="decimal"><span class="unit">USD</span></div>
+        </div>
+        <div class="field">
+          <label for="qty">월 판매 건수</label>
+          <div class="input-row"><input type="number" id="qty" value="30" min="0" step="1" inputmode="numeric"><span class="unit">건</span></div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="feePct">플랫폼 수수료</label>
+          <div class="input-row"><input type="number" id="feePct" value="6.5" min="0" max="100" step="0.1" inputmode="decimal"><span class="unit">%</span></div>
+        </div>
+        <div class="field">
+          <label for="extraPct">광고·프로모션 수수료</label>
+          <div class="input-row"><input type="number" id="extraPct" value="0" min="0" max="100" step="0.1" inputmode="decimal"><span class="unit">%</span></div>
+          <span class="hint">Etsy 오프사이트 광고는 15%</span>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="payPct">결제 수수료</label>
+          <div class="input-row"><input type="number" id="payPct" value="3" min="0" max="100" step="0.1" inputmode="decimal"><span class="unit">%</span></div>
+        </div>
+        <div class="field">
+          <label for="payFixed">결제 고정 수수료</label>
+          <div class="input-row"><input type="number" id="payFixed" value="0.25" min="0" step="0.01" inputmode="decimal"><span class="unit">USD</span></div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="payoutPct">정산·송금 수수료</label>
+          <div class="input-row"><input type="number" id="payoutPct" value="2" min="0" max="100" step="0.1" inputmode="decimal"><span class="unit">%</span></div>
+          <span class="hint">PayPal·Payoneer 수취·출금</span>
+        </div>
+        <div class="field">
+          <label for="payoutFixed">정산 고정 수수료</label>
+          <div class="input-row"><input type="number" id="payoutFixed" value="0" min="0" step="0.01" inputmode="decimal"><span class="unit">USD</span></div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="fx">적용 환율</label>
+          <div class="input-row"><input type="number" id="fx" value="1325" min="0" step="1" inputmode="numeric"><span class="unit">원/USD</span></div>
+          <span class="hint">2026-12-13 기준 참고 환율. 실제 정산 환율은 은행·정산일 기준으로 다릅니다.</span>
+        </div>
+        <div class="field">
+          <label for="costUSD">건당 원가(선택)</label>
+          <div class="input-row"><input type="number" id="costUSD" value="0" min="0" step="0.01" inputmode="decimal"><span class="unit">USD</span></div>
+          <span class="hint">제작비·광고비를 건당으로 환산해 넣어 보세요</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="result-hero" id="rHero">
+        <div class="k">건당 실수령 <span class="badge ok" id="rJudge">보통</span></div>
+        <div class="v" id="rNetKrw">—</div>
+        <div class="sub"><span id="rNet">—</span> · 실수령률 <b id="rRate">—</b></div>
+      </div>
+
+      <div class="rows">
+        <div class="row"><span class="k">판매가</span><span class="v" id="rGross">—</span></div>
+        <div class="row"><span class="k">플랫폼 수수료</span><span class="v" id="rFee">—</span></div>
+        <div class="row"><span class="k">결제 수수료</span><span class="v" id="rPay">—</span></div>
+        <div class="row"><span class="k">광고·프로모션</span><span class="v" id="rExtra">—</span></div>
+        <div class="row"><span class="k">정산·송금 수수료</span><span class="v" id="rPayout">—</span></div>
+        <div class="row total"><span class="k">건당 순수익</span><span class="v" id="rCostNet">—</span></div>
+      </div>
+
+      <h3 style="font-size:1rem;margin-top:20px">월·연 예상</h3>
+      <div class="rows">
+        <div class="row"><span class="k">월 순수익</span><span class="v" id="rMonth">—</span></div>
+        <div class="row"><span class="k">월 순수익(원화)</span><span class="v" id="rMonthKrw">—</span></div>
+        <div class="row"><span class="k">연 순수익(원화)</span><span class="v" id="rYearKrw">—</span></div>
+        <div class="row"><span class="k">적용 환율</span><span class="v" id="rFx">—</span></div>
+      </div>
+
+      <div class="btns">
+        <button type="button" class="btn" id="copyResult">결과 복사</button>
+        <a class="btn ghost" href="#guide">수수료 구조 읽기</a>
+      </div>
+      <p class="note" style="margin-top:14px">세금(부가세·소득세)과 리스팅 비용은 제외된 계산입니다. 실제 정산서에는 국가별 세금과 환전 수수료가 추가로 반영될 수 있습니다.</p>
+    </div>
+  </div>
+
+  <div class="prose" id="guide" style="margin-top:36px">
+    <h2 class="mt-0">달러 판매가가 원화로 줄어드는 과정</h2>
+    <p>해외 플랫폼에서 $9.99에 팔았다고 해서 9.99달러가 내 통장에 원화로 바뀌어 들어오지 않습니다. 대략 다섯 단계에서 돈이 빠집니다.</p>
+    <ol>
+      <li><b>플랫폼 수수료</b>: Etsy는 거래 수수료 6.5%, Gumroad는 판매액의 10%, KDP는 로열티율(35% 또는 70%)로 정산됩니다.</li>
+      <li><b>결제 수수료</b>: 카드·페이팔로 결제될 때 붙는 비율과 고정 수수료($0.25~$0.30)입니다.</li>
+      <li><b>광고·프로모션</b>: Etsy 오프사이트 광고는 판매액의 15%, 플랫폼 프로모션에 참여하면 추가로 붙습니다.</li>
+      <li><b>정산·송금 수수료</b>: PayPal·Payoneer로 받을 때 수취 수수료와 출금 수수료가 붙습니다.</li>
+      <li><b>환율</b>: 정산 시점의 환율과 실제 적용 환율(스프레드 포함)이 다릅니다.</li>
+    </ol>
+    <p>$9.99 상품을 Etsy에서 팔면 플랫폼 6.5%와 결제 3%+$0.25, 정산 2%를 거치며 대략 $8.6 수준이 남습니다. 여기서 환율 1,325원을 적용하면 약 11,400원입니다. 만 원이 조금 넘는다고 생각했다면 실제로는 조금 더 남고, "달러 10불이니까 13,000원"이라고 생각했다면 수수료만 1,500원 이상 나간 셈입니다.</p>
+
+    <h3>KDP 로열티는 왜 70%와 35%로 나뉘나</h3>
+    <p>아마존 KDP 전자책은 가격대와 지역에 따라 로열티율이 달라집니다. 70% 로열티는 보통 $2.99~$9.99 가격대에서 적용되고, 그 외 가격이나 일부 지역에서는 35%가 적용됩니다. 70%를 선택하면 파일 용량에 비례한 전송 비용(delivery cost)이 추가로 빠집니다. 그림이 많은 책은 파일이 커서 전송 비용이 커지므로, 35%와 70%를 계산기에서 각각 넣어 비교해 보는 것이 좋습니다.</p>
+
+    <h3>Gumroad 10%는 단순해 보이지만</h3>
+    <p>Gumroad는 판매액의 10%를 수수료로 가져가는 구조로 알려져 있습니다. 카드 수수료가 별도로 붙지 않는 대신, 정산받을 때 PayPal·은행 송금 수수료가 붙습니다. 또한 국가에 따라 세금(예: EU VAT)이 구매자에게 부과되어 정산 금액이 달라질 수 있습니다.</p>
+
+    <h2>환율을 다루는 방법</h2>
+    <p>환율은 하루에도 몇 원씩 움직입니다. 원화 수익을 예측할 때는 <b>보수적인 환율</b>을 넣으세요. 실제 정산일 환율이 내가 넣은 값보다 낮아지면 계획이 틀어지기 때문입니다. 계산기에 기본으로 들어 있는 1,325원은 2026-12-13 기준 참고값이며, 정산일이 다가오면 실제 환율로 바꿔 보는 편이 정확합니다.</p>
+    <table>
+      <tr><th>항목</th><th>Etsy 예시</th><th>Gumroad 예시</th></tr>
+      <tr><td>판매가</td><td>$9.99</td><td>$9.99</td></tr>
+      <tr><td>플랫폼 수수료</td><td>6.5%</td><td>10%</td></tr>
+      <tr><td>결제 수수료</td><td>3% + $0.25</td><td>포함</td></tr>
+      <tr><td>실수령(대략)</td><td>$8.6</td><td>$8.9</td></tr>
+    </table>
+    <p class="small muted">위 금액은 이해를 돕기 위한 예시이며, 국가별 결제 수수료·세금·정산 수수료에 따라 달라집니다.</p>
+
+    <h2>한국 셀러가 자주 놓치는 것</h2>
+    <ul>
+      <li><b>부가세</b>: 사업자라면 해외 플랫폼 매출도 과세 대상이 될 수 있습니다. 계산기의 결과는 세전 금액입니다.</li>
+      <li><b>외화 수취 수수료</b>: PayPal은 수취 시 환전 수수료가 붙고, Payoneer는 출금 수수료가 붙습니다.</li>
+      <li><b>정산 주기</b>: Etsy는 일정 금액 이상이 쌓여야 정산되고, KDP는 판매월 이후 약 60일 뒤에 지급됩니다. 현금 흐름을 계획할 때 이 시차를 넣어야 합니다.</li>
+      <li><b>환율 변동</b>: 달러로 받고 원화로 바꾸는 사이 환율이 떨어지면 수익이 줄어듭니다.</li>
+    </ul>
+
+    <h2>가격을 올릴까, 수량을 늘릴까</h2>
+    <p>수수료율이 고정이라면 판매가를 올릴수록 건당 순수익이 커집니다. 반대로 판매가를 낮추면 수수료 비중이 커져 실수령률이 떨어집니다. 디지털 상품은 원가가 거의 없으므로, <b>가격을 조금 올려 건수를 유지하는 쪽</b>이 수익에 유리한 경우가 많습니다. 계산기에서 판매가만 바꿔 실수령률이 어떻게 변하는지 확인해 보세요.</p>
+  </div>
+
+  <div class="prose" style="margin-top:22px">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>수수료율은 어디서 확인하나요?</summary>
+        <p>각 플랫폼의 판매자 도움말과 정산서에서 확인할 수 있습니다. Etsy는 Shop Manager → Finances, Gumroad는 Payouts, KDP는 Reports에서 실제 정산 내역을 볼 수 있습니다. 계산기의 기본값은 일반적인 예시이며, 계정·국가·카테고리에 따라 달라집니다.</p>
+      </details>
+      <details>
+        <summary>환율은 어느 값을 넣어야 하나요?</summary>
+        <p>정산이 예상되는 시점의 환율을 넣으세요. 정확히 모르면 최근 한 달 평균이나 보수적인 낮은 값을 넣는 편이 안전합니다. 실제 적용 환율은 정산기관의 환전 수수료가 반영되어 시장 환율보다 조금 낮습니다.</p>
+      </details>
+      <details>
+        <summary>세금도 계산되나요?</summary>
+        <p>아니요. 이 계산기는 플랫폼·결제·정산 수수료와 환율만 반영합니다. 부가세와 소득세는 별도로 계산해야 하며, <a href="/freelancer-tax-calculator">3.3%·부가세 계산기</a>를 참고하세요.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="section" style="padding-left:0;padding-right:0">
+    <h2>함께 쓰면 좋은 계산기</h2>
+    <div class="grid">
+      <a class="card tool-card" href="/freelancer-tax-calculator">
+        <h3>3.3%·부가세 실수령 계산기</h3>
+        <p>해외 수익의 세금까지 정리하려면.</p>
+        <span class="go">계산하기 →</span>
+      </a>
+      <a class="card tool-card" href="/guide/global-payout">
+        <h3>해외 정산 가이드</h3>
+        <p>수수료·환율·세금 3중 계산을 정리한 글.</p>
+        <span class="go">읽기 →</span>
+      </a>
+      <a class="card tool-card" href="/margin-calculator">
+        <h3>마진·수수료 계산기</h3>
+        <p>국내 마켓 판매가와 비교해 보세요.</p>
+        <span class="go">계산하기 →</span>
+      </a>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="mailto:shinhye7425@gmail.com">shinhye7425@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+        <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+        <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+        <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+        <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+        <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+        <li><a href="/guide/margin-basics">마진 계산 5단계: 수수료·배송비·광고비까지 넣는 법</a></li>
+        <li><a href="/guide/product-name-100byte">100바이트 상품명 작성법: 노출과 클릭을 동시에</a></li>
+        <li><a href="/guide/shortform-income">숏폼 수익 구조: RPM·CPM·협찬 단가 이해하기</a></li>
+        <li><a href="/about">사이트 소개</a></li>
+        <li><a href="/contact">문의하기</a></li>
+        <li><a href="/terms">이용약관</a></li>
+        <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수익·세금은 계약과 정책에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/common.js"></script>
+<script src="/js/payout.js"></script>
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오픈마켓 마진·수수료 계산기 — 스마트스토어·쿠팡 순수익 | AutoRich</title>
+<meta name="description" content="판매가, 매입가, 마켓 수수료, 배송비, 광고비를 넣으면 순수익·마진율·손익분기 판매가를 바로 계산합니다. 스마트스토어·쿠팡·11번가·토스쇼핑 셀러용 무료 계산기.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/margin-calculator">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="오픈마켓 마진·수수료 계산기 — 스마트스토어·쿠팡 순수익 | AutoRich">
+<meta property="og:description" content="판매가, 매입가, 마켓 수수료, 배송비, 광고비를 넣으면 순수익·마진율·손익분기 판매가를 바로 계산합니다. 스마트스토어·쿠팡·11번가·토스쇼핑 셀러용 무료 계산기.">
+<meta property="og:url" content="https://autorich.kr/margin-calculator">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="오픈마켓 마진·수수료 계산기 — 스마트스토어·쿠팡 순수익 | AutoRich">
+<meta name="twitter:description" content="판매가, 매입가, 마켓 수수료, 배송비, 광고비를 넣으면 순수익·마진율·손익분기 판매가를 바로 계산합니다. 스마트스토어·쿠팡·11번가·토스쇼핑 셀러용 무료 계산기.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "오픈마켓 마진·수수료 계산기 — 스마트스토어·쿠팡 순수익", "url": "https://autorich.kr/margin-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "browserRequirements": "자바스크립트가 켜진 최신 웹 브라우저", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "inLanguage": "ko-KR", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › 마진·수수료 계산기</div>
+  <h1>오픈마켓 마진·수수료 계산기</h1>
+  <p class="lead muted" style="max-width:720px">판매가에서 마켓 수수료, 매입 원가, 배송비, 광고비를 모두 빼고 <b>실제로 남는 돈</b>을 계산합니다. 손익분기 판매가와 목표 마진별 권장 판매가도 함께 보여줍니다.</p>
+
+  <div class="calc">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">가격과 비용 입력</h2>
+
+      <div class="field">
+        <label for="price">판매가 <span class="hint">고객이 보는 가격</span></label>
+        <div class="input-row"><input type="number" id="price" value="29900" min="0" step="100" inputmode="numeric"><span class="unit">원</span></div>
+      </div>
+
+      <div class="field">
+        <label for="cost">매입가 · 도매가</label>
+        <div class="input-row"><input type="number" id="cost" value="12000" min="0" step="100" inputmode="numeric"><span class="unit">원</span></div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="shipIn">고객 부담 배송비</label>
+          <div class="input-row"><input type="number" id="shipIn" value="0" min="0" step="500" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="shipOut">실제 배송 원가</label>
+          <div class="input-row"><input type="number" id="shipOut" value="3000" min="0" step="100" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="fee">마켓 수수료율 <span class="hint">매출연동 + 결제 수수료를 합친 값</span></label>
+        <div class="seg" id="feePresets" style="margin-bottom:8px">
+          <button type="button" data-rate="5">스마트스토어 예시 5%</button>
+          <button type="button" data-rate="10.8">쿠팡 예시 10.8%</button>
+          <button type="button" data-rate="11">11번가 예시 11%</button>
+          <button type="button" data-rate="9">지마켓·옥션 예시 9%</button>
+          <button type="button" data-rate="5.5">토스쇼핑 예시 5.5%</button>
+          <button type="button" data-rate="3.3">자사몰 PG 3.3%</button>
+        </div>
+        <div class="input-row"><input type="number" id="fee" value="5" min="0" max="99" step="0.1" inputmode="decimal"><span class="unit">%</span></div>
+        <span class="hint">예시 요율입니다. 실제 요율은 카테고리·계약·결제수단에 따라 다르니 판매자센터 정산 내역을 확인하세요.</span>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="ad">건당 광고비</label>
+          <div class="input-row"><input type="number" id="ad" value="0" min="0" step="100" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">하루 광고비 ÷ 하루 판매량</span>
+        </div>
+        <div class="field">
+          <label for="etc">포장·기타 비용</label>
+          <div class="input-row"><input type="number" id="etc" value="500" min="0" step="100" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="vat">부가세 처리</label>
+          <select id="vat">
+            <option value="include" selected>일반과세 (판매가에 부가세 포함)</option>
+            <option value="exclude">일반과세 (부가세 별도 청구)</option>
+            <option value="none">면세 · 간이과세</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="qty">월 판매 수량</label>
+          <div class="input-row"><input type="number" id="qty" value="100" min="0" step="10" inputmode="numeric"><span class="unit">건</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="resultPanel">
+      <div class="result-hero" id="rProfitCard">
+        <div class="k">건당 순수익 <span class="badge ok" id="rJudge">수익 발생</span></div>
+        <div class="v" id="rProfit">—</div>
+        <div class="sub">마진율 <b id="rMargin">—</b> (공급가액 기준) · 결제액 대비 <b id="rMarginPaid">—</b></div>
+      </div>
+
+      <div class="rows">
+        <div class="row"><span class="k">고객 결제액</span><span class="v" id="rPaid">—</span></div>
+        <div class="row"><span class="k">내 매출(공급가액)</span><span class="v" id="rNet">—</span></div>
+        <div class="row"><span class="k">부가세 예수금</span><span class="v" id="rVat">—</span></div>
+        <div class="row"><span class="k">마켓 수수료</span><span class="v" id="rFee">—</span></div>
+        <div class="row"><span class="k">매입 원가(부가세 공제 후)</span><span class="v" id="rCost">—</span></div>
+        <div class="row"><span class="k">배송 원가</span><span class="v" id="rShip">—</span></div>
+        <div class="row"><span class="k">광고비 + 기타</span><span class="v" id="rAd">—</span></div>
+        <div class="row total"><span class="k">건당 순수익</span><span class="v" id="rProfit2">—</span></div>
+      </div>
+
+      <h3 style="font-size:1rem;margin-top:20px">가격 결정에 쓰는 숫자</h3>
+      <div class="rows">
+        <div class="row"><span class="k">손익분기 판매가</span><span class="v" id="rBep">—</span></div>
+        <div class="row"><span class="k">마진 10% 판매가</span><span class="v" id="rP10">—</span></div>
+        <div class="row"><span class="k">마진 20% 판매가</span><span class="v" id="rP20">—</span></div>
+        <div class="row"><span class="k">마진 30% 판매가</span><span class="v" id="rP30">—</span></div>
+      </div>
+      <p class="note" id="rBepHint" style="margin-top:12px">이 가격 아래로 팔면 손해입니다.</p>
+
+      <h3 style="font-size:1rem;margin-top:20px">월 예상</h3>
+      <div class="rows">
+        <div class="row"><span class="k">월 판매량</span><span class="v" id="rQty">—</span></div>
+        <div class="row"><span class="k">월 순수익</span><span class="v" id="rMonth">—</span></div>
+        <div class="row"><span class="k">연 순수익</span><span class="v" id="rYear">—</span></div>
+      </div>
+      <div class="btns">
+        <button type="button" class="btn" id="copyResult">결과 복사</button>
+        <a class="btn ghost" href="#guide">계산 원리 보기</a>
+      </div>
+      <p class="note" style="margin-top:14px">광고 수익이나 적립금, 쿠폰 부담금은 포함되지 않은 단순 모델입니다. 쿠폰을 내가 부담하면 그만큼 순수익이 줄어듭니다.</p>
+    </div>
+  </div>
+
+  <div class="prose" id="guide" style="margin-top:36px">
+    <h2 class="mt-0">마진 계산, 무엇을 빼야 정확할까</h2>
+    <p>마진이 틀리는 이유는 대부분 계산 실력이 아니라 <b>빠뜨린 항목</b>입니다. 판매가에서 매입가만 빼고 "이만큼 남는다"고 생각했다가, 정산일이 되면 예상보다 적은 돈이 들어옵니다. 아래 다섯 가지를 순서대로 빼면 실제 정산과 거의 같은 숫자가 나옵니다.</p>
+
+    <h3>1) 마켓 수수료 — 매출연동 수수료와 결제 수수료를 나눠 보기</h3>
+    <p>국내 오픈마켓 수수료는 보통 두 덩어리입니다. 하나는 판매가 연동 수수료(주문관리·매출연동 수수료), 다른 하나는 카드 결제가 일어날 때 붙는 결제 수수료입니다. 스마트스토어는 매출연동 수수료와 결제 수수료가 각각 부과되고, 쿠팡·11번가는 카테고리별 판매 수수료율이 적용됩니다. 이 계산기는 두 가지를 합친 값을 "마켓 수수료율" 한 칸에 넣도록 만들었습니다.</p>
+    <p>정확한 요율은 추정하지 말고 <b>판매자센터의 정산 내역</b>에서 확인하세요. 최근 정산서에서 "판매금액"과 "수수료"를 보고 <code>수수료 ÷ 판매금액</code>을 계산하면 내 카테고리의 실제 요율이 나옵니다. 프로모션 기간에는 요율이 달라질 수 있으니 두세 건을 평균 내는 편이 안전합니다.</p>
+
+    <h3>2) 매입 원가 — 부가세를 빼고 보기</h3>
+    <p>도매가 12,000원(부가세 포함)이라면, 일반과세 사업자의 실제 원가는 10,909원입니다. 매입할 때 낸 부가세는 매출 부가세에서 빼기 때문입니다. 이 계산기는 "일반과세"를 선택하면 매입가를 1.1로 나눈 금액을 원가로 잡습니다. 반대로 면세·간이과세라면 매입 부가세를 돌려받지 못하므로 매입가 전체가 원가가 됩니다.</p>
+
+    <h3>3) 배송비 — 고객 부담분과 실제 원가는 다르다</h3>
+    <p>고객이 3,000원을 내고 내가 택배사에 3,000원을 내면 배송은 본전입니다. 하지만 무료배송 이벤트를 하면 고객 부담은 0원, 실제 원가는 3,000원이 되어 건당 3,000원이 그대로 사라집니다. 계산기에서 "고객 부담 배송비"와 "실제 배송 원가"를 따로 받는 이유입니다. 포장재·완충재·송장 출력 비용은 "포장·기타 비용"에 넣으세요.</p>
+
+    <h3>4) 광고비 — 건당으로 환산해야 보인다</h3>
+    <p>광고비는 하루 몇만 원처럼 뭉텅이로 나가서 감각이 흐려집니다. 판단 기준은 <b>건당 광고비</b>입니다. 하루 광고비 50,000원에 판매 10건이면 건당 5,000원입니다. 순수익이 3,000원인 상품에 건당 5,000원 광고를 붙이면 팔수록 손해입니다. 광고를 켜기 전에 이 칸을 먼저 채워 보세요.</p>
+
+    <h3>5) 반품·교환·불량 비용 — 보이지 않는 원가</h3>
+    <p>반품률 5%라면 100건 팔 때 5건은 왕복 배송비와 검수 비용을 내야 합니다. 이 계산기에는 별도 칸이 없으니 "포장·기타 비용"에 건당 평균 반품 비용을 얹어 두는 것이 현실적입니다. 예를 들어 반품 1건에 6,000원이 들고 반품률이 5%라면 건당 300원을 더 넣으면 됩니다.</p>
+
+    <h2>손익분기 판매가와 목표 마진 판매가</h2>
+    <p>손익분기 판매가는 순수익이 0원이 되는 가격입니다. 이보다 싸게 팔면 무조건 손해이고, 여기서 얼마를 더 얹느냐가 내 몫입니다. 계산기는 다음 식으로 구합니다.</p>
+    <blockquote><p>판매가 = (매입 원가 + 배송 원가 + 광고비 + 기타) ÷ (1 − 수수료율 − 부가세율)</p></blockquote>
+    <p>예를 들어 매입 원가 10,909원, 배송 원가 3,000원, 기타 500원, 수수료율 5%, 판매가에 부가세 포함(11%)이라면 필요한 판매가는 약 16,770원입니다. 여기에 마진 20%를 얹으려면 약 21,300원이 됩니다. 감으로 29,900원을 정했다면 실제로는 40% 가까운 마진이 남고 있었다는 뜻이고, 17,000원으로 정했다면 마진이 거의 없었다는 뜻입니다.</p>
+    <table>
+      <tr><th>판매가</th><th>수수료 5%</th><th>매입+배송+기타</th><th>순수익</th><th>마진율</th></tr>
+      <tr><td>17,500원</td><td>875원</td><td>14,409원</td><td>약 625원</td><td>약 4%</td></tr>
+      <tr><td>21,900원</td><td>1,095원</td><td>14,409원</td><td>약 4,320원</td><td>약 22%</td></tr>
+      <tr><td>29,900원</td><td>1,495원</td><td>14,409원</td><td>약 9,880원</td><td>약 36%</td></tr>
+    </table>
+    <p class="small muted">위 표는 이해를 돕기 위한 예시이며, 실제 정산은 쿠폰 부담·카테고리 요율·배송 정책에 따라 달라집니다.</p>
+
+    <h2>마켓을 여러 개 운영할 때</h2>
+    <p>같은 상품을 스마트스토어와 쿠팡에 동시에 올리면 수수료율 차이만큼 순수익이 달라집니다. 쿠팡은 판매 수수료율이 카테고리별로 높은 편이지만 노출과 구매 전환율이 다르고, 스마트스토어는 수수료가 낮은 대신 유입을 직접 만들어야 합니다. 계산기에서 요율만 바꿔 두 번 계산해 보면 "어디서 더 파는 게 남는가"가 숫자로 정리됩니다.</p>
+
+    <h2>참고: 수수료율을 넣는 요령</h2>
+    <ul>
+      <li>처음에는 카테고리 평균 요율을 넣고, 첫 정산이 나온 뒤 실제 요율로 고친다.</li>
+      <li>결제 수수료는 카드사·결제수단에 따라 다르므로 매출연동 수수료와 합쳐 한 값으로 관리한다.</li>
+      <li>프로모션·쿠폰을 내가 부담하는 기간에는 요율을 일시적으로 올려 잡는다.</li>
+      <li>부가세 포함 가격으로 판매한다면 반드시 "일반과세(포함)"로 두고 계산한다. 이걸 놓치면 마진이 9%p 정도 부풀려진다.</li>
+    </ul>
+  </div>
+
+  <div class="prose" style="margin-top:22px">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>수수료율에 결제 수수료도 넣어야 하나요?</summary>
+        <p>네. 마켓에서 빠져나가는 돈은 매출연동 수수료만이 아닙니다. 카드 결제 수수료까지 합친 값을 넣어야 정산 금액과 가까워집니다. 판매자센터 정산서의 총 수수료를 판매금액으로 나눈 값을 쓰면 가장 정확합니다.</p>
+      </details>
+      <details>
+        <summary>마진율은 판매가 기준인가요, 원가 기준인가요?</summary>
+        <p>이 계산기는 공급가액(부가세를 뺀 내 매출) 기준과 고객 결제액 기준을 함께 보여줍니다. 업계에서 흔히 말하는 "마진율"은 판매가 대비 순수익 비율인 경우가 많습니다. 어느 쪽이든 기준을 정해 두고 같은 방식으로 비교하는 것이 중요합니다.</p>
+      </details>
+      <details>
+        <summary>적자 상품인데도 팔아야 하는 경우가 있나요?</summary>
+        <p>리뷰와 판매 실적을 쌓아 상위 노출을 만드는 초기 단계라면 일부러 마진을 줄이는 전략이 있습니다. 다만 그 기간과 한도를 정해 두지 않으면 계속 새는 구조가 됩니다. 계산기에서 손익분기 판매가를 확인해 두고, 그 아래로 내려가는 기간을 정하세요.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="section" style="padding-left:0;padding-right:0">
+    <h2>함께 쓰면 좋은 계산기</h2>
+    <div class="grid">
+      <a class="card tool-card" href="/seo-byte-checker">
+        <h3>100바이트 상품명 검사기</h3>
+        <p>상품명이 잘려 노출되지 않으면 가격을 잘 정해도 소용없습니다.</p>
+        <span class="go">검사하기 →</span>
+      </a>
+      <a class="card tool-card" href="/guide/margin-basics">
+        <h3>마진 계산 5단계 가이드</h3>
+        <p>수수료·배송비·광고비를 넣는 순서를 예시와 함께 정리했습니다.</p>
+        <span class="go">읽기 →</span>
+      </a>
+      <a class="card tool-card" href="/freelancer-tax-calculator">
+        <h3>3.3%·부가세 실수령 계산기</h3>
+        <p>외주·용역으로 받는 금액의 실제 입금액을 확인하세요.</p>
+        <span class="go">계산하기 →</span>
+      </a>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="mailto:shinhye7425@gmail.com">shinhye7425@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+        <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+        <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+        <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+        <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+        <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+        <li><a href="/guide/margin-basics">마진 계산 5단계: 수수료·배송비·광고비까지 넣는 법</a></li>
+        <li><a href="/guide/product-name-100byte">100바이트 상품명 작성법: 노출과 클릭을 동시에</a></li>
+        <li><a href="/guide/shortform-income">숏폼 수익 구조: RPM·CPM·협찬 단가 이해하기</a></li>
+        <li><a href="/about">사이트 소개</a></li>
+        <li><a href="/contact">문의하기</a></li>
+        <li><a href="/terms">이용약관</a></li>
+        <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수익·세금은 계약과 정책에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/common.js"></script>
+<script src="/js/margin.js"></script>
+</body>
+</html>

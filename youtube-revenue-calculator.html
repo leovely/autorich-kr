@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>숏폼·유튜브 수익 시뮬레이터 — RPM으로 월 수익 계산 | AutoRich</title>
+<meta name="description" content="월 조회수와 RPM, 협찬 단가를 넣어 유튜브·숏폼·클립의 광고 수익과 협찬 수익을 계산합니다. 목표 월 수익에 필요한 조회수와 협찬 건수도 역산해 보여줍니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/youtube-revenue-calculator">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="숏폼·유튜브 수익 시뮬레이터 — RPM으로 월 수익 계산 | AutoRich">
+<meta property="og:description" content="월 조회수와 RPM, 협찬 단가를 넣어 유튜브·숏폼·클립의 광고 수익과 협찬 수익을 계산합니다. 목표 월 수익에 필요한 조회수와 협찬 건수도 역산해 보여줍니다.">
+<meta property="og:url" content="https://autorich.kr/youtube-revenue-calculator">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="숏폼·유튜브 수익 시뮬레이터 — RPM으로 월 수익 계산 | AutoRich">
+<meta name="twitter:description" content="월 조회수와 RPM, 협찬 단가를 넣어 유튜브·숏폼·클립의 광고 수익과 협찬 수익을 계산합니다. 목표 월 수익에 필요한 조회수와 협찬 건수도 역산해 보여줍니다.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "숏폼·유튜브 수익 시뮬레이터 — RPM으로 월 수익 계산", "url": "https://autorich.kr/youtube-revenue-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "browserRequirements": "자바스크립트가 켜진 최신 웹 브라우저", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "inLanguage": "ko-KR", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › 숏폼 수익 시뮬레이터</div>
+  <h1>숏폼·유튜브 수익 시뮬레이터</h1>
+  <p class="lead muted" style="max-width:720px">조회수 100만 회가 실제로 얼마인지, 협찬을 몇 건 받아야 목표에 닿는지 계산합니다. 광고 수익과 협찬 수익을 따로 보여주기 때문에 어디를 늘려야 하는지 바로 보입니다.</p>
+
+  <div class="calc">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">조회수와 단가 입력</h2>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="posts">월 업로드 편수</label>
+          <div class="input-row"><input type="number" id="posts" value="8" min="0" step="1" inputmode="numeric"><span class="unit">편</span></div>
+        </div>
+        <div class="field">
+          <label for="avgViews">편당 평균 조회수</label>
+          <div class="input-row"><input type="number" id="avgViews" value="30000" min="0" step="1000" inputmode="numeric"><span class="unit">회</span></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="views">월 총 조회수 <span class="hint">비워 두면 편수 × 평균 조회수로 계산합니다. <span id="viewsAuto" class="muted"></span></span></label>
+        <div class="input-row"><input type="number" id="views" placeholder="자동 계산" min="0" step="1000" inputmode="numeric"><span class="unit">회</span></div>
+        <button type="button" class="btn ghost" id="clearViews" style="margin-top:8px;padding:6px 12px;font-size:.8rem">자동 계산으로 되돌리기</button>
+      </div>
+
+      <div class="field">
+        <label for="rpm">RPM (조회 1,000회당 수익)</label>
+        <div class="seg" id="rpmPresets" style="margin-bottom:8px">
+          <button type="button" data-rpm="3000">유튜브 롱폼 예시 3,000원</button>
+          <button type="button" data-rpm="8000">해외 시청자 위주 예시 8,000원</button>
+          <button type="button" data-rpm="150">숏폼·릴스 예시 150원</button>
+          <button type="button" data-rpm="0">광고 수익 없음</button>
+        </div>
+        <div class="input-row"><input type="number" id="rpm" value="3000" min="0" step="100" inputmode="numeric"><span class="unit">원</span></div>
+        <span class="hint">RPM은 채널·시청자 국가·콘텐츠 주제·시즌에 따라 몇 배씩 달라집니다. 유튜브 스튜디오의 실제 RPM을 넣는 것이 가장 정확합니다.</span>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="sponsors">월 협찬 건수</label>
+          <div class="input-row"><input type="number" id="sponsors" value="1" min="0" step="1" inputmode="numeric"><span class="unit">건</span></div>
+        </div>
+        <div class="field">
+          <label for="sponsorFee">건당 협찬비</label>
+          <div class="input-row"><input type="number" id="sponsorFee" value="500000" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="etc">어필리에이트·기타 수익</label>
+          <div class="input-row"><input type="number" id="etc" value="0" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="goal">목표 월 수익</label>
+          <div class="input-row"><input type="number" id="goal" value="3000000" min="0" step="100000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="result-hero">
+        <div class="k">월 총 수익</div>
+        <div class="v" id="rTotal">—</div>
+        <div class="sub" id="rShare">—</div>
+      </div>
+
+      <div class="rows">
+        <div class="row"><span class="k">월 조회수</span><span class="v" id="rViews">—</span></div>
+        <div class="row"><span class="k">광고 수익</span><span class="v" id="rAd">—</span></div>
+        <div class="row"><span class="k">협찬 수익</span><span class="v" id="rSponsor">—</span></div>
+        <div class="row"><span class="k">기타 수익</span><span class="v" id="rEtc">—</span></div>
+        <div class="row total"><span class="k">연 환산</span><span class="v" id="rYear">—</span></div>
+      </div>
+      <div class="meter" style="margin-top:12px"><i id="rBar" style="width:0%"></i></div>
+      <p class="small muted" style="margin-top:4px">막대는 총 수익 중 광고 수익 비중입니다.</p>
+
+      <h3 style="font-size:1rem;margin-top:20px">편당·조회당 효율</h3>
+      <div class="rows">
+        <div class="row"><span class="k">편당 평균 수익</span><span class="v" id="rPerPost">—</span></div>
+        <div class="row"><span class="k">조회 1,000회당 수익</span><span class="v" id="rPer1000">—</span></div>
+      </div>
+
+      <h3 style="font-size:1rem;margin-top:20px">목표 역산</h3>
+      <div class="rows">
+        <div class="row"><span class="k">광고만으로 필요 조회수</span><span class="v" id="rNeedViews">—</span></div>
+        <div class="row"><span class="k">협찬만으로 필요 건수</span><span class="v" id="rNeedSponsors">—</span></div>
+      </div>
+      <p class="note" id="rGoalNote" style="margin-top:12px"></p>
+      <div class="btns">
+        <button type="button" class="btn" id="copyResult">결과 복사</button>
+        <a class="btn ghost" href="#guide">수익 구조 읽기</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose" id="guide" style="margin-top:36px">
+    <h2 class="mt-0">RPM과 CPM은 다르다</h2>
+    <p>유튜브 수익을 이야기할 때 CPM과 RPM을 섞어 쓰는 경우가 많습니다. <b>CPM</b>은 광고주가 광고 1,000회 노출에 지불하는 금액이고, <b>RPM</b>은 크리에이터가 조회 1,000회당 실제로 받는 금액입니다. 광고가 붙지 않은 조회, 유튜브가 가져가는 45%, 짧은 영상의 낮은 광고 단가 때문에 RPM은 CPM보다 훨씬 낮습니다.</p>
+    <p>그래서 "CPM 5달러"라는 말만 보고 조회수 100만 회를 곱하면 실제 수익의 몇 배를 부풀리게 됩니다. 계산할 때는 반드시 RPM을 기준으로 하세요. 유튜브 스튜디오 → 수익 → RPM에서 채널의 실제 값을 확인할 수 있습니다.</p>
+
+    <h3>숏폼은 왜 수익이 작은가</h3>
+    <p>숏폼(유튜브 Shorts, 릴스, 클립)은 영상 사이에 광고가 붙거나, 붙더라도 단가가 낮습니다. 시청 시간이 짧아 광고 노출 기회가 적고, 광고 단가가 낮은 국가의 시청 비중이 높기 때문입니다. 같은 100만 회 조회라도 롱폼은 수십만 원, 숏폼은 몇만 원 수준으로 차이가 날 수 있습니다.</p>
+    <p>숏폼으로 돈을 만드는 채널은 대개 광고 수익이 아니라 <b>협찬, 제품 판매, 유입</b>으로 수익을 만듭니다. 숏폼을 "롱폼과 판매 페이지로 보내는 입구"로 쓰는 이유입니다.</p>
+
+    <h2>협찬 단가를 정하는 기준</h2>
+    <p>협찬 단가는 조회수만으로 정해지지 않습니다. 광고주가 보는 것은 대략 이렇습니다.</p>
+    <ul>
+      <li><b>평균 조회수와 최근 3개월 편차</b>: 한 편이 터진 것보다 꾸준한 것이 중요합니다.</li>
+      <li><b>시청자 구성</b>: 구매력이 있는 연령·국가·관심사인지.</li>
+      <li><b>콘텐츠 적합성</b>: 제품과 채널 주제가 맞는지.</li>
+      <li><b>납기와 수정 횟수</b>: 촬영·편집·재촬영 조건이 붙으면 단가가 올라갑니다.</li>
+      <li><b>2차 활용권</b>: 광고주가 내 영상을 광고 소재로 쓰려면 별도 사용료를 받아야 합니다.</li>
+    </ul>
+    <p>처음 협찬을 받을 때는 "편당 얼마"보다 <b>촬영 편수·수정 횟수·사용 기간</b>을 먼저 정하세요. 이 세 가지가 무한으로 열려 있으면 단가가 사실상 반으로 줄어듭니다.</p>
+
+    <h2>조회수보다 먼저 볼 숫자</h2>
+    <table>
+      <tr><th>지표</th><th>의미</th><th>왜 중요한가</th></tr>
+      <tr><td>RPM</td><td>조회 1,000회당 실제 수익</td><td>광고 수익의 유일한 기준</td></tr>
+      <tr><td>시청 지속 시간</td><td>영상이 얼마나 오래 재생됐는지</td><td>롱폼 광고 수익과 노출에 직접 영향</td></tr>
+      <tr><td>저장·공유 수</td><td>다시 보고 싶은 콘텐츠인지</td><td>알고리즘 확산의 신호</td></tr>
+      <tr><td>프로필 방문 → 링크 클릭</td><td>판매·구독으로 이어지는지</td><td>광고 외 수익의 입구</td></tr>
+    </table>
+
+    <h2>월 수익을 키우는 순서</h2>
+    <ol>
+      <li><b>조회수를 늘리기 전에 RPM을 확인</b>: 같은 조회수라도 주제와 시청자 국가에 따라 수익이 3~5배 차이 납니다.</li>
+      <li><b>협찬을 정기화</b>: 한 달 1건을 3건으로 늘리는 것이 조회수를 3배로 늘리는 것보다 빠를 때가 많습니다.</li>
+      <li><b>판매 상품 만들기</b>: 전자책·템플릿·디지털 파일은 조회수가 줄어도 수익이 남습니다.</li>
+      <li><b>롱폼과 숏폼을 연결</b>: 숏폼으로 유입을 만들고 롱폼·상세페이지에서 수익화합니다.</li>
+    </ol>
+    <p>이 계산기에서 협찬 건수를 0으로 두고 조회수만 올려 보세요. 광고만으로 목표에 도달하려면 얼마나 많은 조회수가 필요한지 숫자로 나옵니다. 대개 그 숫자를 보고 협찬·판매를 함께 설계하게 됩니다.</p>
+  </div>
+
+  <div class="prose" style="margin-top:22px">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>RPM은 어디서 확인하나요?</summary>
+        <p>유튜브는 스튜디오 → 수익 → RPM에서 확인할 수 있습니다. 네이버 클립·인스타 릴스는 공개된 단가가 없고 프로그램·계약에 따라 다르므로, 실제 정산 내역이 있다면 그 값을, 없다면 보수적으로 낮은 값을 넣어 보세요.</p>
+      </details>
+      <details>
+        <summary>조회수 100만 회면 얼마 정도인가요?</summary>
+        <p>주제와 시청자 국가에 따라 차이가 커서 한 가지 숫자로 말하기 어렵습니다. 이 계산기에 실제 RPM을 넣으면 바로 나옵니다. 예를 들어 RPM 3,000원이면 30만 원, 150원이면 15만 원입니다. 숏폼은 낮은 쪽에 가깝습니다.</p>
+      </details>
+      <details>
+        <summary>협찬비는 세금 처리를 어떻게 하나요?</summary>
+        <p>사업자라면 부가세 과세 대상 매출로 처리하고 세금계산서를 발행하는 경우가 많습니다. 개인 프리랜서라면 3.3% 원천징수로 처리될 수 있습니다. <a href="/freelancer-tax-calculator">3.3%·부가세 계산기</a>에서 실수령액을 확인해 보세요.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="section" style="padding-left:0;padding-right:0">
+    <h2>함께 쓰면 좋은 계산기</h2>
+    <div class="grid">
+      <a class="card tool-card" href="/freelancer-tax-calculator">
+        <h3>3.3%·부가세 실수령 계산기</h3>
+        <p>협찬비에서 세금을 뺀 실제 입금액을 확인하세요.</p>
+        <span class="go">계산하기 →</span>
+      </a>
+      <a class="card tool-card" href="/guide/shortform-income">
+        <h3>숏폼 수익 구조 가이드</h3>
+        <p>RPM·CPM·협찬 단가를 이해하는 글.</p>
+        <span class="go">읽기 →</span>
+      </a>
+      <a class="card tool-card" href="/global-payout-calculator">
+        <h3>해외 플랫폼 실수령 계산기</h3>
+        <p>달러 수익을 원화로 환산할 때 빠지는 돈.</p>
+        <span class="go">계산하기 →</span>
+      </a>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="mailto:shinhye7425@gmail.com">shinhye7425@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+        <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+        <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+        <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+        <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+        <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+        <li><a href="/guide/margin-basics">마진 계산 5단계: 수수료·배송비·광고비까지 넣는 법</a></li>
+        <li><a href="/guide/product-name-100byte">100바이트 상품명 작성법: 노출과 클릭을 동시에</a></li>
+        <li><a href="/guide/shortform-income">숏폼 수익 구조: RPM·CPM·협찬 단가 이해하기</a></li>
+        <li><a href="/about">사이트 소개</a></li>
+        <li><a href="/contact">문의하기</a></li>
+        <li><a href="/terms">이용약관</a></li>
+        <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수익·세금은 계약과 정책에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/common.js"></script>
+<script src="/js/revenue.js"></script>
+</body>
+</html>
