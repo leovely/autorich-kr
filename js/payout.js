@@ -57,7 +57,7 @@
     AR.txt('rMonth', AR.usd(net * qty));
     AR.txt('rMonthKrw', AR.won(net * qty * fx));
     AR.txt('rYearKrw', AR.won(net * qty * fx * 12));
-    AR.txt('rCostNet', costUSD > 0 ? AR.usd(netAfterCost) + ' / ' + AR.won(netAfterCost * fx) : '원가 미입력');
+    AR.txt('rCostNet', costUSD > 0 ? AR.usd(netAfterCost) + ' / ' + AR.won(netAfterCost * fx) : '원가 미입력 (위 건당 실수령 참고)');
     AR.txt('rFx', '1 USD = ' + AR.num(fx) + '원');
 
     var hero = AR.el('rHero');
