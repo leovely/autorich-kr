@@ -262,3 +262,13 @@ input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; marg
   .site-header .wrap { height: 58px; }
   .nav { top: 58px; }
 }
+
+/* 좁은 화면에서 표 가로 스크롤 */
+@media (max-width: 620px) {
+  .prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .prose th, .prose td { white-space: nowrap; }
+  .row { font-size: .88rem; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 0 auto; }
+  .btns .btn { flex: 1 1 auto; }
+}
