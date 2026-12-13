@@ -246,3 +246,19 @@ input[type="number"]:focus, input[type="text"]:focus, select:focus, textarea:foc
 .nowrap { white-space: nowrap; }
 .skip { position: absolute; left: -9999px; }
 @media print { .site-header, .site-footer, .btns { display: none; } body { background: #fff; } }
+
+/* 숫자 입력 스피너 정리 */
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+/* 작은 화면 보정 */
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  .hero { padding: 36px 0 22px; }
+  .panel { padding: 18px; }
+  .result-hero { padding: 16px; }
+  .prose { padding: 18px; }
+  .site-header .wrap { height: 58px; }
+  .nav { top: 58px; }
+}
