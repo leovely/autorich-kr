@@ -46,6 +46,7 @@
     AR.txt('rLocalTax', localTax ? '−' + AR.won(localTax) : '해당 없음');
     AR.txt('rVat', vat ? AR.won(vat) : '해당 없음');
     AR.txt('rDeposit', AR.won(deposit));
+    AR.txt('rDeposit2', AR.won(deposit));
     AR.txt('rMyPart', AR.won(myPart));
     AR.txt('rRate', amount > 0 ? AR.pct((myPart / amount) * 100) : '—');
     AR.txt('rYear', AR.won(myPart * 12));
