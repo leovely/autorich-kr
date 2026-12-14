@@ -202,7 +202,7 @@
           '고객 결제액: ' + text('cPaid'),
           '공급가액: ' + text('cNet'),
           '마켓 수수료: ' + text('cFee'),
-          '도매 원가(공제 후): ' + text('cCost'),
+          '도매 원가(부가세 반영): ' + text('cCost'),
           '도매 배송비(개당): ' + text('cShip'),
           '1개 판매 순이익: ' + text('cProfit'),
           '마진율: ' + text('cMargin'),

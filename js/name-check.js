@@ -398,7 +398,8 @@
             : d.type === 'mixed' ? '단독 ' + d.solo + '회 · 단어 안 ' + (d.count - d.solo) + '회'
             : d.type === 'sub' ? '단어 안에 숨어 ' + d.count + '회'
             : '한 단어로 ' + d.count + '회';
-          var tag = d.type === 'unit' ? '문자열 반복' : d.type === 'sub' ? '부분 문자열' : '단독 ' + d.solo;
+          var tag = d.type === 'unit' ? '문자열 반복' : d.type === 'sub' ? '부분 문자열'
+            : d.type === 'mixed' ? '단독 ' + d.solo + '·부분 ' + (d.count - d.solo) : '단독 ' + d.solo;
           return '<span class="badge warn" title="' + note + '">' + escapeHtml(d.word) + ' ×' + d.count +
             ' <small style="opacity:.75">' + tag + '</small></span>';
         }).join(' ');
@@ -434,10 +435,13 @@
         var rm = {};
         res.removed.forEach(function (x) { rm[x.t] = (rm[x.t] || 0) + 1; });
         var keys = Object.keys(rm);
-        var after = eucKrBytes(res.draft).bytes;
+        var afterEuc = eucKrBytes(res.draft).bytes;
+        var afterChars = Array.from(res.draft).length;
+        var unit = LIMITS[limitKey] ? LIMITS[limitKey].unit : 'byte';
+        var after = unit === 'char' ? afterChars + '자' : afterEuc + 'byte';
         var chk = analyze(res.draft, limitKey);
         note.className = chk.verdict === 'bad' ? 'note warn' : 'note';
-        note.textContent = '정리 후 ' + after + 'byte' +
+        note.textContent = '정리 후 ' + after + (unit === 'char' ? ' (' + afterEuc + 'byte)' : '') +
           (keys.length ? ' · 제거: ' + keys.join(', ') : ' · 제거한 단어 없음') +
           (keys.length ? ' (정리된 자리에 다른 검색어를 채우세요)' : '') +
           (chk.verdict === 'bad' ? ' · 아직 기준을 넘거나 금칙 단어가 남아 있습니다.' : '');
