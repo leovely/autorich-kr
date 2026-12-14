@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>상품명 중복·금칙어 검수기 — 3회 반복·100바이트 자동 정리 | AutoRich</title>
+<meta name="description" content="상품명을 입력하면 100바이트(EUC-KR·UTF-8), 3회 이상 반복되는 단어, 무료배송·사은품·최저가 같은 금칙·주의 단어를 실시간으로 잡아내고, 한 번에 정리한 상품명 초안까지 만들어 줍니다. 등록 전 무료 검수.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/product-name-checker">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="상품명 중복·금칙어 검수기 — 3회 반복·100바이트 자동 정리 | AutoRich">
+<meta property="og:description" content="상품명을 입력하면 100바이트(EUC-KR·UTF-8), 3회 이상 반복되는 단어, 무료배송·사은품·최저가 같은 금칙·주의 단어를 실시간으로 잡아내고, 한 번에 정리한 상품명 초안까지 만들어 줍니다.">
+<meta property="og:url" content="https://autorich.kr/product-name-checker">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="상품명 중복·금칙어 검수기 — 3회 반복·100바이트 자동 정리 | AutoRich">
+<meta name="twitter:description" content="상품명을 입력하면 100바이트(EUC-KR·UTF-8), 3회 이상 반복되는 단어, 무료배송·사은품·최저가 같은 금칙·주의 단어를 실시간으로 잡아내고, 한 번에 정리한 상품명 초안까지 만들어 줍니다.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/style.css?v=20261214b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "오픈마켓 상품명 중복·금칙어 검수기", "url": "https://autorich.kr/product-name-checker", "applicationCategory": "BusinessApplication", "operatingSystem": "All", "browserRequirements": "자바스크립트가 켜진 최신 웹 브라우저", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "inLanguage": "ko-KR", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › 상품명 클린 검수기</div>
+  <h1>상품명 중복·금칙어 자동 검수기</h1>
+  <p class="lead muted" style="max-width:740px">같은 단어를 세 번 반복했는지, <b>무료배송·사은품·최저가</b>처럼 상품명에 쓰면 노출이 제한되는 단어가 들어갔는지, 100바이트를 넘었는지 한 화면에서 검사하고 <b>정리된 상품명 초안</b>까지 받아 보세요.</p>
+
+  <div class="calc">
+    <div class="panel">
+      <div class="field">
+        <label for="nameInput">검수할 상품명</label>
+        <textarea id="nameInput" rows="3" placeholder="예: [무료배송] 국산 대나무 도마 세트 주방 도마 캠핑 도마 특가" style="resize:vertical">[무료배송] 국산 대나무 도마 3종 세트 주방도마 캠핑도마 원목 도마</textarea>
+        <span class="hint">입력하는 즉시 아래에서 반복 단어·금칙어·바이트를 검사합니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="limit">기준 마켓</label>
+        <select id="limit">
+          <option value="11st" selected>11번가 · 스피드고 (100byte)</option>
+          <option value="smartstore">스마트스토어 (100byte)</option>
+          <option value="gmarket">지마켓 · 옥션 (100byte)</option>
+          <option value="coupang">쿠팡 (100자)</option>
+        </select>
+        <span class="hint">바이트는 EUC-KR 기준(한글·한자 2byte, 영문·숫자·공백 1byte)으로 계산합니다.</span>
+      </div>
+
+      <div class="field">
+        <label class="label" for="removeWarn">자동 정리 옵션</label>
+        <label class="small" style="display:flex;gap:8px;align-items:flex-start;font-weight:500;color:var(--ink-2)">
+          <input type="checkbox" id="removeWarn" checked style="width:auto;margin-top:4px">
+          <span>주의 단어(할인·인기·추천 등)도 함께 제거합니다. 끄면 제재 위험이 큰 금지 단어만 지웁니다.</span>
+        </label>
+      </div>
+
+      <div class="field">
+        <span class="label">예시로 채워 보기</span>
+        <div class="seg" id="nameSamples">
+          <button type="button" data-name="[무료배송] 국산 대나무 도마 3종 세트 주방도마 캠핑도마 원목 도마">금칙어 + 3회 반복</button>
+          <button type="button" data-name="스테인리스 텀블러 500ml 보온보냉 텀블러 대용량 텀블러">단어 반복</button>
+          <button type="button" data-name="강아지 방석 M 사이즈 여름 쿨매트 반려견 쿠션">깨끗한 예시</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="result-hero" id="sHero">
+        <div class="k">검수 결과 <span class="badge ok" id="sJudge">통과</span></div>
+        <div class="v" id="sHeroValue">—</div>
+        <div class="sub" id="sHeroSub">—</div>
+      </div>
+      <div class="meter" id="sMeter"><i style="width:0%"></i></div>
+
+      <div class="rows" style="margin-top:14px">
+        <div class="row"><span class="k">글자수 (공백 포함)</span><span class="v" id="sChars">—</span></div>
+        <div class="row"><span class="k">EUC-KR 바이트</span><span class="v" id="sEuc">—</span></div>
+        <div class="row"><span class="k">UTF-8 바이트</span><span class="v" id="sUtf">—</span></div>
+        <div class="row"><span class="k">남은 용량</span><span class="v" id="sRemain">—</span></div>
+      </div>
+
+      <h3 style="font-size:1rem;margin-top:20px">3회 이상 반복 단어</h3>
+      <div class="chips" id="sDupes"></div>
+
+      <h3 style="font-size:1rem;margin-top:18px">금칙 · 주의 단어</h3>
+      <div class="chips" id="sBanned"></div>
+
+      <h3 style="font-size:1rem;margin-top:18px">어디가 걸렸는지</h3>
+      <div class="preview" id="sPreview"></div>
+
+      <h3 style="font-size:1rem;margin-top:20px">자동 정리 초안</h3>
+      <textarea id="sClean" rows="3" readonly placeholder="정리된 상품명이 여기에 나옵니다." style="resize:vertical"></textarea>
+      <div class="btns">
+        <button type="button" class="btn" id="copyClean">초안 복사</button>
+        <button type="button" class="btn ghost" id="applyClean">입력창에 적용</button>
+      </div>
+      <p class="note" id="sCleanNote" style="margin-top:12px">자동 정리는 반복 단어를 2회까지만 남기고 금칙·주의 단어를 지운 초안입니다. 최종 판단은 직접 하세요.</p>
+    </div>
+  </div>
+
+  <div class="prose" id="guide" style="margin-top:36px">
+    <h2 class="mt-0">클린 상품명 규칙은 무엇을 보나</h2>
+    <p>오픈마켓이 상품명에서 문제 삼는 것은 크게 세 가지입니다. <b>길이 초과</b>, <b>같은 단어의 반복</b>, <b>판매와 무관한 유인 문구</b>입니다. 길이는 등록 화면에서 바로 막히지만, 반복 단어와 유인 문구는 등록이 되고 나서 노출이 줄거나 상품이 내려간 뒤에야 알게 되는 경우가 많습니다. 이 검수기는 그 세 가지를 등록 전에 한 번에 확인하기 위해 만들었습니다.</p>
+
+    <h3>1) 같은 단어 3회 이상 반복</h3>
+    <p>11번가를 비롯한 주요 마켓은 상품명에 같은 단어를 <b>3회 이상 반복하지 않도록</b> 안내합니다. 문제는 "단어"의 기준이 띄어쓰기가 아니라는 점입니다. <code>국산 대나무 도마 세트 주방도마 캠핑도마</code>는 띄어쓰기로만 보면 "도마"가 두 번이지만, 실제로는 <b>도마</b>가 세 번 들어간 상품명입니다. 그래서 이 검수기는 공백으로 나눈 단어뿐 아니라 <b>부분 문자열</b> 기준으로도 세어서 알려 줍니다.</p>
+    <p>반복이 왜 불리한가 하면, 검색 엔진은 같은 단어를 여러 번 넣었다고 더 높게 평가하지 않기 때문입니다. 같은 단어를 세 번 쓰는 동안 다른 검색어를 넣을 자리를 잃고, 고객에게는 "이 판매자가 키워드를 채우고 있다"는 인상만 남습니다.</p>
+
+    <h3>2) 금칙 · 주의 단어</h3>
+    <p>"무료배송", "사은품", "증정", "최저가", "1위", "당일발송"처럼 구매 심리를 자극하는 문구는 상품명에서 쓰지 않도록 정해져 있는 경우가 많습니다. 마켓은 이런 단어를 <b>기만적인 표시</b>로 보거나, 다른 셀러와의 형평성을 해치는 <b>검색 순위 조작</b>으로 봅니다. 상품명에서 빠지면 노출 필터에 걸리거나, 판매자에게 경고가 쌓이거나, 상품이 삭제될 수 있습니다.</p>
+    <p>이 검수기는 단어를 두 단계로 나눕니다. <span class="badge bad">금지</span>는 상품명에서 쓰면 바로 문제가 되는 단어(무료배송·사은품·증정·최저가·1위·특가·당일발송·정품보장 등)이고, <span class="badge warn">주의</span>는 사실관계나 맥락에 따라 문제가 될 수 있는 단어(할인·행사·이벤트·인기·추천·베스트·정품·100% 등)입니다. 주의 단어는 실제로 사실이고 근거를 댈 수 있다면 남겨도 되지만, 그만큼 분쟁 위험이 생깁니다.</p>
+
+    <h4 style="font-size:1rem;margin-top:1.2em">자주 걸리는 단어와 이유</h4>
+    <table>
+      <tr><th>단어</th><th>구분</th><th>왜 문제인가</th></tr>
+      <tr><td>무료배송</td><td>금지</td><td>배송비는 배송비 항목에 표시해야 하는 정보입니다. 상품명에 넣으면 조건이 다른 상품과 오인을 만듭니다.</td></tr>
+      <tr><td>사은품 · 증정</td><td>금지</td><td>실제로 주지 않거나 조건이 붙으면 기만 표시가 됩니다. 증정 내용은 상세페이지에서 안내해야 합니다.</td></tr>
+      <tr><td>최저가 · 최저</td><td>금지 · 주의</td><td>비교 근거가 없는 최상급 표현입니다. 표시광고법에서도 문제가 되는 유형입니다.</td></tr>
+      <tr><td>1위 · 베스트 · 인기</td><td>금지 · 주의</td><td>근거 없는 순위·인기 주장입니다. 판매 실적이 있어도 상품명에는 쓰지 않는 편이 안전합니다.</td></tr>
+      <tr><td>특가 · 초특가 · 반값</td><td>금지 · 주의</td><td>할인 폭을 상품명으로 주장하면 실제 판매가와 비교해 오인 소지가 생깁니다.</td></tr>
+      <tr><td>당일발송 · 즉시발송</td><td>금지</td><td>출고 시간은 배송 정책으로 안내할 항목입니다. 지키지 못하면 그 자체가 분쟁입니다.</td></tr>
+      <tr><td>정품 · 정품보장</td><td>주의 · 금지</td><td>정품 여부는 증빙이 필요한 정보입니다. 브랜드사 신고 대상이 되기 쉽습니다.</td></tr>
+      <tr><td>할인 · 세일 · 쿠폰 · 행사</td><td>주의</td><td>기간이 지나면 사실이 아니게 됩니다. 등록 후 수정하지 않으면 그대로 남습니다.</td></tr>
+      <tr><td>100% · 최고 · 완벽</td><td>주의 · 금지</td><td>성분 함량(면 100%)처럼 사실인 경우도 있지만, 효능·품질 주장으로 읽히면 과장 표시가 됩니다.</td></tr>
+    </table>
+    <p class="small muted">마켓별 금칙어 목록과 제재 기준은 공지에 따라 바뀝니다. 이 목록은 자주 문제가 되는 표현을 모은 참고 목록이며, 최종 기준은 각 마켓의 상품 등록 정책을 확인하세요.</p>
+
+    <h3>3) 100바이트와 글자수</h3>
+    <p>국내 마켓은 상품명 길이를 글자 수가 아니라 <b>바이트</b>로 제한하는 곳이 많습니다. 한글 2byte, 영문·숫자·공백 1byte라서 100byte는 한글만 쓰면 50자, 영문만 쓰면 100자입니다. 대괄호나 별표를 섞으면 한도가 예상보다 빨리 찹니다. 바이트를 자세히 보고 싶다면 <a href="/seo-byte-checker">100바이트 상품명 SEO 검사기</a>에서 핵심 키워드 위치까지 함께 확인하세요.</p>
+
+    <h2>자동 정리 초안은 이렇게 만듭니다</h2>
+    <ol>
+      <li><b>금칙·주의 단어 제거</b> — 검출된 단어를 지우고, 남은 빈 대괄호 <code>[ ]</code>와 군더더기 기호를 정리합니다.</li>
+      <li><b>반복 단어 2회까지만 유지</b> — 같은 단어가 세 번 이상이면 앞에서 두 번만 남깁니다. 앞쪽 단어가 검색에서 더 중요하기 때문입니다.</li>
+      <li><b>부분 문자열 반복 정리</b> — 단어 안에 숨어 반복된 경우(주방도마·캠핑도마)는 뒤쪽 단어부터 덜어내 2회 이하로 맞춥니다.</li>
+      <li><b>결과 확인</b> — 초안은 어디까지나 출발점입니다. 빠진 정보(사이즈·색상·수량)를 다시 채워 넣고 바이트를 확인하세요.</li>
+    </ol>
+    <p>자동 정리는 단어를 지우기만 하므로, 지워진 자리에 <b>다른 검색어</b>를 넣는 것이 진짜 작업입니다. 예를 들어 "무료배송"이 빠진 4byte 자리에 "선물포장"이나 "2color" 같은 실제 정보를 넣으면 노출과 클릭이 함께 좋아집니다.</p>
+
+    <h2>등록 전 3분 체크리스트</h2>
+    <ul>
+      <li>같은 단어가 3회 이상 들어가지 않았는가 (부분 문자열 포함)</li>
+      <li>무료배송·사은품·최저가·1위 같은 유인 문구가 없는가</li>
+      <li>마켓 기준 바이트 안에 들어가는가 (잘리는 부분이 없는가)</li>
+      <li>사실이 아닌 효능·인증·브랜드 표현이 없는가</li>
+      <li>사이즈·수량·색상처럼 구매 결정에 필요한 정보가 들어 있는가</li>
+      <li>이모지나 EUC-KR에서 깨지는 문자가 없는가</li>
+    </ul>
+
+    <h2>상품명을 고칠 때 생기는 일</h2>
+    <p>이미 등록한 상품명을 바꾸면, 그동안 쌓인 검색 반응이 끊길 수 있습니다. 특히 판매가 시작된 지 얼마 안 된 상품이라면 상품명 수정은 신중해야 합니다. 그래서 등록 전에 검수하는 편이 훨씬 싸게 끝납니다. 반대로 이미 금칙어가 들어간 상품명을 그대로 두는 것은 더 위험합니다. 노출 제한이나 상품 삭제는 판매 자체를 멈추기 때문입니다. 고칠 때는 <b>한 번에 한 항목씩</b> 바꾸고, 바꾼 날짜와 내용을 적어 두면 나중에 노출 변화를 비교할 수 있습니다.</p>
+  </div>
+
+  <div class="prose" style="margin-top:22px">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>띄어쓰기로 나눈 단어만 세면 안 되나요?</summary>
+        <p>마켓이 보는 기준은 띄어쓰기 단어만이 아닙니다. "주방도마", "캠핑도마"처럼 붙여 쓴 단어 안에도 같은 단어가 들어 있습니다. 이 검수기는 공백 단위와 부분 문자열을 모두 세어, 실제로 몇 번 반복됐는지 보여 줍니다.</p>
+      </details>
+      <details>
+        <summary>금지 단어를 지웠는데도 상품이 노출되지 않아요.</summary>
+        <p>상품명 외에도 카테고리, 상세페이지 문구, 이미지 속 글자, 가격 정책이 노출에 영향을 줍니다. 상품명이 정리됐다면 판매자센터의 상품 진단·검색 노출 점검을 확인해 보세요. 금칙어는 등록 후에도 수시로 갱신되므로 주기적으로 다시 검수하는 편이 안전합니다.</p>
+      </details>
+      <details>
+        <summary>자동 정리 초안을 그대로 등록해도 되나요?</summary>
+        <p>초안은 최소 조건을 맞춘 글입니다. 사이즈·색상·수량처럼 구매에 필요한 정보가 빠졌을 수 있으니, 초안에 정보를 채워 넣고 바이트를 다시 확인한 뒤 등록하세요.</p>
+      </details>
+      <details>
+        <summary>상품명에 쓸 수 있는 단어 목록이 있나요?</summary>
+        <p>마켓은 허용 목록보다 금지 기준을 안내합니다. 안전한 방식은 사실 정보(소재·사이즈·수량·용도·브랜드)만 쓰는 것입니다. 판매와 무관한 유인 문구, 비교·순위·최상급 표현은 피하세요.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="section" style="padding-left:0;padding-right:0">
+    <h2>함께 쓰면 좋은 계산기</h2>
+    <div class="grid">
+      <a class="card tool-card" href="/seo-byte-checker">
+        <h3>100바이트 상품명 SEO 검사기</h3>
+        <p>바이트와 핵심 키워드 위치까지 더 자세히 확인하고 싶을 때.</p>
+        <span class="go">검사하기 →</span>
+      </a>
+      <a class="card tool-card" href="/consignment-margin">
+        <h3>위탁 마진·MOQ 역산기</h3>
+        <p>상품명이 통과했다면, 이제 이 가격에 팔면 남는지 확인하세요.</p>
+        <span class="go">계산하기 →</span>
+      </a>
+      <a class="card tool-card" href="/guide/product-name-100byte">
+        <h3>100바이트 상품명 작성법</h3>
+        <p>키워드 배치 순서와 중복을 피하는 방법을 예시로 정리했습니다.</p>
+        <span class="go">읽기 →</span>
+      </a>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="mailto:shinhye7425@gmail.com">shinhye7425@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+        <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+        <li><a href="/consignment-margin">위탁 마진·MOQ 역산기</a></li>
+        <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+        <li><a href="/product-name-checker">상품명 금칙어 검수기</a></li>
+        <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+        <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+        <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+        <li><a href="/guide/margin-basics">마진 계산 5단계: 수수료·배송비·광고비까지 넣는 법</a></li>
+        <li><a href="/guide/product-name-100byte">100바이트 상품명 작성법: 노출과 클릭을 동시에</a></li>
+        <li><a href="/guide/shortform-income">숏폼 수익 구조: RPM·CPM·협찬 단가 이해하기</a></li>
+        <li><a href="/about">사이트 소개</a></li>
+        <li><a href="/contact">문의하기</a></li>
+        <li><a href="/terms">이용약관</a></li>
+        <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수익·세금은 계약과 정책에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/common.js?v=20261214b"></script>
+<script src="/js/name-check.js?v=20261214b"></script>
+</body>
+</html>

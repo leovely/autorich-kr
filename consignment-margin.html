@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>위탁 마진·MOQ 역산기 — 최소 매입액과 손익분기 판매가 | AutoRich</title>
+<meta name="description" content="도매 단가·도매 배송비·MOQ·판매가·마켓 수수료·부가세를 넣으면 1개 판매 순이익, 마진율, 적자 방지 최소 판매가, MOQ 기준 최소 매입 총액과 회수 판매량을 계산합니다. 위탁판매 셀러용 무료 계산기.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/consignment-margin">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="위탁 마진·MOQ 역산기 — 최소 매입액과 손익분기 판매가 | AutoRich">
+<meta property="og:description" content="도매 단가·도매 배송비·MOQ·판매가·마켓 수수료·부가세로 1개 판매 순이익, 손익분기 판매가, MOQ 기준 최소 매입 총액과 회수 판매량을 계산합니다.">
+<meta property="og:url" content="https://autorich.kr/consignment-margin">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="위탁 마진·MOQ 역산기 — 최소 매입액과 손익분기 판매가 | AutoRich">
+<meta name="twitter:description" content="도매 단가·도매 배송비·MOQ·판매가·마켓 수수료·부가세로 1개 판매 순이익, 손익분기 판매가, MOQ 기준 최소 매입 총액과 회수 판매량을 계산합니다.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/style.css?v=20261214b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "위탁 마진·MOQ 역산기", "url": "https://autorich.kr/consignment-margin", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "browserRequirements": "자바스크립트가 켜진 최신 웹 브라우저", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "inLanguage": "ko-KR", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › 위탁 마진·MOQ 역산기</div>
+  <h1>위탁 마진 · MOQ 역산기</h1>
+  <p class="lead muted" style="max-width:740px">위탁판매는 판매가와 도매가만 보면 마진이 커 보입니다. 실제로는 <b>도매 배송비</b>와 <b>MOQ(최소구매수량)</b>가 통장에서 돈을 빼갑니다. 1개 팔면 얼마 남는지, MOQ 때문에 처음에 얼마가 나가는지, 몇 개를 팔아야 본전인지 계산하세요.</p>
+
+  <div class="calc">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">도매 조건과 판매 조건 입력</h2>
+
+      <div class="field">
+        <label for="fee">마켓 수수료율 <span class="hint">매출연동 + 결제 수수료를 합친 값</span></label>
+        <div class="seg" id="feePresets" style="margin-bottom:8px">
+          <button type="button" data-rate="5" class="on">스마트스토어 예시 5%</button>
+          <button type="button" data-rate="10.8">쿠팡 예시 10.8%</button>
+          <button type="button" data-rate="11">11번가 예시 11%</button>
+          <button type="button" data-rate="9">옥션·G마켓 예시 9%</button>
+          <button type="button" data-rate="8">롯데ON 예시 8%</button>
+        </div>
+        <div class="input-row"><input type="number" id="fee" value="5" min="0" max="99" step="0.1" inputmode="decimal"><span class="unit">%</span></div>
+        <span class="hint">예시 요율입니다. 직접 입력해도 되고, 실제 요율은 판매자센터 정산 내역에서 확인하세요.</span>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="unitCost">도매 단가</label>
+          <div class="input-row"><input type="number" id="unitCost" value="8900" min="0" step="100" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">부가세 포함 금액</span>
+        </div>
+        <div class="field">
+          <label for="moq">MOQ (최소구매수량)</label>
+          <div class="input-row"><input type="number" id="moq" value="2" min="1" step="1" inputmode="numeric"><span class="unit">개</span></div>
+          <span class="hint">도매처가 정한 최소 주문 수량</span>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="shipMode">도매 배송비 부담</label>
+          <select id="shipMode">
+            <option value="prepaid" selected>선결제 (내가 부담)</option>
+            <option value="free">무료 (도매처 부담)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="shipFee">도매 배송비</label>
+          <div class="input-row"><input type="number" id="shipFee" value="3000" min="0" step="100" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">도매 주문 1회당</span>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="freeShipAt">도매처 무료배송 조건 <span class="hint">없으면 0</span></label>
+          <div class="input-row"><input type="number" id="freeShipAt" value="0" min="0" step="1000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">이 금액 이상 매입하면 도매 배송비 무료</span>
+        </div>
+        <div class="field">
+          <label for="vat">부가세 처리</label>
+          <select id="vat">
+            <option value="general" selected>일반과세 (매입 부가세 공제)</option>
+            <option value="simple">간이과세 (매입 부가세 공제 없음)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="price">판매가</label>
+          <div class="input-row"><input type="number" id="price" value="19900" min="0" step="100" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="custShip">고객 부담 배송비</label>
+          <div class="input-row"><input type="number" id="custShip" value="0" min="0" step="500" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">무료배송이면 0원</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="etc">건당 포장·기타 비용 <span class="hint">선택</span></label>
+        <div class="input-row"><input type="number" id="etc" value="0" min="0" step="100" inputmode="numeric"><span class="unit">원</span></div>
+        <span class="hint">포장재·송장 출력 등. 광고비는 건당으로 환산해 넣으세요.</span>
+      </div>
+
+      <div class="field">
+        <span class="label">예시로 채워 보기</span>
+        <div class="seg" id="samples">
+          <button type="button" data-preset="moq3">MOQ 3 상품</button>
+          <button type="button" data-preset="moq1">MOQ 1 상품</button>
+          <button type="button" data-preset="freeship">도매 무료배송 조건</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="result-hero" id="cHero">
+        <div class="k">1개 판매 실질 순이익 <span class="badge ok" id="cJudge">수익 발생</span></div>
+        <div class="v" id="cProfit">—</div>
+        <div class="sub" id="cHeroSub">—</div>
+      </div>
+
+      <div class="rows">
+        <div class="row"><span class="k">고객 결제액</span><span class="v" id="cPaid">—</span></div>
+        <div class="row"><span class="k">내 매출(공급가액)</span><span class="v" id="cNet">—</span></div>
+        <div class="row"><span class="k">마켓 수수료</span><span class="v" id="cFee">—</span></div>
+        <div class="row"><span class="k">도매 원가(부가세 공제 후)</span><span class="v" id="cCost">—</span></div>
+        <div class="row"><span class="k">도매 배송비(개당 분담)</span><span class="v" id="cShip">—</span></div>
+        <div class="row"><span class="k">포장·기타</span><span class="v" id="cEtc">—</span></div>
+        <div class="row total"><span class="k">1개 판매 순이익</span><span class="v" id="cProfit2">—</span></div>
+      </div>
+
+      <h3 style="font-size:1rem;margin-top:20px">가격 판단에 쓰는 숫자</h3>
+      <div class="rows">
+        <div class="row"><span class="k">마진율(공급가액 기준)</span><span class="v" id="cMargin">—</span></div>
+        <div class="row"><span class="k">마진율(결제액 기준)</span><span class="v" id="cMarginPaid">—</span></div>
+        <div class="row"><span class="k">적자 방지 최소 판매가</span><span class="v" id="cBep">—</span></div>
+        <div class="row"><span class="k">마진 20% 판매가</span><span class="v" id="cP20">—</span></div>
+      </div>
+      <p class="note" id="cBepNote" style="margin-top:12px">이 가격 아래로 팔면 손해입니다.</p>
+
+      <h3 style="font-size:1rem;margin-top:20px">MOQ 현금 흐름 <span class="badge warn" id="cMoqBadge">MOQ 2 · 초과 매입 주의</span></h3>
+      <div class="rows">
+        <div class="row"><span class="k">MOQ 수량</span><span class="v" id="cMoq">—</span></div>
+        <div class="row"><span class="k">최소 매입 총액(결제 기준)</span><span class="v" id="cMoqTotal">—</span></div>
+        <div class="row"><span class="k">첫 주문 1개 판매 시 현금 수지</span><span class="v" id="cMoqCash">—</span></div>
+        <div class="row"><span class="k">재고로 남는 원가</span><span class="v" id="cMoqStock">—</span></div>
+        <div class="row"><span class="k">MOQ 전량 판매 시 총 순이익</span><span class="v" id="cMoqProfit">—</span></div>
+        <div class="row"><span class="k">첫 매입 회수에 필요한 판매량</span><span class="v" id="cMoqRecover">—</span></div>
+      </div>
+      <div class="note warn" id="cMoqWarn" style="margin-top:12px"></div>
+
+      <div class="btns">
+        <button type="button" class="btn" id="copyResult">결과 복사</button>
+        <a class="btn ghost" href="#guide">계산 원리 보기</a>
+      </div>
+      <p class="note" style="margin-top:14px">반품·교환 비용, 쿠폰 부담, 반복 구매할 때의 재고 회전은 포함하지 않은 단순 모델입니다. 도매처의 실제 결제 조건(부가세·배송비 부과 방식)에 맞춰 값을 조정하세요.</p>
+    </div>
+  </div>
+
+  <div class="prose" id="guide" style="margin-top:36px">
+    <h2 class="mt-0">위탁판매 마진은 왜 따로 계산해야 하나</h2>
+    <p>위탁판매는 내가 재고를 미리 사두지 않고, 주문이 들어오면 도매처에 발주해 고객에게 바로 보내는 구조입니다. 그래서 "판매가 − 도매가"만 보면 마진이 커 보입니다. 하지만 실제로 통장에서 빠지는 돈은 세 가지가 더 있습니다. <b>도매 배송비</b>, <b>마켓 수수료</b>, 그리고 <b>부가세</b>입니다. 여기에 <b>MOQ</b>가 붙으면 1개를 팔아도 여러 개를 사야 해서 현금이 묶입니다.</p>
+
+    <h3>1) 도매 배송비는 주문 1회마다 붙는다</h3>
+    <p>도매처는 내가 주문할 때마다 택배비를 받습니다. 고객에게 무료배송으로 팔면 이 금액은 전부 내 부담입니다. 이 계산기는 도매 배송비를 <b>도매 주문 1회당</b>으로 보고, MOQ개를 한 번에 살 때 개당 부담을 <b>배송비 ÷ MOQ</b>로 나눠 계산합니다. MOQ가 1이면 배송비 전액이 그 1개에 붙습니다.</p>
+    <p>도매처에 "3만 원 이상 구매 시 배송비 무료" 같은 조건이 있다면 <b>도매처 무료배송 조건</b> 칸에 금액을 넣으세요. 최소 매입액이 그 금액을 넘으면 배송비를 0원으로 계산합니다. MOQ를 조금 올려 무료배송 조건을 넘기는 것이 배송비를 따로 내는 것보다 유리한 경우가 많습니다.</p>
+
+    <h3>2) MOQ는 광고 문구가 아니라 현금 조건이다</h3>
+    <p>도매처가 "최소 3개부터"라고 하면, 고객이 1개를 주문해도 3개를 사야 합니다. 그 순간 통장에서는 3개 값과 배송비가 나가고, 팔린 것은 1개입니다. 나머지 2개는 재고로 남습니다. 이 계산기의 <b>첫 주문 1개 판매 시 현금 수지</b>가 이 순간을 보여 줍니다. 마이너스로 나오는 것이 정상이고, 그만큼이 재고로 묶이는 돈입니다.</p>
+    <p>그래서 MOQ가 1보다 큰 상품은 <b>1개만 등록하고 소량씩 파는 방식이 맞지 않습니다</b>. 재고가 소진될 때까지 기다리면 현금이 계속 묶이고, 반대로 판매가 늘면 매입 총액이 한 번에 커집니다. MOQ 상품은 다음 중 하나로 접근하세요.</p>
+    <ul>
+      <li>MOQ 전량이 팔릴 만큼 수요가 있는 상품인지 먼저 확인한다 (경쟁 상품의 판매량·리뷰 증가 속도).</li>
+      <li>MOQ 총매입액을 감당할 수 있는지 계산한다. 감당이 안 되면 그 상품은 이번 달에 넣지 않는다.</li>
+      <li>MOQ가 다른 도매처를 찾아 비교한다. 같은 상품을 1개부터 받는 곳이 있으면 현금 부담이 크게 줄어든다.</li>
+      <li>묶음 상품으로 설계해 MOQ를 한 번에 소진하는 판매 단위를 만든다(2개 세트·3개 세트).</li>
+    </ul>
+
+    <h3>3) 마켓 수수료는 결제액 기준으로 나간다</h3>
+    <p>수수료는 내 매출이 아니라 <b>고객이 결제한 금액</b>에 붙습니다. 고객 부담 배송비가 있어도 그 금액까지 포함해 수수료가 계산되는 경우가 많습니다. 이 계산기는 결제액 전체에 요율을 곱합니다. 요율은 카테고리·계약·결제수단에 따라 다르므로, 첫 정산이 나오면 <code>수수료 ÷ 판매금액</code>으로 실제 요율을 구해 넣으세요.</p>
+
+    <h3>4) 부가세: 일반과세와 간이과세는 원가가 다르다</h3>
+    <p>일반과세 사업자는 매입할 때 낸 부가세를 매출 부가세에서 빼기 때문에, 도매 단가 8,900원(부가세 포함)의 실제 원가는 8,091원입니다. 반면 간이과세자는 매입 부가세를 돌려받지 못하므로 8,900원 전체가 원가가 됩니다. 같은 판매가라도 마진이 800원 가까이 차이 나는 이유입니다.</p>
+    <p>간이과세자는 매출 부가세도 업종별 부가율로 계산해 납부합니다. 이 계산기는 간이과세를 선택하면 <b>매출은 부가세 포함가를 1.1로 나눈 공급가액</b>, <b>매입은 부가세 포함 금액 전체</b>로 계산합니다. 업종 부가율에 따른 실제 납부액은 세무 전문가나 국세청 안내를 확인하세요.</p>
+
+    <h2>손익분기 판매가 역산 공식</h2>
+    <p>손익분기 판매가는 1개를 팔았을 때 순이익이 0원이 되는 가격입니다. 이 계산기는 다음 식으로 구합니다.</p>
+    <blockquote><p>고객 결제액 = (도매 원가 + 도매 배송비 개당 분담 + 포장·기타) ÷ (1 ÷ 1.1 − 수수료율)<br>적자 방지 최소 판매가 = 고객 결제액 − 고객 부담 배송비</p></blockquote>
+    <p>예를 들어 도매 원가 8,091원, 도매 배송비 개당 분담 1,364원(MOQ 2), 수수료 5%라면 필요한 결제액은 약 11,005원입니다. 무료배송으로 팔고 있다면 판매가가 이 아래로 내려가는 순간 손해입니다. 프로모션으로 가격을 낮출 때는 이 숫자를 먼저 확인하세요.</p>
+
+    <h2>MOQ별로 무엇이 달라지나</h2>
+    <p>아래 표는 도매 단가 8,900원, 도매 배송비 3,000원 선결제, 판매가 19,900원 무료배송, 수수료 5%, 일반과세 기준입니다. MOQ가 커질수록 개당 배송비 부담은 줄지만, 첫 주문에 나가는 현금은 커집니다.</p>
+    <table>
+      <tr><th>MOQ</th><th>개당 배송비 분담</th><th>최소 매입 총액</th><th>1개 판매 순이익</th><th>첫 주문 1개 판매 현금 수지</th><th>첫 매입 회수 판매량</th></tr>
+      <tr><td>1개</td><td>2,727원</td><td>11,900원</td><td>약 6,278원</td><td>약 +7,005원</td><td>2개</td></tr>
+      <tr><td>2개</td><td>1,364원</td><td>20,800원</td><td>약 7,641원</td><td>약 −1,895원</td><td>3개</td></tr>
+      <tr><td>3개</td><td>909원</td><td>29,700원</td><td>약 8,096원</td><td>약 −10,795원</td><td>4개</td></tr>
+      <tr><td>5개</td><td>545원</td><td>47,500원</td><td>약 8,460원</td><td>약 −28,595원</td><td>6개</td></tr>
+    </table>
+    <p class="small muted">위 표는 이해를 돕기 위한 예시입니다. 실제 금액은 카테고리 요율, 도매처 결제 조건, 반품률에 따라 달라집니다.</p>
+    <p>표를 보면 MOQ 1과 MOQ 5의 개당 순이익 차이는 2,200원 정도인데, 첫 주문에 나가는 현금 차이는 35,000원이 넘습니다. 월 100만 원대 수익을 노리는 단계에서는 <b>개당 마진 몇백 원보다 현금 회전이 중요</b>합니다. MOQ가 큰 상품은 마진이 좋아 보여도 자금이 묶여 다음 상품을 못 넣게 만듭니다.</p>
+
+    <h2>등록 전 확인할 것</h2>
+    <ul>
+      <li>도매처의 MOQ와 배송비 부담 주체(선결제·착불·무료 조건)를 캡처해 둔다.</li>
+      <li>도매가가 부가세 포함인지 별도인지 확인한다. 별도라면 1.1을 곱한 값을 도매 단가에 넣는다.</li>
+      <li>마켓 수수료율을 카테고리 기준으로 확인한다.</li>
+      <li>반품 시 왕복 배송비를 누가 부담하는지 확인한다. 도매처가 받지 않으면 내 부담이다.</li>
+      <li>MOQ 전량이 팔릴 때까지 걸리는 기간을 예상한다. 3개월이 넘으면 다른 상품을 먼저 본다.</li>
+    </ul>
+
+    <h2>상품명과 가격은 같이 봐야 한다</h2>
+    <p>마진이 좋아도 상품명이 검색에서 밀리면 팔리지 않고, 상품명이 좋아도 마진이 없으면 팔수록 손해입니다. 가격을 정했으면 <a href="/product-name-checker">상품명 클린 검수기</a>로 금칙어·반복 단어·바이트를 확인하고, 가격 구조가 궁금하면 <a href="/margin-calculator">마진·수수료 계산기</a>로 수수료·광고비를 포함한 순수익을 함께 보세요.</p>
+  </div>
+
+  <div class="prose" style="margin-top:22px">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>MOQ가 1이 아닌 상품은 등록하지 않는 게 좋나요?</summary>
+        <p>그렇지 않습니다. MOQ가 커도 판매가 빠르게 나가는 상품이면 유리합니다. 판단 기준은 <b>MOQ 전량이 팔릴 때까지 걸리는 기간</b>과 <b>그동안 묶이는 현금</b>입니다. 이 계산기의 "첫 매입 회수에 필요한 판매량"이 내 월 판매량보다 크다면 그 상품은 현금을 오래 잡아둡니다.</p>
+      </details>
+      <details>
+        <summary>도매 배송비를 고객에게 받으면 계산이 달라지나요?</summary>
+        <p>고객 부담 배송비 칸에 받는 금액을 넣으면 됩니다. 다만 도매처에 내는 배송비와 고객에게 받는 배송비는 별개입니다. 고객에게 3,000원을 받고 도매처에 3,000원을 내면 배송은 본전이지만, 마켓 수수료는 고객이 낸 3,000원에도 붙습니다.</p>
+      </details>
+      <details>
+        <summary>손익분기 판매가보다 싸게 파는 경우가 있나요?</summary>
+        <p>리뷰와 판매 실적을 쌓는 초기에는 일부러 마진을 줄이기도 합니다. 다만 그 기간과 한도를 정해 두지 않으면 계속 새는 구조가 됩니다. 손익분기 판매가를 확인하고, 그 아래로 내려가는 기간을 정해 두세요.</p>
+      </details>
+      <details>
+        <summary>계산 결과와 정산 금액이 달라요.</summary>
+        <p>쿠폰 부담, 카테고리별 요율, 반품·교환, 부가세 처리 방식 때문에 차이가 납니다. 판매자센터 정산 내역에서 실제 수수료와 입금액을 확인해 요율과 원가를 조정하면 오차가 줄어듭니다.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="section" style="padding-left:0;padding-right:0">
+    <h2>함께 쓰면 좋은 계산기</h2>
+    <div class="grid">
+      <a class="card tool-card" href="/margin-calculator">
+        <h3>마진·수수료 계산기</h3>
+        <p>광고비·포장비까지 넣은 건당 순수익과 월 예상 수익을 보고 싶을 때.</p>
+        <span class="go">계산하기 →</span>
+      </a>
+      <a class="card tool-card" href="/product-name-checker">
+        <h3>상품명 금칙어 검수기</h3>
+        <p>가격을 정했으면 상품명에서 금칙어·3회 반복·바이트를 확인하세요.</p>
+        <span class="go">검사하기 →</span>
+      </a>
+      <a class="card tool-card" href="/guide/margin-basics">
+        <h3>마진 계산 5단계</h3>
+        <p>수수료·배송비·광고비를 빠뜨리지 않고 계산하는 순서.</p>
+        <span class="go">읽기 →</span>
+      </a>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="mailto:shinhye7425@gmail.com">shinhye7425@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+        <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+        <li><a href="/consignment-margin">위탁 마진·MOQ 역산기</a></li>
+        <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+        <li><a href="/product-name-checker">상품명 금칙어 검수기</a></li>
+        <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+        <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+        <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+        <li><a href="/guide/margin-basics">마진 계산 5단계: 수수료·배송비·광고비까지 넣는 법</a></li>
+        <li><a href="/guide/product-name-100byte">100바이트 상품명 작성법: 노출과 클릭을 동시에</a></li>
+        <li><a href="/guide/shortform-income">숏폼 수익 구조: RPM·CPM·협찬 단가 이해하기</a></li>
+        <li><a href="/about">사이트 소개</a></li>
+        <li><a href="/contact">문의하기</a></li>
+        <li><a href="/terms">이용약관</a></li>
+        <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수익·세금은 계약과 정책에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/common.js?v=20261214b"></script>
+<script src="/js/consignment.js?v=20261214b"></script>
+</body>
+</html>
