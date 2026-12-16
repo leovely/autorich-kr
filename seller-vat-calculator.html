@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>셀러 부가세 예상 계산기 — 일반·간이과세 납부세액 | AutoRich</title>
+<meta name="description" content="결제금액과 매입을 넣으면 신고기간 부가세 예상 납부액이 바로 나옵니다. 일반과세 매출세액·매입세액 공제, 간이과세 업종별 부가율(15~40%)과 4,800만 원 납부의무 면제 판정, 카드 발행세액공제까지 반영한 셀러용 무료 계산기.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/seller-vat-calculator">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="셀러 부가세 예상 계산기 — 일반·간이과세 납부세액 | AutoRich">
+<meta property="og:description" content="결제금액과 매입을 넣으면 신고기간 부가세 예상 납부액이 바로 나옵니다. 일반과세 매출세액·매입세액 공제, 간이과세 업종별 부가율(15~40%)과 4,800만 원 납부의무 면제 판정까지 반영했습니다.">
+<meta property="og:url" content="https://autorich.kr/seller-vat-calculator">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="셀러 부가세 예상 계산기 — 일반·간이과세 납부세액 | AutoRich">
+<meta name="twitter:description" content="결제금액과 매입을 넣으면 신고기간 부가세 예상 납부액이 바로 나옵니다. 일반·간이과세, 업종별 부가율, 납부의무 면제 판정까지 한 번에.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/style.css?v=20261214c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "셀러 부가세 예상 계산기 — 일반·간이과세 납부세액", "url": "https://autorich.kr/seller-vat-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "browserRequirements": "자바스크립트가 켜진 최신 웹 브라우저", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "inLanguage": "ko-KR", "isAccessibleForFree": true}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "간이과세자인데 매출이 4,800만 원이 안 되면 신고도 안 해도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "납부의무만 면제되고 신고 의무는 남습니다. 신고를 계속 하지 않으면 국세청이 휴·폐업으로 판단해 직권 폐업할 수 있으므로, 무실적이어도 기한 내 신고하는 편이 안전합니다."}}, {"@type": "Question", "name": "정산금을 매출로 넣어야 하나요, 결제금액을 넣어야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "부가세 신고의 매출은 고객이 결제한 금액(부가세 포함)입니다. 마켓 수수료는 매출에서 빼지 말고 매입세액으로 따로 공제받아야 이중공제나 매출 누락이 생기지 않습니다."}}, {"@type": "Question", "name": "이 계산 결과를 그대로 신고해도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "예상액을 잡기 위한 참고값입니다. 실제 신고세액은 과세표준 계산, 신용카드 발행세액공제 요건, 재고매입세액, 가산세 등에 따라 달라지므로 홈택스 신고서나 세무 전문가 확인을 거치세요."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › 셀러 부가세 예상 계산기</div>
+  <h1>셀러 부가세 예상 계산기</h1>
+  <p class="lead muted" style="max-width:760px">신고기간 매출(결제금액)과 매입을 넣으면 <b>부가세로 얼마가 나가는지</b> 먼저 보입니다. 일반과세자는 매출세액에서 매입세액을 빼고, 간이과세자는 업종별 부가율로 계산합니다. 신고 전에 통장에서 얼마를 떼어 둬야 하는지 정해 두세요.</p>
+
+  <div class="calc">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">과세 유형과 금액 입력</h2>
+
+      <div class="field">
+        <label>과세 유형</label>
+        <div class="seg" id="typeSeg">
+          <button type="button" data-type="general" class="on">일반과세자</button>
+          <button type="button" data-type="simple">간이과세자</button>
+        </div>
+        <input type="hidden" id="taxType" value="general">
+        <span class="hint">사업자등록증의 과세 유형을 확인하세요. 직전 연도 공급대가 1억 400만 원 미만 개인사업자가 간이과세 대상입니다.</span>
+      </div>
+
+      <div id="generalBox">
+        <div class="two-col">
+          <div class="field">
+            <label for="period">신고 기간</label>
+            <select id="period">
+              <option value="6" selected>6개월 (1기·2기 확정신고)</option>
+              <option value="12">12개월 (연 합산)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="due">신고 월</label>
+            <select id="due">
+              <option value="1" selected>1월 (2기 · 다음해 1월 25일)</option>
+              <option value="7">7월 (1기 · 7월 25일)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="sales">매출 결제금액 <span class="hint">고객이 결제한 금액 (부가세 포함)</span></label>
+          <div class="input-row"><input type="number" id="sales" value="18000000" min="0" step="100000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+
+        <div class="field">
+          <label for="purchases">매입 (세금계산서·카드 수취) <span class="hint">부가세 포함 금액</span></label>
+          <div class="input-row"><input type="number" id="purchases" value="9000000" min="0" step="100000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">상품 매입, 택배비, 마켓 수수료 세금계산서, 광고비처럼 부가세가 붙은 지출을 합쳐 넣으세요.</span>
+        </div>
+
+        <div class="field">
+          <label for="cardSales">카드·현금영수증 매출 <span class="hint">선택 · 발행세액공제용</span></label>
+          <div class="input-row"><input type="number" id="cardSales" value="0" min="0" step="100000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">마켓 결제는 대부분 카드·간편결제입니다. 카드매출전표·현금영수증 발행분의 1.3%를 세액공제 받습니다(2026년 한도 연 1,000만 원).</span>
+        </div>
+      </div>
+
+      <div id="simpleBox" style="display:none">
+        <div class="field">
+          <label for="simpleSales">연 매출 (공급대가) <span class="hint">부가세 포함, 1월에 연 1회 신고</span></label>
+          <div class="input-row"><input type="number" id="simpleSales" value="60000000" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+
+        <div class="field">
+          <label for="industry">업종 (부가율)</label>
+          <select id="industry">
+            <option value="15">소매업·음식점업 · 15%</option>
+            <option value="20">제조업·농림어업·소화물 운송(택배) · 20%</option>
+            <option value="25">숙박업 · 25%</option>
+            <option value="30">건설·운수창고·정보통신·그 밖의 서비스업 · 30%</option>
+            <option value="40">금융보험·전문과학기술·부동산 관련 서비스·부동산임대 · 40%</option>
+          </select>
+          <span class="hint">온라인 소매 판매는 보통 소매업(15%)입니다. 실제 업종은 사업자등록증의 업태·종목으로 확인하세요.</span>
+        </div>
+
+        <div class="field">
+          <label for="simplePurchases">매입 (세금계산서 수취, 공급대가)</label>
+          <div class="input-row"><input type="number" id="simplePurchases" value="30000000" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">세금계산서를 받은 매입만 공급대가의 0.5%를 공제받습니다. 간이영수증·무증빙 매입은 공제되지 않습니다.</span>
+        </div>
+
+        <div class="field">
+          <label for="simpleCardSales">카드·현금영수증 매출 <span class="hint">선택</span></label>
+          <div class="input-row"><input type="number" id="simpleCardSales" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="resultPanel">
+      <div class="result-hero" id="rHero">
+        <div class="k">예상 납부 부가세 <span class="badge ok" id="rJudge">납부</span></div>
+        <div class="v" id="rPayHero">—</div>
+        <div class="sub" id="rPeriodSub">—</div>
+      </div>
+
+      <div class="rows">
+        <div class="row"><span class="k" id="rBaseK">과세표준 (공급가액)</span><span class="v" id="rBase">—</span></div>
+        <div class="row"><span class="k" id="rOutK">매출세액 (10%)</span><span class="v" id="rOut">—</span></div>
+        <div class="row"><span class="k" id="rInK">매입세액 공제</span><span class="v" id="rIn">—</span></div>
+        <div class="row"><span class="k">카드 발행세액공제</span><span class="v" id="rCard">—</span></div>
+        <div class="row total"><span class="k">예상 납부세액</span><span class="v" id="rPay">—</span></div>
+        <div class="row"><span class="k">매출 대비 실효세율</span><span class="v" id="rEff">—</span></div>
+        <div class="row"><span class="k">매출에 섞인 부가세</span><span class="v" id="rOutPool">—</span></div>
+        <div class="row"><span class="k">월 적립 권장액</span><span class="v" id="rMonth">—</span></div>
+        <div class="row"><span class="k">신고·납부 기한</span><span class="v" id="rDue">—</span></div>
+      </div>
+
+      <div class="btns">
+        <button type="button" class="btn" id="copyResult">결과 복사</button>
+        <a class="btn ghost" href="#how">계산 원리 보기</a>
+      </div>
+      <p class="note" id="rNote" style="margin-top:14px">간이과세자는 연 매출 4,800만 원 미만이면 납부의무가 면제되지만 신고 의무는 남습니다.</p>
+    </div>
+  </div>
+
+  <div class="prose" id="how" style="margin-top:36px">
+    <h2 class="mt-0">부가세는 언제, 얼마나 나오나</h2>
+    <p>부가세는 1년에 한두 번 몰아서 나가는 돈이라, 신고 달이 되어서야 금액을 알게 되는 경우가 많습니다. 그런데 이 돈은 이미 <b>내 통장 안에 섞여 들어와 있는 돈</b>입니다. 결제금액 11,000원 중 1,000원은 내 매출이 아니라 잠시 맡아 둔 세금이기 때문입니다. 미리 계산해 두면 신고철에 다른 돈을 끌어다 쓰는 일이 줄어듭니다.</p>
+    <table>
+      <tr><th>구분</th><th>신고·납부 기한</th><th>대상 기간</th></tr>
+      <tr><td>일반과세자 1기 확정신고</td><td>7월 1일 ~ 7월 25일</td><td>1월 1일 ~ 6월 30일</td></tr>
+      <tr><td>일반과세자 2기 확정신고</td><td>다음해 1월 1일 ~ 1월 25일</td><td>7월 1일 ~ 12월 31일</td></tr>
+      <tr><td>일반과세자 예정고지 (개인)</td><td>4월 25일 · 10월 25일</td><td>직전 과세기간 납부세액의 1/2 (고지서 받은 경우)</td></tr>
+      <tr><td>간이과세자</td><td>1월 1일 ~ 1월 25일</td><td>1월 1일 ~ 12월 31일 (연 1회)</td></tr>
+    </table>
+    <p>일반과세자는 6개월 단위로 두 번, 간이과세자는 1월에 한 번 신고합니다. 간이과세자도 <b>무실적이면 0원 신고</b>를 해야 하며, 계속 신고하지 않으면 직권 폐업될 수 있습니다.</p>
+
+    <h2>일반과세자: 매출세액에서 매입세액을 뺀다</h2>
+    <blockquote><p><b>납부세액 = 매출세액 − 매입세액 − 세액공제</b><br>매출세액 = 공급가액 × 10% (결제금액 ÷ 1.1 × 10%)</p></blockquote>
+    <p>결제금액 1,800만 원이면 공급가액은 약 1,636만 원, 매출세액은 약 164만 원입니다. 여기서 매입 900만 원에 포함된 부가세 약 82만 원을 빼면 약 82만 원이 남습니다. 이 계산에서 셀러가 가장 자주 틀리는 부분은 <b>마켓 수수료</b>입니다. 수수료를 매출에서 빼고 다시 비용으로 넣으면 이중공제가 되고, 매출을 정산금으로 적으면 매출 누락이 됩니다. 매출은 <b>결제금액 총액</b>, 수수료는 <b>매입세액</b>으로 넣으세요.</p>
+    <p>매입세액 공제는 증빙이 있어야 합니다. 세금계산서, 신용카드 매출전표(사업용), 현금영수증(사업용)이 원칙이고, 간이영수증이나 적격증빙 없는 지출은 부가세를 돌려받지 못합니다. 택배비도 계약 형태에 따라 세금계산서가 발행되므로, 월말에 택배사·결제대행사·광고 플랫폼의 세금계산서를 홈택스 매입 목록에서 한 번에 확인해 두면 누락이 줄어듭니다.</p>
+
+    <h2>간이과세자: 공급대가 × 업종별 부가율 × 10%</h2>
+    <blockquote><p><b>납부세액 = 공급대가 × 업종 부가가치율 × 10% − 매입 공급대가 × 0.5%</b></p></blockquote>
+    <p>간이과세자는 매출 전체에 10%를 매기지 않고, 업종 평균 부가가치율을 곱합니다. 그래서 실효 세율이 매출의 1.5%~4% 수준으로 낮습니다.</p>
+    <table>
+      <tr><th>업종</th><th>부가가치율</th><th>매출 대비 세액</th></tr>
+      <tr><td>소매업·재생용 재료수집 및 판매업·음식점업</td><td>15%</td><td>1.5%</td></tr>
+      <tr><td>제조업·농업·임업 및 어업·소화물 전문 운송업</td><td>20%</td><td>2.0%</td></tr>
+      <tr><td>숙박업</td><td>25%</td><td>2.5%</td></tr>
+      <tr><td>건설업·운수 및 창고업(소화물 제외)·정보통신업</td><td>30%</td><td>3.0%</td></tr>
+      <tr><td>금융 및 보험, 전문·과학·기술, 사업시설관리·사업지원 및 임대, 부동산 관련 서비스·부동산임대업</td><td>40%</td><td>4.0%</td></tr>
+      <tr><td>그 밖의 서비스업</td><td>30%</td><td>3.0%</td></tr>
+    </table>
+    <p>온라인에서 상품을 사고파는 셀러는 대부분 <b>소매업(15%)</b>입니다. 연 매출 6,000만 원이면 공제 전 세액이 90만 원이고, 여기서 세금계산서를 받은 매입 3,000만 원의 0.5%(15만 원)를 빼면 75만 원이 됩니다. 같은 매출이라도 업종이 40%라면 240만 원이므로, 사업자등록증의 업종이 실제와 맞는지가 금액을 크게 바꿉니다.</p>
+    <h3>연 매출 4,800만 원 미만이면 납부의무 면제</h3>
+    <p>간이과세자는 해당 과세기간 공급대가 합계가 <b>4,800만 원 미만</b>이면 납부의무가 면제됩니다. 정확히 4,800만 원이면 면제되지 않고, 신규·폐업·과세유형 전환 사업자는 기간을 12개월로 환산해 판단합니다. 면제는 <b>납부</b>만이고 <b>신고 의무는 그대로</b>입니다. 또한 직전 연도 공급대가가 4,800만 원 이상이면 세금계산서 발급 의무가 생기므로, B2B 거래가 늘어나는 시점에는 일반과세로 전환했을 때 매입세액을 살릴 수 있는지 함께 계산해 보세요.</p>
+
+    <h2>카드·현금영수증 매출이 있으면 세액공제를 챙긴다</h2>
+    <p>카드매출전표·현금영수증을 발행한 금액의 <b>1.3%</b>를 납부세액에서 빼줍니다(2026년 12월 31일까지, 한도 연 1,000만 원. 2027년부터는 1%·연 500만 원으로 예정). 마켓 정산금은 대부분 카드·간편결제로 결제되지만, 공제는 <b>내가 발행한 매출전표 기준</b>이라 정산서와 발행 명세를 대조해야 정확합니다. 공제액이 납부세액보다 크면 초과분은 사라지므로(환급되지 않음), 신고서에서 순서를 확인하세요.</p>
+
+    <h2>부가세 통장을 따로 만들어 두기</h2>
+    <p>이 계산기 결과의 <b>월 적립 권장액</b>만큼 정산 계좌에서 부가세 통장으로 자동이체해 두면, 신고 달에 잔고가 마르지 않습니다. 일반과세자는 매출에 섞인 부가세 전액을 적립하고 매입 공제분을 돌려받는 방식이, 간이과세자는 매출의 1.5~4%를 모으는 방식이 계산하기 쉽습니다. 정산 주기와 현금흐름까지 함께 보려면 <a href="/settlement-cashflow-calculator">정산금·운전자본 계산기</a>를 이어서 쓰세요.</p>
+    <p class="small muted">이 계산기는 2026년 12월 기준 부가가치세법(법 제46조·제63조·제69조, 시행령 제109조·제111조)과 국세청 안내를 바탕으로 만든 참고 도구입니다. 과세표준 계산, 재고매입세액, 신고불성실 가산세, 업종 분류는 반영하지 않았습니다.</p>
+  </div>
+
+  <div class="prose" style="margin-top:22px">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>간이과세자인데 매출이 4,800만 원이 안 되면 신고도 안 해도 되나요?</summary>
+        <p>납부의무만 면제되고 신고 의무는 남습니다. 신고를 계속 하지 않으면 국세청이 휴·폐업으로 판단해 직권 폐업할 수 있으므로, 무실적이어도 기한 내 신고하는 편이 안전합니다.</p>
+      </details>
+      <details>
+        <summary>정산금을 매출로 넣어야 하나요, 결제금액을 넣어야 하나요?</summary>
+        <p>부가세 신고의 매출은 고객이 결제한 금액(부가세 포함)입니다. 마켓 수수료는 매출에서 빼지 말고 매입세액으로 따로 공제받아야 이중공제나 매출 누락이 생기지 않습니다.</p>
+      </details>
+      <details>
+        <summary>환급이 나오는 경우도 있나요?</summary>
+        <p>일반과세자는 매입세액이 매출세액보다 크면 환급세액이 발생합니다. 재고를 크게 사들이거나 설비를 들인 기간에 생기며, 환급금은 신고 후 심사를 거쳐 지급됩니다. 간이과세자는 공제세액이 매출세액을 넘어도 초과분이 인정되지 않습니다.</p>
+      </details>
+      <details>
+        <summary>이 계산 결과를 그대로 신고해도 되나요?</summary>
+        <p>예상액을 잡기 위한 참고값입니다. 실제 신고세액은 과세표준 계산, 신용카드 발행세액공제 요건, 재고매입세액, 가산세 등에 따라 달라지므로 홈택스 신고서나 세무 전문가 확인을 거치세요.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="section" style="padding-left:0;padding-right:0">
+    <h2>부가세와 함께 보면 좋은 글</h2>
+    <div class="grid">
+      <a class="card tool-card" href="/guide/seller-vat-income-tax">
+        <h3>부가세·종합소득세 신고 루틴</h3>
+        <p>정산금과 결제금액의 차이, 신고 전 30분 대사 체크리스트.</p>
+        <span class="go">읽기 →</span>
+      </a>
+      <a class="card tool-card" href="/settlement-cashflow-calculator">
+        <h3>정산금·운전자본 계산기</h3>
+        <p>정산이 늦을 때 얼마가 묶이는지, 몇 건까지 감당할 수 있는지.</p>
+        <span class="go">계산하기 →</span>
+      </a>
+      <a class="card tool-card" href="/guide/business-account-card-separation">
+        <h3>사업용 통장·카드 분리</h3>
+        <p>증빙을 남기는 구조를 만들면 매입세액 공제가 저절로 따라옵니다.</p>
+        <span class="go">읽기 →</span>
+      </a>
+      <a class="card tool-card" href="/margin-calculator">
+        <h3>마진·수수료 계산기</h3>
+        <p>부가세를 뺀 실제 순수익과 손익분기 판매가를 먼저 확인하세요.</p>
+        <span class="go">계산하기 →</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:0;padding-left:0;padding-right:0">
+    <div class="grid">
+      <a class="card tool-card" href="/guide/fixed-cost-audit">
+        <div class="icon">📉</div>
+        <h3>고정비 3년 총비용</h3>
+        <p>통신·인터넷·렌탈·구독을 회수 개월로 판단하는 법. 부가세 신고 전에 줄일 비용부터 정리하세요.</p>
+        <span class="go">읽기 →</span>
+      </a>
+      <a class="card tool-card" href="/guide/one-person-office-cost">
+        <div class="icon">🏢</div>
+        <h3>1인 사무실 비용</h3>
+        <p>자택·비상주·공유오피스를 1년 총비용으로 비교. 사무실 임차료도 매입세액 공제 대상입니다.</p>
+        <span class="go">읽기 →</span>
+      </a>
+      <a class="card tool-card" href="/guide/certificate-verify-and-use">
+        <div class="icon">📜</div>
+        <h3>자격증 검증과 활용</h3>
+        <p>민간자격 구분과 과장광고 피하는 확인 순서. 부업 비용을 새기 전에 읽어 보세요.</p>
+        <span class="go">읽기 →</span>
+      </a>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="mailto:shinhye7425@gmail.com">shinhye7425@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+        <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+        <li><a href="/consignment-margin">위탁 마진·MOQ 역산기</a></li>
+        <li><a href="/seller-vat-calculator">셀러 부가세 예상 계산기</a></li>
+        <li><a href="/settlement-cashflow-calculator">정산금·운전자본 계산기</a></li>
+        <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+        <li><a href="/product-name-checker">상품명 금칙어 검수기</a></li>
+        <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+        <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+        <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+        <li><a href="/guide/margin-basics">마진 계산 5단계: 수수료·배송비·광고비까지 넣는 법</a></li>
+        <li><a href="/guide/seller-vat-income-tax">부가세·종합소득세: 신고 전 30분 대사</a></li>
+        <li><a href="/guide/marketplace-settlement-cashflow">정산 주기와 현금흐름</a></li>
+        <li><a href="/about">사이트 소개</a></li>
+        <li><a href="/contact">문의하기</a></li>
+        <li><a href="/terms">이용약관</a></li>
+        <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수익·세금은 계약과 정책에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/common.js?v=20261214c"></script>
+<script src="/js/vat-seller.js?v=20261216a"></script>
+</body>
+</html>
