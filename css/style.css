@@ -287,3 +287,80 @@ input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; marg
   .row .v { flex: 0 0 auto; }
   .btns .btn { flex: 1 1 auto; }
 }
+
+/* 자가진단 체크리스트 */
+.check-overview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .check-overview { grid-template-columns: 1fr; } }
+.check-stat {
+  font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+  background: #fff; border: 1px solid var(--line); border-radius: 14px;
+  padding: 15px 16px; box-shadow: var(--shadow);
+  transition: border-color .15s, transform .15s;
+}
+.check-stat:hover { border-color: var(--brand); transform: translateY(-2px); }
+.check-stat.on { border-color: var(--brand); box-shadow: 0 0 0 2px rgba(15, 118, 110, .16), var(--shadow); }
+.check-stat .t { display: flex; align-items: center; gap: 8px; font-size: .84rem; font-weight: 700; color: var(--ink-2); }
+.check-stat .t .n { margin-left: auto; font-size: .74rem; font-weight: 700; color: var(--brand-dark); background: var(--brand-soft); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.check-stat .score { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.check-stat .score b { font-size: 1.42rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+.check-stat .meter { display: block; margin: 10px 0 6px; }
+.check-stat .sub { display: block; font-size: .78rem; color: var(--muted); }
+
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 24px; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.tabs [role="tab"] {
+  font: inherit; font-size: .92rem; font-weight: 700; cursor: pointer;
+  color: var(--ink-2); background: #eef2f6; border: 1px solid var(--line); border-bottom: 0;
+  border-radius: 12px 12px 0 0; padding: 11px 16px;
+}
+.tabs [role="tab"]:hover { color: var(--brand-dark); }
+.tabs [role="tab"][aria-selected="true"] { background: #fff; color: var(--brand-dark); box-shadow: inset 0 3px 0 var(--brand); }
+.tabs [role="tab"] .cnt { margin-left: 6px; font-size: .76rem; color: var(--muted); }
+.tabs [role="tab"][aria-selected="true"] .cnt { color: var(--brand); }
+.tab-panel { display: none; }
+.tab-panel.on { display: block; }
+
+.checklist { list-style: none; padding: 0; margin: 14px 0 0; }
+.checklist li[data-key] { margin: 0; border-bottom: 1px solid var(--line); }
+.checklist li[data-key]:last-child { border-bottom: 0; }
+.check-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 2px; cursor: pointer; }
+.check-item input[type="checkbox"] { flex: 0 0 auto; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--brand); cursor: pointer; }
+.check-text { display: block; min-width: 0; }
+.check-text b { display: block; font-size: .94rem; font-weight: 700; line-height: 1.5; color: var(--ink); }
+.check-text small { display: block; margin-top: 3px; font-size: .8rem; line-height: 1.55; }
+.check-item input:checked + .check-text b { color: var(--brand-dark); }
+.check-item input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+.check-actions { list-style: none; padding: 0; margin: 8px 0 0; }
+.check-actions li { margin: 0 0 8px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: #f8fafc; }
+.check-actions .act-t { display: block; font-size: .88rem; font-weight: 700; color: var(--ink); line-height: 1.45; }
+.check-actions p { margin: 4px 0 8px; font-size: .83rem; color: var(--ink-2); line-height: 1.55; }
+.act-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.act-links a { font-size: .79rem; font-weight: 700; color: var(--brand-dark); border: 1px solid var(--brand); border-radius: 999px; padding: 4px 10px; background: #fff; }
+.act-links a:hover { background: var(--brand-soft); text-decoration: none; }
+.all-good { border: 1px dashed #9fd3cc; background: var(--brand-soft); color: var(--brand-dark); border-radius: 12px; padding: 12px 14px; font-size: .86rem; font-weight: 600; line-height: 1.55; }
+
+.rel-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.rel-links a {
+  display: inline-flex; align-items: center; font-size: .82rem; font-weight: 700;
+  color: var(--brand-dark); background: #fff; border: 1px solid var(--line);
+  border-radius: 10px; padding: 7px 11px; box-shadow: var(--shadow);
+}
+.rel-links a:hover { border-color: var(--brand); background: var(--brand-soft); text-decoration: none; }
+
+/* 체크리스트 유도 배너 */
+.cta-banner {
+  display: flex; align-items: center; gap: 14px; margin-top: 22px; padding: 18px 22px;
+  border-radius: var(--radius); background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; box-shadow: var(--shadow);
+}
+.cta-banner:hover { text-decoration: none; filter: brightness(1.06); }
+.cta-banner .ic { flex: 0 0 auto; font-size: 1.5rem; line-height: 1; }
+.cta-banner .body { flex: 1 1 auto; min-width: 0; }
+.cta-banner b { display: block; font-size: .98rem; line-height: 1.4; letter-spacing: -.01em; }
+.cta-banner small { display: block; margin-top: 2px; font-size: .82rem; line-height: 1.5; color: #d5efeb; }
+.cta-banner .go { flex: 0 0 auto; font-size: .84rem; font-weight: 800; color: var(--brand-dark); background: #fff; border-radius: 999px; padding: 8px 14px; white-space: nowrap; }
+@media (max-width: 620px) {
+  .cta-banner { flex-wrap: wrap; padding: 16px 18px; gap: 10px; }
+  .cta-banner .go { width: 100%; text-align: center; }
+  .tabs [role="tab"] { padding: 10px 12px; font-size: .86rem; }
+}
