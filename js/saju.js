@@ -1003,6 +1003,18 @@
     var y = $('birthYear'); if (y) y.focus();
   }
 
+  function autoRun() {
+    // 입력이 모두 갖춰지면 결과를 바로 갱신 (버튼을 누르지 않아도 자동 계산)
+    var err = validate(readForm());
+    if (!err) { run({}); return; }
+    if (state.lastChart) {
+      // 날짜가 더 이상 유효하지 않으면 이전 결과를 숨겨 혼동을 막는다
+      state.lastChart = null; state.lastFortune = null;
+      $('sajuSummary').hidden = true; $('sajuDetail').hidden = true; $('sajuEmpty').hidden = false;
+      showError(err === '생년월일을 모두 선택해 주세요.' ? '' : err);
+    }
+  }
+
   function init() {
     if (!$('sajuForm')) return;
     buildYearOptions();
@@ -1021,7 +1033,7 @@
       if ($('birthLeap')) $('birthLeap').checked = false;
       refreshLeapUI();
       refreshDayOptions(true);
-      if (state.lastChart) run({});
+      autoRun();
     });
 
     var gSeg = $('genderSeg');
@@ -1030,19 +1042,19 @@
       if (!b) return;
       state.gender = b.getAttribute('data-gender');
       setSeg('genderSeg', 'data-gender', state.gender);
-      if (state.lastChart) run({});
+      autoRun();
     });
 
     ['birthYear', 'birthMonth'].forEach(function (id) {
       $(id).addEventListener('change', function () {
         refreshLeapUI();
         refreshDayOptions(true);
-        if (state.lastChart) run({});
+        autoRun();
       });
     });
-    $('birthLeap').addEventListener('change', function () { refreshDayOptions(true); if (state.lastChart) run({}); });
-    $('birthDay').addEventListener('change', function () { if (state.lastChart) run({}); });
-    $('birthHour').addEventListener('change', function () { if (state.lastChart) run({}); });
+    $('birthLeap').addEventListener('change', function () { refreshDayOptions(true); autoRun(); });
+    $('birthDay').addEventListener('change', function () { autoRun(); });
+    $('birthHour').addEventListener('change', function () { autoRun(); });
 
     document.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('[data-act]') : null;
