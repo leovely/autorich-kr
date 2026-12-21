@@ -1,0 +1,1019 @@
+<!--meta
+{
+  "site": "autorich.kr",
+  "type": "calculator",
+  "status": "published",
+  "title": "육아휴직 급여·부모급여·아동수당 통합 계산기 (2026~2027)",
+  "slug": "childcare-benefit-calculator",
+  "category": "육아·가족 > 육아지원 계산기",
+  "summary": "2026~2027년 기준 육아휴직 급여(일반·6+6 부모육아휴직제·한부모), 부모급여, 아동수당을 한 번에 계산하는 통합 모의계산기와 신청 가이드.",
+  "tags": [
+    "육아휴직급여",
+    "6+6 부모육아휴직제",
+    "한부모 육아휴직",
+    "부모급여",
+    "아동수당",
+    "아이맞이지원금",
+    "아동기본수당",
+    "2026",
+    "2027"
+  ],
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "author": "AutoRich 편집",
+  "canonical": "https://autorich.kr/childcare-benefit-calculator",
+  "keywords": [
+    "육아휴직 급여 계산기",
+    "부모급여 계산",
+    "아동수당 2027",
+    "6+6 육아휴직",
+    "육아휴직 급여 2026"
+  ]
+}
+-->
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>육아휴직 급여·부모급여·아동수당 통합 계산기 (2026~2027) | AutoRich</title>
+<meta name="description" content="월 통상임금과 자녀 나이만 넣으면 2026~2027년 기준 육아휴직 급여(6+6 부모육아휴직제·한부모 특례), 부모급여, 아동수당을 한 번에 계산합니다. 신청 기한과 2027년 출생아 제도 개편까지 정리.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/childcare-benefit-calculator">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="육아휴직 급여·부모급여·아동수당 통합 계산기 (2026~2027) | AutoRich">
+<meta property="og:description" content="월 통상임금과 자녀 나이만 넣으면 2026~2027년 기준 육아휴직 급여(6+6 부모육아휴직제·한부모 특례), 부모급여, 아동수당을 한 번에 계산합니다. 신청 기한과 2027년 출생아 제도 개편까지 정리.">
+<meta property="og:url" content="https://autorich.kr/childcare-benefit-calculator">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="육아휴직 급여·부모급여·아동수당 통합 계산기 (2026~2027) | AutoRich">
+<meta name="twitter:description" content="월 통상임금과 자녀 나이만 넣으면 2026~2027년 기준 육아휴직 급여(6+6 부모육아휴직제·한부모 특례), 부모급여, 아동수당을 한 번에 계산합니다. 신청 기한과 2027년 출생아 제도 개편까지 정리.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<style>
+/* AutoRich (오토리치) — autorich.kr */
+:root {
+  --ink: #0e1726;
+  --ink-2: #263349;
+  --muted: #5d6b80;
+  --line: #e3e8ef;
+  --bg: #f6f8fa;
+  --card: #ffffff;
+  --brand: #0f766e;
+  --brand-dark: #0b5b55;
+  --brand-soft: #e6f4f1;
+  --accent: #f59e0b;
+  --accent-soft: #fff7e6;
+  --danger: #dc2626;
+  --ok: #15803d;
+  --radius: 16px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px rgba(16, 24, 40, .06);
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Malgun Gothic", "맑은 고딕", "Noto Sans KR", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.7;
+  font-size: 16px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3, h4 { line-height: 1.35; letter-spacing: -.02em; margin: 0 0 .6em; }
+h1 { font-size: clamp(1.6rem, 4.2vw, 2.35rem); }
+h2 { font-size: clamp(1.28rem, 3vw, 1.6rem); margin-top: 2.2em; }
+h3 { font-size: 1.12rem; margin-top: 1.8em; }
+p { margin: 0 0 1em; }
+ul, ol { padding-left: 1.25em; margin: 0 0 1em; }
+li { margin-bottom: .45em; }
+small { color: var(--muted); }
+code { background: #eef2f6; padding: .1em .4em; border-radius: 6px; font-size: .92em; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2.4em 0; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 780px; }
+
+/* header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, .92);
+  backdrop-filter: saturate(180%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px; gap: 16px;
+}
+.logo { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 1.12rem; color: var(--ink); letter-spacing: -.03em; }
+.logo:hover { text-decoration: none; }
+.logo-mark {
+  width: 28px; height: 28px; border-radius: 9px;
+  background: linear-gradient(135deg, var(--brand), #14b8a6);
+  display: grid; place-items: center; color: #fff; font-size: 15px; font-weight: 800;
+}
+.logo small { display: block; font-size: .62rem; font-weight: 600; color: var(--muted); letter-spacing: .06em; }
+.nav { display: flex; align-items: center; gap: 22px; }
+.nav a { color: var(--ink-2); font-size: .94rem; font-weight: 600; }
+.nav a:hover { color: var(--brand); text-decoration: none; }
+.nav-toggle {
+  display: none; border: 1px solid var(--line); background: #fff; border-radius: 10px;
+  width: 40px; height: 40px; font-size: 1.1rem; cursor: pointer; color: var(--ink);
+}
+@media (max-width: 760px) {
+  .nav { display: none; position: absolute; left: 0; right: 0; top: 64px; background: #fff;
+    border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start;
+    gap: 0; padding: 8px 20px 16px; box-shadow: var(--shadow); }
+  .nav.open { display: flex; }
+  .nav a { padding: 10px 0; width: 100%; border-bottom: 1px solid #f1f4f8; }
+  .nav-toggle { display: grid; place-items: center; }
+}
+
+/* hero */
+.hero { padding: 56px 0 32px; background:
+  radial-gradient(900px 320px at 12% -10%, #e6f4f1 0%, transparent 60%),
+  radial-gradient(700px 300px at 100% 0%, #fff4dd 0%, transparent 55%); }
+.hero h1 { margin-bottom: .35em; }
+.hero .lead { font-size: 1.06rem; color: var(--ink-2); max-width: 620px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--brand-soft); color: var(--brand-dark);
+  font-size: .8rem; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+  margin-bottom: 18px; letter-spacing: .01em;
+}
+.hero-stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.hero-stats span {
+  background: #fff; border: 1px solid var(--line); border-radius: 999px;
+  padding: 7px 14px; font-size: .86rem; color: var(--ink-2); box-shadow: var(--shadow);
+}
+.hero-stats b { color: var(--brand); }
+
+/* cards */
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.card h3 { margin-top: 0; }
+.tool-card { display: flex; flex-direction: column; transition: transform .15s ease, box-shadow .15s ease; }
+.tool-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(16, 24, 40, .10); text-decoration: none; }
+.tool-card .icon {
+  width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+  background: var(--brand-soft); color: var(--brand-dark); font-size: 21px; margin-bottom: 14px;
+}
+.tool-card h3 { color: var(--ink); font-size: 1.06rem; margin-bottom: .35em; }
+.tool-card p { color: var(--muted); font-size: .92rem; margin-bottom: 1em; }
+.tool-card .go { margin-top: auto; font-size: .88rem; font-weight: 700; color: var(--brand); }
+
+/* calculator */
+.calc {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 20px; align-items: start;
+  margin: 26px 0 10px;
+}
+@media (max-width: 860px) { .calc { grid-template-columns: 1fr; } }
+.panel {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.panel h2, .panel h3 { margin-top: 0; }
+.field { margin-bottom: 15px; }
+.field:last-child { margin-bottom: 0; }
+.field label, .field .label { display: block; font-size: .88rem; font-weight: 700; color: var(--ink-2); margin-bottom: 6px; }
+.field .hint { font-size: .78rem; color: var(--muted); font-weight: 500; margin-top: 4px; display: block; }
+.input-row { display: flex; gap: 8px; align-items: stretch; }
+input[type="number"], input[type="text"], select, textarea {
+  width: 100%; font: inherit; font-size: .95rem; color: var(--ink);
+  background: #fff; border: 1px solid #cfd8e3; border-radius: 10px; padding: 11px 12px;
+  outline: none; transition: border-color .12s, box-shadow .12s;
+}
+input[type="number"]:focus, input[type="text"]:focus, select:focus, textarea:focus {
+  border-color: var(--brand); box-shadow: 0 0 0 3px rgba(15, 118, 110, .12);
+}
+.input-row .unit {
+  display: grid; place-items: center; padding: 0 12px; background: #f1f5f9;
+  border: 1px solid #cfd8e3; border-left: 0; border-radius: 0 10px 10px 0; font-size: .85rem; color: var(--muted);
+}
+.input-row input { border-radius: 10px 0 0 10px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 520px) { .two-col { grid-template-columns: 1fr; } }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button {
+  font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer;
+  border: 1px solid #cfd8e3; background: #fff; color: var(--ink-2);
+  border-radius: 999px; padding: 6px 12px;
+}
+.seg button:hover { border-color: var(--brand); color: var(--brand-dark); }
+.seg button.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+/* results */
+.result-hero {
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; border-radius: 14px; padding: 20px; margin-bottom: 14px;
+}
+.result-hero .k { font-size: .82rem; opacity: .85; font-weight: 600; }
+.result-hero .v { font-size: clamp(1.7rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.2; }
+.result-hero .sub { font-size: .86rem; opacity: .9; margin-top: 4px; }
+.result-hero.bad { background: linear-gradient(135deg, #b91c1c, #991b1b); }
+.result-hero.warn { background: linear-gradient(135deg, #b45309, #92400e); }
+.rows { border-top: 1px solid var(--line); }
+.row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.row .k { color: var(--muted); }
+.row .v { font-weight: 700; font-variant-numeric: tabular-nums; }
+.row.total { font-size: 1rem; }
+.row.total .v { color: var(--brand-dark); }
+.row.neg .v { color: var(--danger); }
+.badge { display: inline-block; font-size: .74rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+.badge.ok { background: #dcfce7; color: var(--ok); }
+.badge.bad { background: #fee2e2; color: var(--danger); }
+.badge.warn { background: var(--accent-soft); color: #b45309; }
+.note { font-size: .82rem; color: var(--muted); background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px; padding: 12px 14px; }
+.note.warn { background: #fffaf0; border-color: #f5d9a8; color: #8a5a08; }
+.btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 6px; justify-content: center;
+  font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer;
+  border: 1px solid var(--brand); background: var(--brand); color: #fff;
+  border-radius: 10px; padding: 10px 16px;
+}
+.btn:hover { background: var(--brand-dark); text-decoration: none; }
+.btn.ghost { background: #fff; color: var(--brand-dark); }
+.btn.ghost:hover { background: var(--brand-soft); }
+.btn:disabled { opacity: .5; cursor: default; }
+
+/* gauge / meter */
+.meter { height: 10px; background: #e9eef4; border-radius: 999px; overflow: hidden; margin: 8px 0 6px; }
+.meter > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; transition: width .2s; }
+.meter.over > i { background: linear-gradient(90deg, #f59e0b, #dc2626); }
+
+/* prose */
+.prose { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 4vw, 40px); box-shadow: var(--shadow); }
+.prose h2 { margin-top: 2em; padding-top: .2em; }
+.prose h2:first-of-type { margin-top: 1.2em; }
+.prose h3 { color: var(--ink); }
+.prose table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 1em 0 1.4em; }
+.prose th, .prose td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+.prose th { background: #f3f7f6; font-weight: 700; }
+.prose blockquote { margin: 1.2em 0; padding: 12px 16px; background: var(--brand-soft); border-left: 3px solid var(--brand); border-radius: 0 10px 10px 0; }
+.prose blockquote p:last-child { margin-bottom: 0; }
+.prose .toc { background: #f8fafc; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; font-size: .9rem; }
+.prose .toc ol { margin: 0; }
+
+/* misc sections */
+.section { padding: 44px 0; }
+.section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.section-title h2 { margin: 0; }
+.section-title a { font-size: .88rem; font-weight: 700; }
+.faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details[open] summary { margin-bottom: 8px; }
+.faq p:last-child { margin-bottom: 0; }
+.breadcrumb { font-size: .84rem; color: var(--muted); padding: 18px 0 0; }
+.breadcrumb a { color: var(--muted); }
+.updated { font-size: .82rem; color: var(--muted); }
+
+/* footer */
+.site-footer { margin-top: 60px; background: #0e1726; color: #cbd5e1; padding: 44px 0 30px; font-size: .9rem; }
+.site-footer a { color: #e2e8f0; }
+.site-footer a:hover { color: #fff; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
+@media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 22px; } }
+.site-footer .logo { color: #fff; }
+.site-footer .logo small { color: #94a3b8; }
+.site-footer ul { list-style: none; padding: 0; margin: 0; }
+.site-footer li { margin-bottom: 8px; }
+.site-footer h4 { color: #fff; font-size: .9rem; letter-spacing: .02em; }
+.footer-bottom { border-top: 1px solid #1e293b; margin-top: 30px; padding-top: 18px; color: #94a3b8; font-size: .82rem; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* utilities */
+.mt-0 { margin-top: 0 !important; }
+.center { text-align: center; }
+.muted { color: var(--muted); }
+.small { font-size: .86rem; }
+.nowrap { white-space: nowrap; }
+.skip { position: absolute; left: -9999px; }
+@media print { .site-header, .site-footer, .btns { display: none; } body { background: #fff; } }
+
+/* 검수기 하이라이트 · 칩 */
+.preview {
+  background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px;
+  padding: 12px 14px; font-size: .95rem; line-height: 1.95; min-height: 52px; word-break: break-all;
+}
+.preview mark {
+  background: #fef3c7; color: #92400e; padding: 1px 2px; border-radius: 4px; font-weight: 700;
+}
+.preview mark.bad {
+  background: #fee2e2; color: #b91c1c; text-decoration: underline wavy #dc2626;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips .badge { font-size: .8rem; padding: 4px 10px; font-weight: 700; }
+.chips .badge small { font-weight: 600; }
+
+/* 숫자 입력 스피너 정리 */
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+/* 작은 화면 보정 */
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  .hero { padding: 36px 0 22px; }
+  .panel { padding: 18px; }
+  .result-hero { padding: 16px; }
+  .prose { padding: 18px; }
+  .site-header .wrap { height: 58px; }
+  .nav { top: 58px; }
+}
+
+/* 좁은 화면에서 표 가로 스크롤 */
+@media (max-width: 620px) {
+  .prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .prose th, .prose td { white-space: nowrap; }
+  .row { font-size: .88rem; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 0 auto; }
+  .btns .btn { flex: 1 1 auto; }
+}
+
+/* 자가진단 체크리스트 */
+.check-overview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .check-overview { grid-template-columns: 1fr; } }
+.check-stat {
+  font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+  background: #fff; border: 1px solid var(--line); border-radius: 14px;
+  padding: 15px 16px; box-shadow: var(--shadow);
+  transition: border-color .15s, transform .15s;
+}
+.check-stat:hover { border-color: var(--brand); transform: translateY(-2px); }
+.check-stat.on { border-color: var(--brand); box-shadow: 0 0 0 2px rgba(15, 118, 110, .16), var(--shadow); }
+.check-stat .t { display: flex; align-items: center; gap: 8px; font-size: .84rem; font-weight: 700; color: var(--ink-2); }
+.check-stat .t .n { margin-left: auto; font-size: .74rem; font-weight: 700; color: var(--brand-dark); background: var(--brand-soft); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.check-stat .score { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.check-stat .score b { font-size: 1.42rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+.check-stat .meter { display: block; margin: 10px 0 6px; }
+.check-stat .sub { display: block; font-size: .78rem; color: var(--muted); }
+
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 24px; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.tabs [role="tab"] {
+  font: inherit; font-size: .92rem; font-weight: 700; cursor: pointer;
+  color: var(--ink-2); background: #eef2f6; border: 1px solid var(--line); border-bottom: 0;
+  border-radius: 12px 12px 0 0; padding: 11px 16px;
+}
+.tabs [role="tab"]:hover { color: var(--brand-dark); }
+.tabs [role="tab"][aria-selected="true"] { background: #fff; color: var(--brand-dark); box-shadow: inset 0 3px 0 var(--brand); }
+.tabs [role="tab"] .cnt { margin-left: 6px; font-size: .76rem; color: var(--muted); }
+.tabs [role="tab"][aria-selected="true"] .cnt { color: var(--brand); }
+.tab-panel { display: none; }
+.tab-panel.on { display: block; }
+
+.checklist { list-style: none; padding: 0; margin: 14px 0 0; }
+.checklist li[data-key] { margin: 0; border-bottom: 1px solid var(--line); }
+.checklist li[data-key]:last-child { border-bottom: 0; }
+.check-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 2px; cursor: pointer; }
+.check-item input[type="checkbox"] { flex: 0 0 auto; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--brand); cursor: pointer; }
+.check-text { display: block; min-width: 0; }
+.check-text b { display: block; font-size: .94rem; font-weight: 700; line-height: 1.5; color: var(--ink); }
+.check-text small { display: block; margin-top: 3px; font-size: .8rem; line-height: 1.55; }
+.check-item input:checked + .check-text b { color: var(--brand-dark); }
+.check-item input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+.check-actions { list-style: none; padding: 0; margin: 8px 0 0; }
+.check-actions li { margin: 0 0 8px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: #f8fafc; }
+.check-actions .act-t { display: block; font-size: .88rem; font-weight: 700; color: var(--ink); line-height: 1.45; }
+.check-actions p { margin: 4px 0 8px; font-size: .83rem; color: var(--ink-2); line-height: 1.55; }
+.act-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.act-links a { font-size: .79rem; font-weight: 700; color: var(--brand-dark); border: 1px solid var(--brand); border-radius: 999px; padding: 4px 10px; background: #fff; }
+.act-links a:hover { background: var(--brand-soft); text-decoration: none; }
+.all-good { border: 1px dashed #9fd3cc; background: var(--brand-soft); color: var(--brand-dark); border-radius: 12px; padding: 12px 14px; font-size: .86rem; font-weight: 600; line-height: 1.55; }
+
+.rel-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.rel-links a {
+  display: inline-flex; align-items: center; font-size: .82rem; font-weight: 700;
+  color: var(--brand-dark); background: #fff; border: 1px solid var(--line);
+  border-radius: 10px; padding: 7px 11px; box-shadow: var(--shadow);
+}
+.rel-links a:hover { border-color: var(--brand); background: var(--brand-soft); text-decoration: none; }
+
+/* 체크리스트 유도 배너 */
+.cta-banner {
+  display: flex; align-items: center; gap: 14px; margin-top: 22px; padding: 18px 22px;
+  border-radius: var(--radius); background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; box-shadow: var(--shadow);
+}
+.cta-banner:hover { text-decoration: none; filter: brightness(1.06); }
+.cta-banner .ic { flex: 0 0 auto; font-size: 1.5rem; line-height: 1; }
+.cta-banner .body { flex: 1 1 auto; min-width: 0; }
+.cta-banner b { display: block; font-size: .98rem; line-height: 1.4; letter-spacing: -.01em; }
+.cta-banner small { display: block; margin-top: 2px; font-size: .82rem; line-height: 1.5; color: #d5efeb; }
+.cta-banner .go { flex: 0 0 auto; font-size: .84rem; font-weight: 800; color: var(--brand-dark); background: #fff; border-radius: 999px; padding: 8px 14px; white-space: nowrap; }
+@media (max-width: 620px) {
+  .cta-banner { flex-wrap: wrap; padding: 16px 18px; gap: 10px; }
+  .cta-banner .go { width: 100%; text-align: center; }
+  .tabs [role="tab"] { padding: 10px 12px; font-size: .86rem; }
+}
+
+/* 무료 사주·오늘의 운세 */
+.date-row { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 8px; }
+.saju-empty { text-align: center; padding: 26px 8px; color: var(--muted); }
+.saju-empty .ic { display: block; font-size: 2.2rem; line-height: 1.2; margin-bottom: 8px; }
+.saju-empty b { display: block; color: var(--ink); font-size: 1.02rem; margin-bottom: 6px; }
+.saju-empty p { margin: 0; font-size: .88rem; line-height: 1.6; }
+.result-hero.saju-hero .v { font-size: clamp(1.28rem, 4.2vw, 1.66rem); }
+.pillars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 4px 0; }
+.pillar { display: flex; flex-direction: column; align-items: center; gap: 1px; background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 4px; text-align: center; }
+.pillar .p-pos { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.pillar .p-gan, .pillar .p-ji { font-size: 1.5rem; font-weight: 800; line-height: 1.28; letter-spacing: 0; }
+.pillar .p-el { font-size: .72rem; color: var(--muted); }
+.pillar .p-hanja { font-size: .7rem; color: #94a3b8; letter-spacing: .02em; }
+.pillar.off .p-gan, .pillar.off .p-ji { color: #cbd5e1; }
+.el-wood { color: #15803d; }
+.el-fire { color: #dc2626; }
+.el-earth { color: #b45309; }
+.el-metal { color: #64748b; }
+.el-water { color: #1d4ed8; }
+.el-bars { display: flex; flex-direction: column; gap: 10px; }
+.el-row { display: grid; grid-template-columns: 122px minmax(0, 1fr) 92px; gap: 10px; align-items: center; }
+.el-name { display: flex; align-items: baseline; gap: 6px; font-size: .88rem; }
+.el-name b { font-size: 1.05rem; }
+.el-name small { font-size: .72rem; font-weight: 500; }
+.el-meter { display: block; height: 12px; background: #eef2f6; border-radius: 999px; overflow: hidden; }
+.el-meter > i { display: block; height: 100%; border-radius: 999px; transition: width .25s; }
+.el-cnt { text-align: right; font-size: .86rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.el-cnt small { font-weight: 500; }
+.el-row.zero .el-cnt { color: var(--danger); }
+.mini-card { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #f8fafc; }
+.mini-card b { display: block; font-size: .86rem; margin-bottom: 4px; color: var(--ink); }
+.mini-card p { margin: 0; font-size: .84rem; color: var(--ink-2); line-height: 1.62; }
+.mini-card.strong { border-left: 3px solid var(--brand); }
+.mini-card.weak { border-left: 3px solid var(--accent); }
+.talent-cards { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+.talent-card { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; background: #f8fafc; }
+.talent-card.top { border-color: var(--brand); background: #f0faf8; box-shadow: 0 0 0 2px rgba(15, 118, 110, .12); }
+.tc-head { display: flex; gap: 10px; align-items: flex-start; }
+.tc-icon { font-size: 1.3rem; line-height: 1.3; }
+.tc-head b { font-size: .98rem; margin-right: 6px; }
+.tc-pct { font-size: .78rem; color: var(--muted); margin-top: 2px; }
+.tc-pct b { color: var(--brand-dark); }
+.tc-bar { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin: 8px 0; }
+.tc-bar > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; }
+.talent-card p { font-size: .86rem; margin: 0 0 8px; line-height: 1.65; }
+.talent-card .tc-fit { font-size: .8rem; color: var(--ink-2); }
+.god-bars { display: flex; flex-direction: column; gap: 8px; }
+.god-row { display: grid; grid-template-columns: 156px minmax(0, 1fr) 46px; gap: 10px; align-items: center; }
+.god-name { font-size: .86rem; font-weight: 700; }
+.god-name small { font-weight: 500; font-size: .72rem; }
+.god-cnt { text-align: right; font-size: .84rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.today-box .meter { margin: 8px 0 0; }
+.today-score-row { display: flex; align-items: center; gap: 10px; }
+.today-score-row .big { font-size: clamp(1.8rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.15; color: var(--brand-dark); }
+.fstars { letter-spacing: 1px; font-size: .95rem; }
+.fstars span { color: #d7dee7; }
+.fstars span.on { color: #f59e0b; }
+.luck-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.luck-card { background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }
+.luck-card .luck-k { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.luck-card b { font-size: 1.02rem; }
+.luck-card small { font-size: .74rem; }
+.luck-swatch { width: 30px; height: 30px; border-radius: 999px; border: 1px solid rgba(0, 0, 0, .12); margin: 4px 0 2px; }
+.luck-num { display: inline-grid; place-items: center; min-width: 42px; height: 42px; padding: 0 8px; border-radius: 12px; background: var(--brand-soft); color: var(--brand-dark); font-size: 1.4rem; font-weight: 800; margin: 2px 0; }
+@media (max-width: 760px) {
+  .luck-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .el-row { grid-template-columns: 98px minmax(0, 1fr) 72px; }
+  .el-name small { display: none; }
+  .god-row { grid-template-columns: 118px minmax(0, 1fr) 40px; }
+  .pillars { gap: 6px; }
+  .pillar { padding: 10px 3px; }
+  .pillar .p-gan, .pillar .p-ji { font-size: 1.3rem; }
+  .row .v[style*="max-width"] { max-width: 62% !important; }
+}
+
+
+/* page-level helpers added for the 2026-12-22 calculator batch */
+.input-row .unit { flex: 0 0 auto; min-width: 44px; white-space: nowrap; }
+.chk { display: flex; align-items: flex-start; gap: 9px; font-size: .88rem; font-weight: 600; color: var(--ink-2); cursor: pointer; margin: 0 0 12px; line-height: 1.5; }
+.chk input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--brand); flex: 0 0 auto; }
+.sub-h { font-size: .82rem; font-weight: 800; color: var(--brand-dark); letter-spacing: .02em; margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.sub-h:first-child { margin-top: 0; }
+.table-wrap { overflow-x: auto; margin: 10px 0 16px; }
+.breakdown { width: 100%; border-collapse: collapse; font-size: .86rem; font-variant-numeric: tabular-nums; }
+.breakdown th, .breakdown td { border-bottom: 1px solid var(--line); padding: 7px 8px; text-align: right; white-space: nowrap; }
+.breakdown th { background: #f3f7f6; font-weight: 700; color: var(--ink-2); }
+.breakdown th:first-child, .breakdown td:first-child { text-align: left; }
+.reason-list { margin: 8px 0 0; padding-left: 1.15em; font-size: .86rem; color: var(--ink-2); }
+.reason-list li { margin-bottom: 4px; }
+.ok-text { color: var(--ok); font-weight: 700; }
+.bad-text { color: var(--danger); font-weight: 700; }
+.warn-text { color: #b45309; font-weight: 700; }
+.src-list { font-size: .84rem; color: var(--muted); line-height: 1.65; }
+.src-list li { margin-bottom: 6px; }
+.faq details { scroll-margin-top: 90px; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+.pill { display: inline-block; font-size: .8rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-dark); }
+.pill.warn { background: var(--accent-soft); color: #b45309; }
+.pill.bad { background: #fee2e2; color: var(--danger); }
+.result-hero .v small { font-size: .5em; font-weight: 700; opacity: .9; }
+.guide-lead { font-size: 1rem; color: var(--ink-2); }
+.toc { margin-bottom: 1.4em; }
+.small-list li { margin-bottom: .3em; }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; font-size: .88rem; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font-weight: 700; text-align: right; }
+@media (max-width: 620px) {
+  .row { flex-wrap: wrap; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 1 auto; max-width: 62%; text-align: right; white-space: normal; overflow-wrap: anywhere; }
+}
+@media (max-width: 560px) {
+  .breakdown { font-size: .8rem; }
+  .breakdown th, .breakdown td { padding: 6px 5px; }
+}
+
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "육아휴직 급여·부모급여·아동수당 통합 계산기 (2026~2027)", "url": "https://autorich.kr/childcare-benefit-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "browserRequirements": "자바스크립트가 켜진 최신 웹 브라우저", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "inLanguage": "ko-KR", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/saju">사주·운세</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › <a href="/#tools">무료 계산기</a> › 육아휴직·부모급여·아동수당 계산기</div>
+  <h1>육아휴직 급여·부모급여·아동수당 통합 모의계산기</h1>
+  <p class="lead muted" style="max-width:780px">월 통상임금과 자녀 정보만 넣으면 <b>2026~2027년 기준</b> 육아휴직 급여(<b>6+6 부모육아휴직제</b>·<b>한부모 특례</b> 포함), <b>부모급여</b>, <b>아동수당</b>을 한 번에 계산합니다. 결과는 세전·월 기준이며, 실제 지급액은 고용센터와 지자체 심사로 확정됩니다.</p>
+
+  <div class="calc">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">1. 육아휴직 급여</h2>
+
+      <div class="field">
+        <label for="wage">월 통상임금 <span class="hint">세전 · 기본급과 정기 상여 등</span></label>
+        <div class="input-row"><input type="number" id="wage" value="3000000" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+        <div class="seg" style="margin-top:8px">
+          <button type="button" data-wage="2500000">월 250만 원</button>
+          <button type="button" data-wage="3000000">월 300만 원</button>
+          <button type="button" data-wage="4000000">월 400만 원</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="months">육아휴직 사용 기간</label>
+        <div class="input-row"><input type="number" id="months" value="12" min="1" max="18" step="1" inputmode="numeric"><span class="unit">개월</span></div>
+        <span class="hint">부모가 각자 3개월 이상 사용하면 최대 18개월까지 연장할 수 있습니다. 13개월 이후는 7개월차와 같은 기준(80%·상한 160만 원)을 적용합니다.</span>
+      </div>
+
+      <label class="chk"><input type="checkbox" id="sixSix"> 6+6 부모육아휴직제 대상 (생후 18개월 이내 같은 자녀, 부모 모두 육아휴직)</label>
+      <label class="chk"><input type="checkbox" id="singleParent"> 한부모 근로자 (첫 3개월 상한 월 300만 원)</label>
+      <p class="note" id="leaveNote">2026년과 2027년 육아휴직 급여 상·하한은 같습니다. 2025년 1월부터 사후지급(복직 후 25% 지급)은 폐지되어 휴직 중에 전액 받습니다.</p>
+
+      <h2 style="font-size:1.05rem;margin-top:22px">2. 부모급여·아동수당</h2>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="year">기준 연도</label>
+          <select id="year">
+            <option value="2026" selected>2026년</option>
+            <option value="2027">2027년</option>
+          </select>
+          <span class="hint">아동수당 대상 나이(2026년 9세 미만 → 2027년 10세 미만)에 반영됩니다.</span>
+        </div>
+        <div class="field">
+          <label for="birthYear">자녀 출생연도</label>
+          <select id="birthYear">
+            <option value="2026">2026년생</option>
+            <option value="2025">2025년생</option>
+            <option value="2024" selected>2024년생</option>
+            <option value="2023">2023년생</option>
+            <option value="2022">2022년생</option>
+            <option value="2021">2021년생</option>
+            <option value="2020">2020년생</option>
+            <option value="2019">2019년생</option>
+            <option value="2018">2018년생</option>
+            <option value="2017">2017년생</option>
+            <option value="2016">2016년생</option>
+            <option value="2015">2015년생</option>
+          </select>
+          <span class="hint">2017년생은 13세가 될 때까지(2029년 12월분까지) 아동수당을 받습니다.</span>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="ageMonths">자녀 월령 <span class="hint">이번 달 기준</span></label>
+          <div class="input-row"><input type="number" id="ageMonths" value="6" min="0" max="60" step="1" inputmode="numeric"><span class="unit">개월</span></div>
+          <span class="hint">0~11개월 0세 · 12~23개월 1세 · 24개월 이상은 부모급여 대상이 아닙니다.</span>
+        </div>
+        <div class="field">
+          <label for="care">보육 형태</label>
+          <select id="care">
+            <option value="home" selected>가정양육 (현금)</option>
+            <option value="daycare">어린이집 이용 (보육료 차감)</option>
+          </select>
+          <span class="hint">어린이집 이용 시 0세는 월 41만 6천 원 차액, 1세는 차액이 없습니다.</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="caAmount">아동수당 월 금액 (거주 지역)</label>
+        <select id="caAmount">
+          <option value="100000" selected>수도권 — 월 10만 원</option>
+          <option value="105000">비수도권 — 월 10만 5천 원</option>
+          <option value="110000">인구감소 우대지역 — 월 11만 원</option>
+          <option value="120000">인구감소 우대지역 + 지역사랑상품권 — 월 12만 원</option>
+          <option value="120000">인구감소 특별지역 — 월 12만 원</option>
+          <option value="130000">인구감소 특별지역 + 지역사랑상품권 — 월 13만 원</option>
+        </select>
+        <span class="hint">인구감소지역에서 지역사랑상품권으로 받으면 월 1만 원이 추가됩니다. 지자체 조례에 따라 다를 수 있습니다.</span>
+      </div>
+    </div>
+
+    <div class="panel" id="resultPanel">
+      <div class="result-hero" id="rHero">
+        <div class="k">육아휴직 기간 총 급여 (세전) <span class="badge" id="rBadge" style="background:rgba(255,255,255,.18);color:#fff">—</span></div>
+        <div class="v" id="rTotal">—</div>
+        <div class="sub">평균 월 <b id="rAvg">—</b> · 첫 달 합계(육아휴직+부모급여+아동수당) <b id="rFirst">—</b></div>
+      </div>
+
+      <div class="rows">
+        <div class="row"><span class="k">월 통상임금</span><span class="v" id="rWage">—</span></div>
+        <div class="row"><span class="k">육아휴직 급여 (총 <span id="rMonths">—</span>)</span><span class="v" id="rLeave">—</span></div>
+        <div class="row"><span class="k">육아휴직 첫 달 급여</span><span class="v" id="rLeaveFirst">—</span></div>
+        <div class="row"><span class="k">부모급여 (월)</span><span class="v" id="rPB">—</span></div>
+        <div class="row"><span class="k">부모급여 잔여 기간 합계</span><span class="v" id="rPBRemain">—</span></div>
+        <div class="row"><span class="k">아동수당 (월)</span><span class="v" id="rCA">—</span></div>
+        <div class="row total"><span class="k">지금 받는 월 지원금 (부모급여+아동수당)</span><span class="v" id="rNow">—</span></div>
+      </div>
+
+      <p class="note" id="rNote" style="margin-top:12px">값을 입력하면 계산 근거와 주의사항을 함께 보여줍니다.</p>
+      <div class="btns">
+        <button type="button" class="btn" id="copyResult">결과 복사</button>
+        <a class="btn ghost" href="#leave-table">월별 육아휴직 급여</a>
+        <a class="btn ghost" href="#guide">신청 가이드</a>
+      </div>
+      <p class="note" style="margin-top:14px">모든 금액은 <b>세전 추정치</b>입니다. 육아휴직 급여는 고용보험 피보험단위기간 통산 180일 이상, 30일 이상 휴직 등 요건을 갖춘 경우에 지급되며, 실제 지급액은 통상임금 산정과 고용센터 확인으로 정해집니다.</p>
+    </div>
+  </div>
+
+  <section class="section" id="leave-table" style="padding-left:0;padding-right:0;padding-bottom:10px">
+    <div class="section-title">
+      <h2>월별 육아휴직 급여 계산 내역</h2>
+      <a href="#main">맨 위로 ↑</a>
+    </div>
+    <div class="panel">
+      <div class="table-wrap">
+        <table class="breakdown" id="leaveTable">
+          <thead><tr><th>휴직 월차</th><th>지급률</th><th>월 상한</th><th>예상 지급액</th></tr></thead>
+          <tbody><tr><td colspan="4" class="muted">값을 입력하면 월별 내역이 표시됩니다.</td></tr></tbody>
+        </table>
+      </div>
+      <p class="note">한 달을 채우지 못한 휴직 기간은 해당 월 지급액을 휴직 일수에 비례해 계산합니다. 6+6 부모육아휴직제는 부모 각각의 첫 6개월에 250·250·300·350·400·450만 원 상한이 적용되며, 7개월 이후에는 통상임금의 80%(월 160만 원)가 적용됩니다.</p>
+    </div>
+  </section>
+
+  <article class="prose" id="guide">
+    <h2>2026~2027년 육아 지원, 한눈에</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>제도</th><th>2026년</th><th>2027년</th><th>핵심 조건</th></tr></thead>
+        <tbody>
+          <tr><td><b>육아휴직 급여</b></td><td>1~3개월 통상임금 100%·월 최대 250만 원<br>4~6개월 100%·월 최대 200만 원<br>7개월~ 80%·월 최대 160만 원</td><td>동일 (상한 인상 발표 없음)</td><td>월 하한 70만 원, 사후지급 없음. 자녀 만 8세 이하 또는 초등 2학년 이하</td></tr>
+          <tr><td><b>6+6 부모육아휴직제</b></td><td>부모 각각 1~2개월 250만·3개월 300만·4개월 350만·5개월 400만·6개월 450만 원</td><td>동일</td><td>생후 18개월 이내 같은 자녀, 부모 모두 육아휴직</td></tr>
+          <tr><td><b>한부모 육아휴직</b></td><td>첫 3개월 월 상한 300만 원</td><td>동일</td><td>한부모가족지원법상 한부모</td></tr>
+          <tr><td><b>부모급여</b></td><td>0세 월 100만 원 · 1세 월 50만 원</td><td>2026년 12월 31일 이전 출생아는 동일</td><td>만 2세 미만. 어린이집 이용 시 차액 지급</td></tr>
+          <tr><td><b>아동수당</b></td><td>9세 미만 · 월 10만 원(지역 추가 0.5~2만 원)</td><td>10세 미만 · 월 10만 원</td><td>2017년생은 13세가 될 때까지 지급</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">출처: 고용보험법 시행령 제95조·제95조의3, 보건복지부 2026년 부모급여 안내(2026.1.14), 아동수당법·보건복지부 보도자료(2026.3.26, 4.24), 2027년 예산 확정 자료(2026.12.3).</p>
+
+    <h2>1. 육아휴직 급여 — 구간별로 상한이 다릅니다</h2>
+    <p>육아휴직 급여는 휴직을 시작한 날 기준 월 통상임금을 바탕으로 기간별로 계산합니다. 2025년 1월 1일부터 급여 상한이 오르고 복직 후에 주던 사후지급금(25%)이 폐지되어, 휴직 중에 전액 받습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>휴직 기간</th><th>지급률</th><th>월 상한</th><th>월 하한</th></tr></thead>
+        <tbody>
+          <tr><td>1~3개월</td><td>통상임금 100%</td><td>250만 원</td><td>70만 원</td></tr>
+          <tr><td>4~6개월</td><td>통상임금 100%</td><td>200만 원</td><td>70만 원</td></tr>
+          <tr><td>7개월 이후</td><td>통상임금 80%</td><td>160만 원</td><td>70만 원</td></tr>
+          <tr><td>한부모 1~3개월</td><td>통상임금 100%</td><td>300만 원</td><td>70만 원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>예를 들어 월 통상임금 300만 원인 근로자가 12개월을 쓰면 <b>250만×3 + 200만×3 + 160만×6 = 2,310만 원</b>입니다. 통상임금이 180만 원으로 낮으면 1~6개월은 180만 원, 7개월 이후는 180만 원의 80%인 144만 원이 됩니다. 상한액은 받을 수 있는 최대 금액이지 모든 사람이 받는 정액이 아닙니다.</p>
+
+    <h3>6+6 부모육아휴직제 — 부모 각각 최대 450만 원</h3>
+    <p>자녀가 생후 18개월이 될 때까지 부모가 모두 같은 자녀에 대해 육아휴직을 사용하면, 부모 각각의 첫 6개월에 아래 상한이 적용됩니다. 두 사람이 반드시 동시에 휴직할 필요는 없고, 공통으로 사용한 기간만큼 특례가 적용됩니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>개월차</th><th>1~2개월</th><th>3개월</th><th>4개월</th><th>5개월</th><th>6개월</th></tr></thead>
+        <tbody><tr><td>부모 각각 월 상한</td><td>250만 원</td><td>300만 원</td><td>350만 원</td><td>400만 원</td><td>450만 원</td></tr></tbody>
+      </table>
+    </div>
+    <p>부모가 각각 3개월 이상 육아휴직을 사용하면 두 사람 모두 최대 1년 6개월까지 휴직할 수 있습니다. 늘어난 6개월은 통상임금의 80%, 월 160만 원이 적용됩니다.</p>
+
+    <h2>2. 부모급여 — 0세 월 100만 원, 1세 월 50만 원</h2>
+    <p>부모급여는 만 2세 미만(0~23개월) 모든 아동에게 소득 기준 없이 지급합니다. 가정에서 양육하면 전액 현금으로 받고, 어린이집을 이용하면 영유아보육료를 뺀 차액을 현금으로 받습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>구분</th><th>부모급여</th><th>어린이집 이용 시 보육료</th><th>현금 차액</th></tr></thead>
+        <tbody>
+          <tr><td>0세(0~11개월)</td><td>월 100만 원</td><td>월 58만 4천 원</td><td>월 41만 6천 원</td></tr>
+          <tr><td>1세(12~23개월)</td><td>월 50만 원</td><td>월 51만 5천 원</td><td>차액 없음</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><b>신청</b>: 출생신고 시 행복출산 원스톱 서비스, 읍·면·동 행정복지센터, 복지로·정부24.</li>
+      <li><b>소급</b>: 출생일을 포함한 60일 이내 신청하면 출생일이 속하는 달부터 소급 지원합니다.</li>
+      <li><b>지급일</b>: 가정양육은 매월 25일, 어린이집 이용 차액은 익월 20일(지자체에 따라 다를 수 있음).</li>
+      <li><b>해외체류</b>: 90일 이상 국외에 체류하면 지급이 정지됩니다.</li>
+    </ul>
+
+    <h2>3. 아동수당 — 2027년에는 10세 미만까지</h2>
+    <p>아동수당은 2026년 9세 미만, 2027년 10세 미만 아동에게 월 10만 원을 기본으로 지급합니다. 2026년 3월 아동수당법 개정으로 대상 나이가 2030년까지 매년 한 살씩 올라가며, <b>2017년에 태어난 아동은 나이와 관계없이 13세가 될 때까지(2029년 12월분까지)</b> 받습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>연도</th><th>지급 대상</th><th>기본 금액</th></tr></thead>
+        <tbody>
+          <tr><td>2026년</td><td>9세 미만(2017년생 이후 출생아)</td><td>월 10만 원</td></tr>
+          <tr><td>2027년</td><td>10세 미만(2017년생 이후 출생아)</td><td>월 10만 원</td></tr>
+          <tr><td>2028년</td><td>11세 미만</td><td>월 10만 원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>거주 지역에 따라 추가 지급됩니다: 수도권 월 10만 원, 비수도권 월 10만 5천 원, 인구감소 우대지역 월 11만 원, 인구감소 특별지역 월 12만 원. 인구감소지역에서 지역사랑상품권으로 받으면 월 1만 원이 더해집니다. 아동수당은 다른 복지급여(보육료·양육수당 등)와 관계없이 지급됩니다.</p>
+    <ul>
+      <li><b>신청</b>: 읍·면·동 행정복지센터, 복지로, 정부24. 온라인 신청은 보호자가 부모인 경우에만 가능합니다.</li>
+      <li><b>소급</b>: 출생일을 포함한 60일 이내 신청 시 출생일이 속하는 달부터 소급합니다.</li>
+      <li><b>지급일</b>: 매월 25일(토·일·공휴일이면 그 전일).</li>
+    </ul>
+
+    <h2>4. 2027년 1월 1일 이후 출생아 — 아이맞이지원금·아동기본수당</h2>
+    <p>2027년 예산 확정(2026년 12월 2일)으로 첫만남이용권·부모급여·아동수당이 <b>아이맞이지원금</b>과 <b>아동기본수당</b>으로 개편됩니다. 국회 심의에서 대상이 2027년 7월 1일 이후 출생아에서 <b>2027년 1월 1일 이후 출생아</b>로 앞당겨졌고, 2027년 7월부터 시행됩니다. 2027년 1~6월에 태어난 아이는 상반기에 기존 제도를 받은 뒤 7월부터 차액을 정산받는 구조입니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>구분</th><th>2026년 12월 31일까지 출생 (현행)</th><th>2027년 1월 1일 이후 출생 (확정 예산)</th></tr></thead>
+        <tbody>
+          <tr><td>출생 때 한 번</td><td>첫만남이용권 첫째 200만·둘째부터 300만 원(바우처)</td><td>아이맞이지원금 첫째 1,000만·둘째 1,200만·셋째 이상 1,500만 원<br>지방우대지역 +500만 원(4회 분할 현금)</td></tr>
+          <tr><td>0~1세 매월</td><td>부모급여 0세 100만·1세 50만 원</td><td>가정보육이면 월 30만 원(어린이집 이용 시 없음)</td></tr>
+          <tr><td>매월 수당</td><td>아동수당 월 10만 원(지역 추가)</td><td>아동기본수당 월 20만 원(우대지역 30만 원) + 0~1세 가정보육 가산 월 30만 원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">새 제도는 시행 법령(아동수당법 등) 개정과 시행 공고에 따라 세부 기준이 달라질 수 있습니다. 신청 전 보건복지부·복지로 안내를 확인하세요.</p>
+
+    <h2>5. 신청 방법과 기한</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>급여</th><th>신청처</th><th>신청 시기·기한</th><th>문의</th></tr></thead>
+        <tbody>
+          <tr><td>육아휴직 급여</td><td>고용24(work24.go.kr), 관할 고용센터</td><td>휴직 시작일 이후 1개월부터 휴직 종료일 이후 12개월 이내. 매월 해당 월 휴직분을 다음 달 말일까지 신청</td><td>1350</td></tr>
+          <tr><td>부모급여</td><td>행복출산 원스톱, 읍·면·동, 복지로, 정부24</td><td>출생일 포함 60일 이내 신청 시 출생월부터 소급. 이후 언제든 신청 가능</td><td>129</td></tr>
+          <tr><td>아동수당</td><td>읍·면·동, 복지로, 정부24</td><td>출생일 포함 60일 이내 신청 시 출생월부터 소급. 이후 언제든 신청 가능</td><td>129</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>출생신고를 할 때 <b>행복출산 원스톱 서비스</b>로 부모급여·아동수당·지자체 출산지원금을 한 번에 신청할 수 있습니다. 육아휴직 급여는 회사에서 받는 육아휴직 확인서와 급여대장 등 증빙이 필요하니, 휴직 시작 전에 인사팀에 확인해 두면 좋습니다.</p>
+
+    <h2>6. 2026년에 함께 챙길 제도 — 육아기 근로시간 단축·10시 출근제</h2>
+    <ul>
+      <li><b>육아기 근로시간 단축 급여</b>: 12세 이하 또는 초등 6학년 이하 자녀를 위해 근로시간을 단축하면, 최초 주 10시간 단축분은 통상임금 100%·월 상한 250만 원, 나머지 단축분은 통상임금 80%·월 상한 160만 원(2026년 1월 인상).</li>
+      <li><b>육아기 10시 출근제</b>: 중소·중견기업이 육아 사유로 하루 1시간 근로시간을 임금 감소 없이 조정하도록 허용하면 사업주에게 근로자 1인당 월 30만 원을 최대 1년간 지원합니다(법적 의무제도 아님).</li>
+      <li><b>대체인력지원금·업무분담지원금</b>: 2026년부터 지급기간이 복직 후 인수인계 1개월까지 늘고, 30인 미만 사업장 대체인력지원금은 월 최대 140만 원으로 인상됐습니다.</li>
+    </ul>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details><summary>2027년에는 육아휴직 급여 상한이 또 오르나요?</summary><p>2026년 12월 현재 2027년 육아휴직 급여 상한을 올린다는 공식 발표·법령 개정은 확인되지 않았습니다. 1~3개월 250만·4~6개월 200만·7개월 이후 160만 원(하한 70만 원)이 그대로 이어질 전망입니다. 다만 1인 자영업자·특수고용직·프리랜서를 위한 고용보험 미적용자 육아수당(1인 총 150만 원, 2027년 6월 시행 예정)이 새로 생깁니다.</p></details>
+      <details><summary>부모가 둘 다 육아휴직을 쓰면 급여가 두 배인가요?</summary><p>아니요. 6+6 부모육아휴직제는 부모 <b>각각</b>의 첫 6개월 상한을 250만~450만 원으로 올려 주는 제도입니다. 부부 합산 금액이 아니며, 실제 지급액은 각자의 통상임금과 휴직 기간으로 계산합니다.</p></details>
+      <details><summary>육아휴직 중 아르바이트나 근로소득이 있으면 어떻게 되나요?</summary><p>육아휴직 기간 중 다른 사업장에서 근로소득이 발생하면 육아휴직 급여가 중단되거나 환수될 수 있습니다. 휴직 중 소득이 생길 예정이라면 먼저 고용센터(1350)에 확인하세요.</p></details>
+      <details><summary>부모급여 신청을 60일이 지나서 했어요. 소급이 안 되나요?</summary><p>출생일 포함 60일을 넘기면 신청일이 속하는 달부터 지급됩니다. 다만 친생부인 소송·입원 등 부득이한 사유가 있으면 그 기간을 60일 산정에서 빼 줍니다. 지자체에 사유를 소명해 보세요.</p></details>
+      <details><summary>2017년생인데 2027년에도 아동수당을 받나요?</summary><p>네. 2017년생은 13세가 될 때까지(2029년 12월분까지) 아동수당을 받습니다. 반면 자녀세액공제는 2017년생을 2026~2029년 귀속분에서 제외하도록 소득세법 부칙에 정해져 있습니다.</p></details>
+      <details><summary>어린이집에 다니는 1세 아이는 부모급여를 못 받나요?</summary><p>1세 어린이집 보육료(월 51만 5천 원)가 부모급여(월 50만 원)보다 커서 현금 차액은 없습니다. 대신 보육료 바우처로 지원이 이뤄지고, 0세는 부모급여 100만 원에서 보육료 58만 4천 원을 뺀 41만 6천 원을 현금으로 받습니다.</p></details>
+    </div>
+
+    <h2>기준 시점과 공식 출처</h2>
+    <ul class="src-list">
+      <li>고용보험법 시행령 제95조(육아휴직 급여)·제95조의3(부모육아휴직제), 국가법령정보센터(law.go.kr) — 2026년 9월 18일 시행 기준.</li>
+      <li>고용노동부, 2026년부터 달라지는 고용노동부 소관 정책(2025.12.31) · 육아기 10시 출근제 Q&amp;A(정책브리핑, 2026.1.13).</li>
+      <li>보건복지부, 「2026년 부모급여, 이렇게 지원합니다」(정책브리핑, 2026.1.14) · 「2026년도 부모급여 사업안내」.</li>
+      <li>보건복지부, 「아동수당 대상·금액 확대 시행」(2026.3.26) · 「아동수당 9세 미만으로 확대…1~3월분 소급해 24일 지급」(2026.4.24) · 보건복지상담센터 129 아동수당 FAQ(2026.10).</li>
+      <li>아동수당법 제10조(2026년 9월 10일 시행), 국가법령정보센터.</li>
+      <li>보건복지부, 2027년 예산 확정 보도자료(2026.12.3) 및 아이맞이지원금·아동기본수당 Q&amp;A(인구전략위원회, 2026.9.23).</li>
+    </ul>
+    <p class="muted small">기준 시점: 2026년 12월 22일. 이 페이지의 계산 결과는 입력값을 공개된 기준에 대입한 참고용 추정치이며, 법적 효력이 있는 결정이 아닙니다. 실제 지급 여부와 금액은 고용센터·지자체의 심사와 통상임금 산정 결과로 확정됩니다. 제도와 금액은 법령·고시 개정에 따라 달라질 수 있으니 신청 전 공식 안내를 확인하세요.</p>
+
+    <h2>함께 보면 좋은 계산기</h2>
+    <div class="rel-links">
+      <a href="/childcare-leave-calculator">육아휴직 급여만 월별로 자세히 계산</a>
+      <a href="/single-parent-support-calculator">한부모·조손 지원금 자가진단</a>
+      <a href="/working-parent-tax-calculator">워킹맘 연말정산 절세 시뮬레이터</a>
+      <a href="/basic-pension-calculator">기초연금·국민연금 수령액 계산</a>
+      <a href="/unemployment-benefit-calculator">실업급여·조기재취업수당 계산기</a>
+    </div>
+  </article>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="mailto:shinhye7425@gmail.com">shinhye7425@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+        <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+        <li><a href="/consignment-margin">위탁 마진·MOQ 역산기</a></li>
+        <li><a href="/seller-vat-calculator">셀러 부가세 예상 계산기</a></li>
+        <li><a href="/settlement-cashflow-calculator">정산금·운전자본 계산기</a></li>
+        <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+        <li><a href="/product-name-checker">상품명 금칙어 검수기</a></li>
+        <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+        <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+        <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+        <li><a href="/saju">무료 사주·오늘의 운세</a></li>
+        <li><a href="/unemployment-benefit-calculator">실업급여·조기재취업수당 계산기</a></li>
+        <li><a href="/childcare-benefit-calculator">육아휴직·부모급여·아동수당 계산기</a></li>
+        <li><a href="/childcare-leave-calculator">육아휴직 급여 계산기(6+6)</a></li>
+        <li><a href="/single-parent-support-calculator">한부모·조손 지원금 계산기</a></li>
+        <li><a href="/basic-pension-calculator">기초연금·국민연금·피부양자 체크</a></li>
+        <li><a href="/working-parent-tax-calculator">워킹맘 연말정산 시뮬레이터</a></li>
+        <li><a href="/year-end-tax-calculator">연말정산 환급액 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+        <li><a href="/checklist">자가진단 체크리스트 (30문항)</a></li>
+        <li><a href="/guide/dbdbdeep-cpa-guide">디비디비딥 CPA 실전 수익화 가이드</a></li>
+        <li><a href="/guide/margin-basics">마진 계산 5단계: 수수료·배송비·광고비까지 넣는 법</a></li>
+        <li><a href="/guide/product-name-100byte">100바이트 상품명 작성법: 노출과 클릭을 동시에</a></li>
+        <li><a href="/guide/shortform-income">숏폼 수익 구조: RPM·CPM·협찬 단가 이해하기</a></li>
+        <li><a href="/about">사이트 소개</a></li>
+        <li><a href="/contact">문의하기</a></li>
+        <li><a href="/terms">이용약관</a></li>
+        <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수익·세금은 계약과 정책에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/common.js?v=20261219a"></script>
+<script id="calc-core">
+
+function computeChildcare(inp){
+  var wage = Math.max(0, Number(inp.wage)||0);
+  var months = Math.min(18, Math.max(1, Math.round(Number(inp.months)||1)));
+  var sixSix = !!inp.sixSix;
+  var single = !!inp.singleParent;
+  var caps666 = [2500000,2500000,3000000,3500000,4000000,4500000];
+  var rows = [];
+  var total = 0;
+  for (var m=1; m<=months; m++){
+    var rate, cap, raw;
+    if (sixSix && m<=6){ rate=1; cap=caps666[m-1]; raw=wage; }
+    else if (m<=3){ rate=1; cap = single ? 3000000 : 2500000; raw=wage; }
+    else if (m<=6){ rate=1; cap=2000000; raw=wage; }
+    else { rate=0.8; cap=1600000; raw=Math.round(wage*0.8); }
+    var amount = Math.min(Math.max(raw, 700000), cap);
+    rows.push({m:m, rate:rate, cap:cap, amount:amount});
+    total += amount;
+  }
+  var age = Math.max(0, Math.min(60, Math.round(Number(inp.ageMonths)||0)));
+  var daycare = inp.care === 'daycare';
+  var pb0 = daycare ? Math.max(0, 1000000-584000) : 1000000;
+  var pb1 = daycare ? Math.max(0, 500000-515000) : 500000;
+  var pbMonthly = age<=11 ? pb0 : (age<=23 ? pb1 : 0);
+  var pbRemain = 0;
+  if (age<=11){ pbRemain = (12-age)*pb0 + 12*pb1; }
+  else if (age<=23){ pbRemain = (24-age)*pb1; }
+  var year = Number(inp.year)||2026;
+  var by = Number(inp.birthYear)||0;
+  var eligibleCA = (by >= 2017) && (by <= year);
+  var caMonthly = eligibleCA ? (Number(inp.caAmount)||0) : 0;
+  var caAnnual = caMonthly*12;
+  return {
+    rows: rows, total: total, avg: months ? Math.round(total/months) : 0,
+    months: months, wage: wage,
+    pbMonthly: pbMonthly, pbRemain: pbRemain, pb0: pb0, pb1: pb1,
+    caMonthly: caMonthly, caAnnual: caAnnual, eligibleCA: eligibleCA,
+    year: year, birthYear: by, age: age,
+    leaveFirst: rows.length ? rows[0].amount : 0,
+    firstMonth: (rows.length ? rows[0].amount : 0) + pbMonthly + caMonthly,
+    nowMonthly: pbMonthly + caMonthly
+  };
+}
+if (typeof module !== 'undefined' && module.exports) { module.exports = { computeChildcare: computeChildcare }; }
+if (typeof window !== 'undefined') { window.__computeChildcare = computeChildcare; }
+
+</script>
+<script id="calc-ui">
+
+(function(){
+  function $(id){ return document.getElementById(id); }
+  function fmt(n){ return Math.round(Number(n)||0).toLocaleString('ko-KR') + '원'; }
+  function fmtM(n){ var v = Math.round((Number(n)||0)/10000); return v.toLocaleString('ko-KR') + '만 원'; }
+  function read(){
+    return {
+      wage: $('wage').value, months: $('months').value,
+      sixSix: $('sixSix').checked, singleParent: $('singleParent').checked,
+      year: $('year').value, birthYear: $('birthYear').value,
+      ageMonths: $('ageMonths').value, care: $('care').value, caAmount: $('caAmount').value
+    };
+  }
+  function render(){
+    var inp = read();
+    var r = window.__computeChildcare(inp);
+    $('rTotal').textContent = fmt(r.total);
+    $('rAvg').textContent = fmt(r.avg);
+    $('rFirst').textContent = fmt(r.firstMonth);
+    $('rWage').textContent = fmt(r.wage);
+    $('rLeave').textContent = fmt(r.total);
+    $('rMonths').textContent = r.months + '개월';
+    $('rLeaveFirst').textContent = fmt(r.leaveFirst);
+    $('rPB').textContent = r.pbMonthly ? fmt(r.pbMonthly) : '대상 아님';
+    $('rPBRemain').textContent = r.pbRemain ? fmt(r.pbRemain) : '—';
+    $('rCA').textContent = r.eligibleCA ? fmt(r.caMonthly) : '대상 아님';
+    $('rNow').textContent = fmt(r.nowMonthly);
+    var badge = $('rBadge');
+    badge.textContent = r.months + '개월 기준';
+    // 월별 표
+    var tb = document.querySelector('#leaveTable tbody');
+    var html = '';
+    for (var i=0;i<r.rows.length;i++){
+      var row = r.rows[i];
+      var label = row.m + '개월차';
+      var note = '';
+      if (inp.sixSix && row.m<=6) note = ' (6+6)';
+      else if (row.m===1 && inp.singleParent) note = ' (한부모)';
+      html += '<tr><td>' + label + note + '</td><td>' + Math.round(row.rate*100) + '%</td><td>' + fmt(row.cap) + '</td><td><b>' + fmt(row.amount) + '</b></td></tr>';
+    }
+    tb.innerHTML = html;
+    // 안내문
+    var notes = [];
+    if (inp.sixSix) notes.push('6+6 부모육아휴직제: 부모 각각 첫 6개월 상한 250·250·300·350·400·450만 원을 적용했습니다. 생후 18개월 이내 같은 자녀에 대해 부모가 모두 육아휴직을 사용해야 합니다.');
+    if (inp.singleParent) notes.push('한부모 근로자: 첫 3개월 상한 300만 원을 적용했습니다.');
+    if (r.months > 12) notes.push('13~18개월 구간은 부모가 각각 3개월 이상 육아휴직을 사용해 기간 연장 요건을 충족한 경우에만 사용할 수 있습니다.');
+    if (!r.pbMonthly && r.age>=24) notes.push('자녀가 24개월 이상이어서 부모급여 대상이 아닙니다.');
+    if (r.age<=11 && inp.care==='daycare') notes.push('어린이집 이용 0세: 부모급여 100만 원 − 보육료 58만 4천 원 = 월 41만 6천 원 차액을 적용했습니다.');
+    if (r.age>=12 && r.age<=23 && inp.care==='daycare') notes.push('어린이집 이용 1세: 보육료(51만 5천 원)가 부모급여(50만 원)보다 커서 현금 차액이 없습니다.');
+    if (!r.eligibleCA) notes.push('아동수당: 2026년은 9세 미만, 2027년은 10세 미만이 대상이며 2017년생은 13세까지 지급됩니다. 선택한 출생연도는 대상이 아닙니다.');
+    if (r.eligibleCA && r.birthYear===2017) notes.push('2017년생은 2026~2027년에 나이와 관계없이 아동수당을 받습니다(2029년 12월분까지).');
+    if (notes.length===0) notes.push('입력값 기준으로 계산했습니다. 실제 지급액은 고용센터·지자체 심사와 통상임금 산정 결과로 확정됩니다.');
+    $('rNote').innerHTML = notes.map(function(t){return '• ' + t;}).join('<br>');
+  }
+  ['wage','months','sixSix','singleParent','year','birthYear','ageMonths','care','caAmount'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  document.querySelectorAll('.seg button[data-wage]').forEach(function(b){
+    b.addEventListener('click', function(){ $('wage').value = b.getAttribute('data-wage'); render(); });
+  });
+  $('copyResult').addEventListener('click', function(){
+    var r = window.__computeChildcare(read());
+    var text = '육아휴직 총 급여(세전): ' + fmt(r.total) + ' / 평균 월 ' + fmt(r.avg) + '\n부모급여 월: ' + fmt(r.pbMonthly) + ' (잔여 합계 ' + fmt(r.pbRemain) + ')\n아동수당 월: ' + fmt(r.caMonthly) + ' / 연 ' + fmt(r.caAnnual) + '\n첫 달 합계(육아휴직+부모급여+아동수당): ' + fmt(r.firstMonth);
+    if (window.AR && AR.copy) { AR.copy(text, $('copyResult')); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ $('copyResult').textContent = '복사됨 ✓'; setTimeout(function(){ $('copyResult').textContent = '결과 복사'; }, 1600); }, function(){ window.prompt('결과를 복사하세요', text); });
+    } else {
+      window.prompt('결과를 복사하세요', text);
+    }
+  });
+  render();
+})();
+
+</script>
+</body>
+</html>

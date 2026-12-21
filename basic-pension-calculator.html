@@ -1,0 +1,1323 @@
+<!--meta
+{
+  "site": "autorich.kr",
+  "type": "calculator",
+  "status": "published",
+  "title": "기초연금·국민연금 수령액·건강보험 피부양자 체크 계산기 (2026~2027)",
+  "slug": "basic-pension-calculator",
+  "category": "노후·연금 > 기초연금·국민연금·건강보험 계산기",
+  "summary": "기초연금 수급 여부와 감액 후 월 지급액, 국민연금 노령연금 예상 수령액(조기·연기 포함), 건강보험 피부양자 유지·탈락 여부를 한 페이지에서 계산하는 65세 전후 점검 도구.",
+  "tags": [
+    "기초연금 2026",
+    "기초연금 감액",
+    "국민연금 노령연금",
+    "조기노령연금",
+    "연기연금",
+    "건강보험 피부양자",
+    "소득인정액",
+    "2027"
+  ],
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "author": "AutoRich 편집",
+  "canonical": "https://autorich.kr/basic-pension-calculator",
+  "keywords": [
+    "기초연금 계산기 2026",
+    "기초연금 349700",
+    "국민연금 수령액 계산",
+    "피부양자 탈락 기준",
+    "건강보험 피부양자 소득 2000만"
+  ]
+}
+-->
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기초연금·국민연금 수령액·건강보험 피부양자 체크 계산기 (2026~2027) | AutoRich</title>
+<meta name="description" content="2026년 기초연금 기준연금액 349,700원·선정기준액 247만 원(부부 395.2만 원)과 감액 3단계, 국민연금 노령연금 예상 수령액(A값 3,193,511원), 건강보험 피부양자 탈락 기준(소득 2,000만·재산 과표 5.4억)을 한 번에 계산합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/basic-pension-calculator">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="기초연금·국민연금 수령액·건강보험 피부양자 체크 계산기 (2026~2027) | AutoRich">
+<meta property="og:description" content="2026년 기초연금 기준연금액 349,700원·선정기준액 247만 원(부부 395.2만 원)과 감액 3단계, 국민연금 노령연금 예상 수령액(A값 3,193,511원), 건강보험 피부양자 탈락 기준(소득 2,000만·재산 과표 5.4억)을 한 번에 계산합니다.">
+<meta property="og:url" content="https://autorich.kr/basic-pension-calculator">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="기초연금·국민연금 수령액·건강보험 피부양자 체크 계산기 (2026~2027) | AutoRich">
+<meta name="twitter:description" content="2026년 기초연금 기준연금액 349,700원·선정기준액 247만 원(부부 395.2만 원)과 감액 3단계, 국민연금 노령연금 예상 수령액(A값 3,193,511원), 건강보험 피부양자 탈락 기준(소득 2,000만·재산 과표 5.4억)을 한 번에 계산합니다.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<style>
+/* AutoRich (오토리치) — autorich.kr */
+:root {
+  --ink: #0e1726;
+  --ink-2: #263349;
+  --muted: #5d6b80;
+  --line: #e3e8ef;
+  --bg: #f6f8fa;
+  --card: #ffffff;
+  --brand: #0f766e;
+  --brand-dark: #0b5b55;
+  --brand-soft: #e6f4f1;
+  --accent: #f59e0b;
+  --accent-soft: #fff7e6;
+  --danger: #dc2626;
+  --ok: #15803d;
+  --radius: 16px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px rgba(16, 24, 40, .06);
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Malgun Gothic", "맑은 고딕", "Noto Sans KR", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.7;
+  font-size: 16px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3, h4 { line-height: 1.35; letter-spacing: -.02em; margin: 0 0 .6em; }
+h1 { font-size: clamp(1.6rem, 4.2vw, 2.35rem); }
+h2 { font-size: clamp(1.28rem, 3vw, 1.6rem); margin-top: 2.2em; }
+h3 { font-size: 1.12rem; margin-top: 1.8em; }
+p { margin: 0 0 1em; }
+ul, ol { padding-left: 1.25em; margin: 0 0 1em; }
+li { margin-bottom: .45em; }
+small { color: var(--muted); }
+code { background: #eef2f6; padding: .1em .4em; border-radius: 6px; font-size: .92em; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2.4em 0; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 780px; }
+
+/* header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, .92);
+  backdrop-filter: saturate(180%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px; gap: 16px;
+}
+.logo { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 1.12rem; color: var(--ink); letter-spacing: -.03em; }
+.logo:hover { text-decoration: none; }
+.logo-mark {
+  width: 28px; height: 28px; border-radius: 9px;
+  background: linear-gradient(135deg, var(--brand), #14b8a6);
+  display: grid; place-items: center; color: #fff; font-size: 15px; font-weight: 800;
+}
+.logo small { display: block; font-size: .62rem; font-weight: 600; color: var(--muted); letter-spacing: .06em; }
+.nav { display: flex; align-items: center; gap: 22px; }
+.nav a { color: var(--ink-2); font-size: .94rem; font-weight: 600; }
+.nav a:hover { color: var(--brand); text-decoration: none; }
+.nav-toggle {
+  display: none; border: 1px solid var(--line); background: #fff; border-radius: 10px;
+  width: 40px; height: 40px; font-size: 1.1rem; cursor: pointer; color: var(--ink);
+}
+@media (max-width: 760px) {
+  .nav { display: none; position: absolute; left: 0; right: 0; top: 64px; background: #fff;
+    border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start;
+    gap: 0; padding: 8px 20px 16px; box-shadow: var(--shadow); }
+  .nav.open { display: flex; }
+  .nav a { padding: 10px 0; width: 100%; border-bottom: 1px solid #f1f4f8; }
+  .nav-toggle { display: grid; place-items: center; }
+}
+
+/* hero */
+.hero { padding: 56px 0 32px; background:
+  radial-gradient(900px 320px at 12% -10%, #e6f4f1 0%, transparent 60%),
+  radial-gradient(700px 300px at 100% 0%, #fff4dd 0%, transparent 55%); }
+.hero h1 { margin-bottom: .35em; }
+.hero .lead { font-size: 1.06rem; color: var(--ink-2); max-width: 620px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--brand-soft); color: var(--brand-dark);
+  font-size: .8rem; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+  margin-bottom: 18px; letter-spacing: .01em;
+}
+.hero-stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.hero-stats span {
+  background: #fff; border: 1px solid var(--line); border-radius: 999px;
+  padding: 7px 14px; font-size: .86rem; color: var(--ink-2); box-shadow: var(--shadow);
+}
+.hero-stats b { color: var(--brand); }
+
+/* cards */
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.card h3 { margin-top: 0; }
+.tool-card { display: flex; flex-direction: column; transition: transform .15s ease, box-shadow .15s ease; }
+.tool-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(16, 24, 40, .10); text-decoration: none; }
+.tool-card .icon {
+  width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+  background: var(--brand-soft); color: var(--brand-dark); font-size: 21px; margin-bottom: 14px;
+}
+.tool-card h3 { color: var(--ink); font-size: 1.06rem; margin-bottom: .35em; }
+.tool-card p { color: var(--muted); font-size: .92rem; margin-bottom: 1em; }
+.tool-card .go { margin-top: auto; font-size: .88rem; font-weight: 700; color: var(--brand); }
+
+/* calculator */
+.calc {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 20px; align-items: start;
+  margin: 26px 0 10px;
+}
+@media (max-width: 860px) { .calc { grid-template-columns: 1fr; } }
+.panel {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.panel h2, .panel h3 { margin-top: 0; }
+.field { margin-bottom: 15px; }
+.field:last-child { margin-bottom: 0; }
+.field label, .field .label { display: block; font-size: .88rem; font-weight: 700; color: var(--ink-2); margin-bottom: 6px; }
+.field .hint { font-size: .78rem; color: var(--muted); font-weight: 500; margin-top: 4px; display: block; }
+.input-row { display: flex; gap: 8px; align-items: stretch; }
+input[type="number"], input[type="text"], select, textarea {
+  width: 100%; font: inherit; font-size: .95rem; color: var(--ink);
+  background: #fff; border: 1px solid #cfd8e3; border-radius: 10px; padding: 11px 12px;
+  outline: none; transition: border-color .12s, box-shadow .12s;
+}
+input[type="number"]:focus, input[type="text"]:focus, select:focus, textarea:focus {
+  border-color: var(--brand); box-shadow: 0 0 0 3px rgba(15, 118, 110, .12);
+}
+.input-row .unit {
+  display: grid; place-items: center; padding: 0 12px; background: #f1f5f9;
+  border: 1px solid #cfd8e3; border-left: 0; border-radius: 0 10px 10px 0; font-size: .85rem; color: var(--muted);
+}
+.input-row input { border-radius: 10px 0 0 10px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 520px) { .two-col { grid-template-columns: 1fr; } }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button {
+  font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer;
+  border: 1px solid #cfd8e3; background: #fff; color: var(--ink-2);
+  border-radius: 999px; padding: 6px 12px;
+}
+.seg button:hover { border-color: var(--brand); color: var(--brand-dark); }
+.seg button.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+/* results */
+.result-hero {
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; border-radius: 14px; padding: 20px; margin-bottom: 14px;
+}
+.result-hero .k { font-size: .82rem; opacity: .85; font-weight: 600; }
+.result-hero .v { font-size: clamp(1.7rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.2; }
+.result-hero .sub { font-size: .86rem; opacity: .9; margin-top: 4px; }
+.result-hero.bad { background: linear-gradient(135deg, #b91c1c, #991b1b); }
+.result-hero.warn { background: linear-gradient(135deg, #b45309, #92400e); }
+.rows { border-top: 1px solid var(--line); }
+.row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.row .k { color: var(--muted); }
+.row .v { font-weight: 700; font-variant-numeric: tabular-nums; }
+.row.total { font-size: 1rem; }
+.row.total .v { color: var(--brand-dark); }
+.row.neg .v { color: var(--danger); }
+.badge { display: inline-block; font-size: .74rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+.badge.ok { background: #dcfce7; color: var(--ok); }
+.badge.bad { background: #fee2e2; color: var(--danger); }
+.badge.warn { background: var(--accent-soft); color: #b45309; }
+.note { font-size: .82rem; color: var(--muted); background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px; padding: 12px 14px; }
+.note.warn { background: #fffaf0; border-color: #f5d9a8; color: #8a5a08; }
+.btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 6px; justify-content: center;
+  font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer;
+  border: 1px solid var(--brand); background: var(--brand); color: #fff;
+  border-radius: 10px; padding: 10px 16px;
+}
+.btn:hover { background: var(--brand-dark); text-decoration: none; }
+.btn.ghost { background: #fff; color: var(--brand-dark); }
+.btn.ghost:hover { background: var(--brand-soft); }
+.btn:disabled { opacity: .5; cursor: default; }
+
+/* gauge / meter */
+.meter { height: 10px; background: #e9eef4; border-radius: 999px; overflow: hidden; margin: 8px 0 6px; }
+.meter > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; transition: width .2s; }
+.meter.over > i { background: linear-gradient(90deg, #f59e0b, #dc2626); }
+
+/* prose */
+.prose { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 4vw, 40px); box-shadow: var(--shadow); }
+.prose h2 { margin-top: 2em; padding-top: .2em; }
+.prose h2:first-of-type { margin-top: 1.2em; }
+.prose h3 { color: var(--ink); }
+.prose table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 1em 0 1.4em; }
+.prose th, .prose td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+.prose th { background: #f3f7f6; font-weight: 700; }
+.prose blockquote { margin: 1.2em 0; padding: 12px 16px; background: var(--brand-soft); border-left: 3px solid var(--brand); border-radius: 0 10px 10px 0; }
+.prose blockquote p:last-child { margin-bottom: 0; }
+.prose .toc { background: #f8fafc; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; font-size: .9rem; }
+.prose .toc ol { margin: 0; }
+
+/* misc sections */
+.section { padding: 44px 0; }
+.section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.section-title h2 { margin: 0; }
+.section-title a { font-size: .88rem; font-weight: 700; }
+.faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details[open] summary { margin-bottom: 8px; }
+.faq p:last-child { margin-bottom: 0; }
+.breadcrumb { font-size: .84rem; color: var(--muted); padding: 18px 0 0; }
+.breadcrumb a { color: var(--muted); }
+.updated { font-size: .82rem; color: var(--muted); }
+
+/* footer */
+.site-footer { margin-top: 60px; background: #0e1726; color: #cbd5e1; padding: 44px 0 30px; font-size: .9rem; }
+.site-footer a { color: #e2e8f0; }
+.site-footer a:hover { color: #fff; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
+@media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 22px; } }
+.site-footer .logo { color: #fff; }
+.site-footer .logo small { color: #94a3b8; }
+.site-footer ul { list-style: none; padding: 0; margin: 0; }
+.site-footer li { margin-bottom: 8px; }
+.site-footer h4 { color: #fff; font-size: .9rem; letter-spacing: .02em; }
+.footer-bottom { border-top: 1px solid #1e293b; margin-top: 30px; padding-top: 18px; color: #94a3b8; font-size: .82rem; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* utilities */
+.mt-0 { margin-top: 0 !important; }
+.center { text-align: center; }
+.muted { color: var(--muted); }
+.small { font-size: .86rem; }
+.nowrap { white-space: nowrap; }
+.skip { position: absolute; left: -9999px; }
+@media print { .site-header, .site-footer, .btns { display: none; } body { background: #fff; } }
+
+/* 검수기 하이라이트 · 칩 */
+.preview {
+  background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px;
+  padding: 12px 14px; font-size: .95rem; line-height: 1.95; min-height: 52px; word-break: break-all;
+}
+.preview mark {
+  background: #fef3c7; color: #92400e; padding: 1px 2px; border-radius: 4px; font-weight: 700;
+}
+.preview mark.bad {
+  background: #fee2e2; color: #b91c1c; text-decoration: underline wavy #dc2626;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips .badge { font-size: .8rem; padding: 4px 10px; font-weight: 700; }
+.chips .badge small { font-weight: 600; }
+
+/* 숫자 입력 스피너 정리 */
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+/* 작은 화면 보정 */
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  .hero { padding: 36px 0 22px; }
+  .panel { padding: 18px; }
+  .result-hero { padding: 16px; }
+  .prose { padding: 18px; }
+  .site-header .wrap { height: 58px; }
+  .nav { top: 58px; }
+}
+
+/* 좁은 화면에서 표 가로 스크롤 */
+@media (max-width: 620px) {
+  .prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .prose th, .prose td { white-space: nowrap; }
+  .row { font-size: .88rem; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 0 auto; }
+  .btns .btn { flex: 1 1 auto; }
+}
+
+/* 자가진단 체크리스트 */
+.check-overview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .check-overview { grid-template-columns: 1fr; } }
+.check-stat {
+  font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+  background: #fff; border: 1px solid var(--line); border-radius: 14px;
+  padding: 15px 16px; box-shadow: var(--shadow);
+  transition: border-color .15s, transform .15s;
+}
+.check-stat:hover { border-color: var(--brand); transform: translateY(-2px); }
+.check-stat.on { border-color: var(--brand); box-shadow: 0 0 0 2px rgba(15, 118, 110, .16), var(--shadow); }
+.check-stat .t { display: flex; align-items: center; gap: 8px; font-size: .84rem; font-weight: 700; color: var(--ink-2); }
+.check-stat .t .n { margin-left: auto; font-size: .74rem; font-weight: 700; color: var(--brand-dark); background: var(--brand-soft); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.check-stat .score { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.check-stat .score b { font-size: 1.42rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+.check-stat .meter { display: block; margin: 10px 0 6px; }
+.check-stat .sub { display: block; font-size: .78rem; color: var(--muted); }
+
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 24px; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.tabs [role="tab"] {
+  font: inherit; font-size: .92rem; font-weight: 700; cursor: pointer;
+  color: var(--ink-2); background: #eef2f6; border: 1px solid var(--line); border-bottom: 0;
+  border-radius: 12px 12px 0 0; padding: 11px 16px;
+}
+.tabs [role="tab"]:hover { color: var(--brand-dark); }
+.tabs [role="tab"][aria-selected="true"] { background: #fff; color: var(--brand-dark); box-shadow: inset 0 3px 0 var(--brand); }
+.tabs [role="tab"] .cnt { margin-left: 6px; font-size: .76rem; color: var(--muted); }
+.tabs [role="tab"][aria-selected="true"] .cnt { color: var(--brand); }
+.tab-panel { display: none; }
+.tab-panel.on { display: block; }
+
+.checklist { list-style: none; padding: 0; margin: 14px 0 0; }
+.checklist li[data-key] { margin: 0; border-bottom: 1px solid var(--line); }
+.checklist li[data-key]:last-child { border-bottom: 0; }
+.check-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 2px; cursor: pointer; }
+.check-item input[type="checkbox"] { flex: 0 0 auto; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--brand); cursor: pointer; }
+.check-text { display: block; min-width: 0; }
+.check-text b { display: block; font-size: .94rem; font-weight: 700; line-height: 1.5; color: var(--ink); }
+.check-text small { display: block; margin-top: 3px; font-size: .8rem; line-height: 1.55; }
+.check-item input:checked + .check-text b { color: var(--brand-dark); }
+.check-item input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+.check-actions { list-style: none; padding: 0; margin: 8px 0 0; }
+.check-actions li { margin: 0 0 8px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: #f8fafc; }
+.check-actions .act-t { display: block; font-size: .88rem; font-weight: 700; color: var(--ink); line-height: 1.45; }
+.check-actions p { margin: 4px 0 8px; font-size: .83rem; color: var(--ink-2); line-height: 1.55; }
+.act-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.act-links a { font-size: .79rem; font-weight: 700; color: var(--brand-dark); border: 1px solid var(--brand); border-radius: 999px; padding: 4px 10px; background: #fff; }
+.act-links a:hover { background: var(--brand-soft); text-decoration: none; }
+.all-good { border: 1px dashed #9fd3cc; background: var(--brand-soft); color: var(--brand-dark); border-radius: 12px; padding: 12px 14px; font-size: .86rem; font-weight: 600; line-height: 1.55; }
+
+.rel-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.rel-links a {
+  display: inline-flex; align-items: center; font-size: .82rem; font-weight: 700;
+  color: var(--brand-dark); background: #fff; border: 1px solid var(--line);
+  border-radius: 10px; padding: 7px 11px; box-shadow: var(--shadow);
+}
+.rel-links a:hover { border-color: var(--brand); background: var(--brand-soft); text-decoration: none; }
+
+/* 체크리스트 유도 배너 */
+.cta-banner {
+  display: flex; align-items: center; gap: 14px; margin-top: 22px; padding: 18px 22px;
+  border-radius: var(--radius); background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; box-shadow: var(--shadow);
+}
+.cta-banner:hover { text-decoration: none; filter: brightness(1.06); }
+.cta-banner .ic { flex: 0 0 auto; font-size: 1.5rem; line-height: 1; }
+.cta-banner .body { flex: 1 1 auto; min-width: 0; }
+.cta-banner b { display: block; font-size: .98rem; line-height: 1.4; letter-spacing: -.01em; }
+.cta-banner small { display: block; margin-top: 2px; font-size: .82rem; line-height: 1.5; color: #d5efeb; }
+.cta-banner .go { flex: 0 0 auto; font-size: .84rem; font-weight: 800; color: var(--brand-dark); background: #fff; border-radius: 999px; padding: 8px 14px; white-space: nowrap; }
+@media (max-width: 620px) {
+  .cta-banner { flex-wrap: wrap; padding: 16px 18px; gap: 10px; }
+  .cta-banner .go { width: 100%; text-align: center; }
+  .tabs [role="tab"] { padding: 10px 12px; font-size: .86rem; }
+}
+
+/* 무료 사주·오늘의 운세 */
+.date-row { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 8px; }
+.saju-empty { text-align: center; padding: 26px 8px; color: var(--muted); }
+.saju-empty .ic { display: block; font-size: 2.2rem; line-height: 1.2; margin-bottom: 8px; }
+.saju-empty b { display: block; color: var(--ink); font-size: 1.02rem; margin-bottom: 6px; }
+.saju-empty p { margin: 0; font-size: .88rem; line-height: 1.6; }
+.result-hero.saju-hero .v { font-size: clamp(1.28rem, 4.2vw, 1.66rem); }
+.pillars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 4px 0; }
+.pillar { display: flex; flex-direction: column; align-items: center; gap: 1px; background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 4px; text-align: center; }
+.pillar .p-pos { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.pillar .p-gan, .pillar .p-ji { font-size: 1.5rem; font-weight: 800; line-height: 1.28; letter-spacing: 0; }
+.pillar .p-el { font-size: .72rem; color: var(--muted); }
+.pillar .p-hanja { font-size: .7rem; color: #94a3b8; letter-spacing: .02em; }
+.pillar.off .p-gan, .pillar.off .p-ji { color: #cbd5e1; }
+.el-wood { color: #15803d; }
+.el-fire { color: #dc2626; }
+.el-earth { color: #b45309; }
+.el-metal { color: #64748b; }
+.el-water { color: #1d4ed8; }
+.el-bars { display: flex; flex-direction: column; gap: 10px; }
+.el-row { display: grid; grid-template-columns: 122px minmax(0, 1fr) 92px; gap: 10px; align-items: center; }
+.el-name { display: flex; align-items: baseline; gap: 6px; font-size: .88rem; }
+.el-name b { font-size: 1.05rem; }
+.el-name small { font-size: .72rem; font-weight: 500; }
+.el-meter { display: block; height: 12px; background: #eef2f6; border-radius: 999px; overflow: hidden; }
+.el-meter > i { display: block; height: 100%; border-radius: 999px; transition: width .25s; }
+.el-cnt { text-align: right; font-size: .86rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.el-cnt small { font-weight: 500; }
+.el-row.zero .el-cnt { color: var(--danger); }
+.mini-card { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #f8fafc; }
+.mini-card b { display: block; font-size: .86rem; margin-bottom: 4px; color: var(--ink); }
+.mini-card p { margin: 0; font-size: .84rem; color: var(--ink-2); line-height: 1.62; }
+.mini-card.strong { border-left: 3px solid var(--brand); }
+.mini-card.weak { border-left: 3px solid var(--accent); }
+.talent-cards { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+.talent-card { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; background: #f8fafc; }
+.talent-card.top { border-color: var(--brand); background: #f0faf8; box-shadow: 0 0 0 2px rgba(15, 118, 110, .12); }
+.tc-head { display: flex; gap: 10px; align-items: flex-start; }
+.tc-icon { font-size: 1.3rem; line-height: 1.3; }
+.tc-head b { font-size: .98rem; margin-right: 6px; }
+.tc-pct { font-size: .78rem; color: var(--muted); margin-top: 2px; }
+.tc-pct b { color: var(--brand-dark); }
+.tc-bar { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin: 8px 0; }
+.tc-bar > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; }
+.talent-card p { font-size: .86rem; margin: 0 0 8px; line-height: 1.65; }
+.talent-card .tc-fit { font-size: .8rem; color: var(--ink-2); }
+.god-bars { display: flex; flex-direction: column; gap: 8px; }
+.god-row { display: grid; grid-template-columns: 156px minmax(0, 1fr) 46px; gap: 10px; align-items: center; }
+.god-name { font-size: .86rem; font-weight: 700; }
+.god-name small { font-weight: 500; font-size: .72rem; }
+.god-cnt { text-align: right; font-size: .84rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.today-box .meter { margin: 8px 0 0; }
+.today-score-row { display: flex; align-items: center; gap: 10px; }
+.today-score-row .big { font-size: clamp(1.8rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.15; color: var(--brand-dark); }
+.fstars { letter-spacing: 1px; font-size: .95rem; }
+.fstars span { color: #d7dee7; }
+.fstars span.on { color: #f59e0b; }
+.luck-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.luck-card { background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }
+.luck-card .luck-k { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.luck-card b { font-size: 1.02rem; }
+.luck-card small { font-size: .74rem; }
+.luck-swatch { width: 30px; height: 30px; border-radius: 999px; border: 1px solid rgba(0, 0, 0, .12); margin: 4px 0 2px; }
+.luck-num { display: inline-grid; place-items: center; min-width: 42px; height: 42px; padding: 0 8px; border-radius: 12px; background: var(--brand-soft); color: var(--brand-dark); font-size: 1.4rem; font-weight: 800; margin: 2px 0; }
+@media (max-width: 760px) {
+  .luck-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .el-row { grid-template-columns: 98px minmax(0, 1fr) 72px; }
+  .el-name small { display: none; }
+  .god-row { grid-template-columns: 118px minmax(0, 1fr) 40px; }
+  .pillars { gap: 6px; }
+  .pillar { padding: 10px 3px; }
+  .pillar .p-gan, .pillar .p-ji { font-size: 1.3rem; }
+  .row .v[style*="max-width"] { max-width: 62% !important; }
+}
+
+
+/* page-level helpers added for the 2026-12-22 calculator batch */
+.input-row .unit { flex: 0 0 auto; min-width: 44px; white-space: nowrap; }
+.chk { display: flex; align-items: flex-start; gap: 9px; font-size: .88rem; font-weight: 600; color: var(--ink-2); cursor: pointer; margin: 0 0 12px; line-height: 1.5; }
+.chk input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--brand); flex: 0 0 auto; }
+.sub-h { font-size: .82rem; font-weight: 800; color: var(--brand-dark); letter-spacing: .02em; margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.sub-h:first-child { margin-top: 0; }
+.table-wrap { overflow-x: auto; margin: 10px 0 16px; }
+.breakdown { width: 100%; border-collapse: collapse; font-size: .86rem; font-variant-numeric: tabular-nums; }
+.breakdown th, .breakdown td { border-bottom: 1px solid var(--line); padding: 7px 8px; text-align: right; white-space: nowrap; }
+.breakdown th { background: #f3f7f6; font-weight: 700; color: var(--ink-2); }
+.breakdown th:first-child, .breakdown td:first-child { text-align: left; }
+.reason-list { margin: 8px 0 0; padding-left: 1.15em; font-size: .86rem; color: var(--ink-2); }
+.reason-list li { margin-bottom: 4px; }
+.ok-text { color: var(--ok); font-weight: 700; }
+.bad-text { color: var(--danger); font-weight: 700; }
+.warn-text { color: #b45309; font-weight: 700; }
+.src-list { font-size: .84rem; color: var(--muted); line-height: 1.65; }
+.src-list li { margin-bottom: 6px; }
+.faq details { scroll-margin-top: 90px; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+.pill { display: inline-block; font-size: .8rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-dark); }
+.pill.warn { background: var(--accent-soft); color: #b45309; }
+.pill.bad { background: #fee2e2; color: var(--danger); }
+.result-hero .v small { font-size: .5em; font-weight: 700; opacity: .9; }
+.guide-lead { font-size: 1rem; color: var(--ink-2); }
+.toc { margin-bottom: 1.4em; }
+.small-list li { margin-bottom: .3em; }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; font-size: .88rem; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font-weight: 700; text-align: right; }
+@media (max-width: 620px) {
+  .row { flex-wrap: wrap; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 1 auto; max-width: 62%; text-align: right; white-space: normal; overflow-wrap: anywhere; }
+}
+@media (max-width: 560px) {
+  .breakdown { font-size: .8rem; }
+  .breakdown th, .breakdown td { padding: 6px 5px; }
+}
+
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "기초연금·국민연금 수령액·건강보험 피부양자 체크 계산기 (2026~2027)", "url": "https://autorich.kr/basic-pension-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "browserRequirements": "자바스크립트가 켜진 최신 웹 브라우저", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "inLanguage": "ko-KR", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/saju">사주·운세</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › <a href="/#tools">무료 계산기</a> › 기초연금·국민연금·피부양자 체크</div>
+  <h1>기초연금·국민연금 수령액·건강보험 피부양자 체크 계산기</h1>
+  <p class="lead muted" style="max-width:780px">65세를 앞두고 꼭 확인해야 하는 세 가지를 한 페이지에서 계산합니다. ① <b>기초연금</b> 수급 여부와 감액 후 월 지급액, ② <b>국민연금 노령연금</b> 예상 수령액(조기·연기 포함), ③ 직장 자녀의 건강보험 <b>피부양자</b> 유지·탈락 여부입니다. 2026년 확정 기준이며, 2027년 제도 변경은 따로 표시했습니다.</p>
+
+  <!-- 1. 기초연금 -->
+  <div class="section" style="padding:26px 0 10px">
+    <div class="section-title">
+      <h2>① 기초연금 수령액 계산 (2026년 기준)</h2>
+      <a href="#guide-bp">제도 설명 보기 →</a>
+    </div>
+  </div>
+  <div class="calc" style="margin-top:6px">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">본인·배우자 정보</h2>
+      <div class="two-col">
+        <div class="field">
+          <label for="bpAge">만 나이</label>
+          <div class="input-row"><input type="number" id="bpAge" value="66" min="55" max="100" step="1" inputmode="numeric"><span class="unit">세</span></div>
+          <span class="hint">1961년생은 2026년에 만 65세가 되어 신청할 수 있습니다(생일이 지난 달부터).</span>
+        </div>
+        <div class="field">
+          <label for="bpHouse">가구 유형</label>
+          <select id="bpHouse">
+            <option value="single" selected>단독가구</option>
+            <option value="coupleOne">부부가구 — 한 명만 수급</option>
+            <option value="coupleBoth">부부가구 — 둘 다 수급</option>
+          </select>
+          <span class="hint">배우자가 65세 미만이어도 부부가구(선정기준액 395.2만 원)로 봅니다.</span>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="bpRegion">거주 지역 <span class="hint">기본재산액 공제</span></label>
+          <select id="bpRegion">
+            <option value="metro" selected>대도시 (1억 3,500만 원)</option>
+            <option value="mid">중소도시 (8,500만 원)</option>
+            <option value="rural">농어촌 (7,250만 원)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="bpWork">월 근로소득 <span class="hint">상시근로소득, 세전</span></label>
+          <div class="input-row"><input type="number" id="bpWork" value="0" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+      <div class="field">
+        <label for="bpOther">월 기타소득 <span class="hint">사업·재산·공적연금(국민연금 포함)·무료임차 등</span></label>
+        <div class="input-row"><input type="number" id="bpOther" value="0" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+        <span class="hint">근로소득은 (소득−116만 원)×70%로, 기타소득은 전액 반영합니다.</span>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="bpGeneral">일반재산 <span class="hint">주택·토지·건축물·보증금 등</span></label>
+          <div class="input-row"><input type="number" id="bpGeneral" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="bpFin">금융재산 <span class="hint">예금·주식·보험 등 (2,000만 원 공제)</span></label>
+          <div class="input-row"><input type="number" id="bpFin" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="bpDebt">부채 <span class="hint">대출 등</span></label>
+          <div class="input-row"><input type="number" id="bpDebt" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="bpCar">고급자동차·회원권 가액 <span class="hint">월 100% 소득환산</span></label>
+          <div class="input-row"><input type="number" id="bpCar" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="bpNps">국민연금 월 급여액 <span class="hint">부양가족연금 제외</span></label>
+          <div class="input-row"><input type="number" id="bpNps" value="0" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">52만 4,550원(기준연금액의 150%) 이하면 기초연금 전액 대상입니다.</span>
+        </div>
+        <div class="field">
+          <label for="bpA">국민연금 A급여액 <span class="hint">소득재분배급여금액, 모르면 0</span></label>
+          <div class="input-row"><input type="number" id="bpA" value="0" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">국민연금공단 'A급여액 조회'에서 확인. 국민연금이 52만 4,550원을 넘으면 입력해야 정확합니다.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="bpResultPanel">
+      <div class="result-hero" id="bpHero">
+        <div class="k">예상 기초연금 (월) <span class="badge" id="bpBadge" style="background:rgba(255,255,255,.18);color:#fff">—</span></div>
+        <div class="v" id="bpMain">—</div>
+        <div class="sub">연간 <b id="bpAnnual">—</b> · 소득인정액 <b id="bpIncomeTop">—</b></div>
+      </div>
+      <div class="rows">
+        <div class="row"><span class="k">월 소득평가액</span><span class="v" id="bpIncEval">—</span></div>
+        <div class="row"><span class="k">재산의 월 소득환산액</span><span class="v" id="bpProp">—</span></div>
+        <div class="row total"><span class="k">소득인정액 (월)</span><span class="v" id="bpIncome">—</span></div>
+        <div class="row"><span class="k">선정기준액</span><span class="v" id="bpLimit">—</span></div>
+        <div class="row"><span class="k">기준연금액</span><span class="v" id="bpBaseAmt">—</span></div>
+        <div class="row"><span class="k">국민연금 연계 감액 후</span><span class="v" id="bpAfterNps">—</span></div>
+        <div class="row"><span class="k">부부감액(각 20%) 후</span><span class="v" id="bpAfterCouple">—</span></div>
+        <div class="row"><span class="k">소득역전방지 감액 후</span><span class="v" id="bpAfterClaw">—</span></div>
+        <div class="row total"><span class="k">최종 월 기초연금 (부부 합계)</span><span class="v" id="bpFinal">—</span></div>
+      </div>
+      <p class="note" id="bpNote" style="margin-top:12px">값을 입력하면 판정과 감액 단계를 함께 보여줍니다.</p>
+      <div class="btns">
+        <button type="button" class="btn" id="bpCopy">결과 복사</button>
+        <a class="btn ghost" href="#guide-bp">기초연금 계산 원리</a>
+      </div>
+      <p class="note" style="margin-top:14px">실제 지급액은 국민연금공단이 전송하는 A급여액과 소득·재산 조사 결과로 확정됩니다. 부부가구는 배우자도 같은 조건이라고 가정한 1인 기준 결과이며, 배우자의 소득이 다르면 각자 계산해 더해야 합니다.</p>
+    </div>
+  </div>
+
+  <!-- 2. 국민연금 -->
+  <div class="section" style="padding:34px 0 10px">
+    <div class="section-title">
+      <h2>② 국민연금 노령연금 예상 수령액 (2026년 A값 기준)</h2>
+      <a href="#guide-nps">국민연금 설명 →</a>
+    </div>
+  </div>
+  <div class="calc" style="margin-top:6px">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">가입기간·소득 입력</h2>
+      <div class="two-col">
+        <div class="field">
+          <label for="npsYears">국민연금 가입기간</label>
+          <div class="input-row"><input type="number" id="npsYears" value="20" min="0" max="40" step="1" inputmode="numeric"><span class="unit">년</span></div>
+          <span class="hint">10년 이상이면 노령연금 대상입니다. 출산·군복무 크레딧은 더해서 입력하세요.</span>
+        </div>
+        <div class="field">
+          <label for="npsB">가입기간 평균 기준소득월액 (B값)</label>
+          <div class="input-row"><input type="number" id="npsB" value="3000000" min="0" step="100000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">2026.7~2027.6 기준소득월액 하한 41만 원·상한 659만 원.</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="npsAdj">수령 시기 조정</label>
+        <select id="npsAdj">
+          <option value="-5">5년 조기 수령 (70%, 연 −6%)</option>
+          <option value="-4">4년 조기 수령 (76%)</option>
+          <option value="-3">3년 조기 수령 (82%)</option>
+          <option value="-2">2년 조기 수령 (88%)</option>
+          <option value="-1">1년 조기 수령 (94%)</option>
+          <option value="0" selected>정상 수령 (100%)</option>
+          <option value="1">1년 연기 (107.2%, 연 +7.2%)</option>
+          <option value="2">2년 연기 (114.4%)</option>
+          <option value="3">3년 연기 (121.6%)</option>
+          <option value="4">4년 연기 (128.8%)</option>
+          <option value="5">5년 연기 (136%)</option>
+        </select>
+        <span class="hint">조기 수령은 가입기간 10년 이상이고 월평균소득금액이 A값(3,193,511원) 이하여야 합니다. 부양가족연금은 조기·연기 조정 대상이 아닙니다.</span>
+      </div>
+      <label class="chk"><input type="checkbox" id="npsSpouse"> 배우자 부양가족연금 추가 (월 25,550원)</label>
+      <div class="field">
+        <label for="npsFam">자녀·부모 부양가족 수 <span class="hint">1명당 월 17,030원</span></label>
+        <div class="input-row"><input type="number" id="npsFam" value="0" min="0" max="6" step="1" inputmode="numeric"><span class="unit">명</span></div>
+        <span class="hint">19세 미만 자녀, 60세 이상 부모 등 생계를 유지하는 부양가족이 대상입니다.</span>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="result-hero" id="npsHero">
+        <div class="k">예상 월 노령연금 <span class="badge" id="npsBadge" style="background:rgba(255,255,255,.18);color:#fff">—</span></div>
+        <div class="v" id="npsMain">—</div>
+        <div class="sub">정상 수령 <b id="npsNormal">—</b> · 조기 5년 <b id="npsEarly">—</b> · 연기 5년 <b id="npsLate">—</b></div>
+      </div>
+      <div class="rows">
+        <div class="row"><span class="k">A값 (2026년 전체 가입자 평균소득월액)</span><span class="v" id="npsA">—</span></div>
+        <div class="row"><span class="k">B값 (내 가입기간 평균 기준소득월액)</span><span class="v" id="npsBOut">—</span></div>
+        <div class="row"><span class="k">가입기간 지급률</span><span class="v" id="npsRate">—</span></div>
+        <div class="row"><span class="k">20년 초과 가산</span><span class="v" id="npsExtra">—</span></div>
+        <div class="row"><span class="k">기본연금액 (월)</span><span class="v" id="npsBasic">—</span></div>
+        <div class="row"><span class="k">조기·연기 조정률</span><span class="v" id="npsAdjRate">—</span></div>
+        <div class="row"><span class="k">조정 후 노령연금 (월)</span><span class="v" id="npsAdjusted">—</span></div>
+        <div class="row"><span class="k">부양가족연금 (월)</span><span class="v" id="npsFamily">—</span></div>
+        <div class="row total"><span class="k">예상 월 수령액</span><span class="v" id="npsTotal">—</span></div>
+      </div>
+      <p class="note" id="npsNote" style="margin-top:12px">2026년 국민연금공단 간단계산식을 적용했습니다. 실제 수령액은 가입기간별 재평가율·가입 시기별 비례상수·A값 변동으로 달라집니다.</p>
+      <div class="btns">
+        <button type="button" class="btn" id="npsCopy">결과 복사</button>
+        <a class="btn ghost" href="#guide-nps">수령 나이·가산률 보기</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. 피부양자 -->
+  <div class="section" style="padding:34px 0 10px">
+    <div class="section-title">
+      <h2>③ 건강보험 피부양자 탈락 체크 (2026년 11월 반영 기준)</h2>
+      <a href="#guide-dep">피부양자 기준 →</a>
+    </div>
+  </div>
+  <div class="calc" style="margin-top:6px">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">소득·재산 입력 (연간)</h2>
+      <div class="field">
+        <label for="depRelation">직장가입자와의 관계</label>
+        <select id="depRelation">
+          <option value="spouse" selected>배우자</option>
+          <option value="ascendant">직계존속 (부모·장인·시부모)</option>
+          <option value="descendant">직계비속 (자녀) 및 그 배우자</option>
+          <option value="sibling">형제·자매</option>
+        </select>
+        <span class="hint">형제·자매는 재산세 과세표준 1억 8,000만 원 이하이고, 미혼 65세 이상·30세 미만·장애인 등 부양요건을 충족해야 합니다.</span>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="depWage">근로소득 <span class="hint">비과세 제외 총급여</span></label>
+          <div class="input-row"><input type="number" id="depWage" value="0" min="0" step="100000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="depBiz">사업소득 <span class="hint">필요경비 뺀 소득금액</span></label>
+          <div class="input-row"><input type="number" id="depBiz" value="0" min="0" step="100000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="depPension">공적연금 <span class="hint">연 수령액 전액(비과세 제외)</span></label>
+          <div class="input-row"><input type="number" id="depPension" value="0" min="0" step="100000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="depInterest">이자·배당 <span class="hint">연 합계 (1,000만 원 초과 시 전액 반영)</span></label>
+          <div class="input-row"><input type="number" id="depInterest" value="0" min="0" step="100000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="depOther">기타소득 <span class="hint">연간</span></label>
+          <div class="input-row"><input type="number" id="depOther" value="0" min="0" step="100000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="depProperty">재산세 과세표준 합계 <span class="hint">토지·건축물·주택·선박·항공기</span></label>
+          <div class="input-row"><input type="number" id="depProperty" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">공시가격이 아니라 재산세 과세표준입니다(1세대 1주택 공시 12억 ≈ 과표 5.4억).</span>
+        </div>
+      </div>
+      <label class="chk"><input type="checkbox" id="depBizReg"> 사업자등록이 있음</label>
+      <label class="chk"><input type="checkbox" id="depRental"> 주택임대소득이 있음</label>
+      <label class="chk"><input type="checkbox" id="depException"> 등록장애인·국가유공자·보훈보상대상자 상이자 (사업소득 500만 원까지 허용)</label>
+      <label class="chk"><input type="checkbox" id="depMarried"> 기혼자 (배우자도 소득·사업소득 요건 충족)</label>
+      <label class="chk"><input type="checkbox" id="depSpouseOk" checked> 배우자도 소득 기준을 충족함</label>
+    </div>
+    <div class="panel">
+      <div class="result-hero" id="depHero">
+        <div class="k">피부양자 자격 판정 <span class="badge" id="depBadge" style="background:rgba(255,255,255,.18);color:#fff">—</span></div>
+        <div class="v" id="depMain">—</div>
+        <div class="sub">합산 소득 <b id="depIncomeTop">—</b> · 재산세 과표 <b id="depPropTop">—</b></div>
+      </div>
+      <div class="rows">
+        <div class="row"><span class="k">소득 합계 (이자·배당 반영 후)</span><span class="v" id="depIncome">—</span></div>
+        <div class="row"><span class="k">이자·배당 반영액</span><span class="v" id="depInterestInc">—</span></div>
+        <div class="row"><span class="k">소득 기준</span><span class="v">연 2,000만 원 이하</span></div>
+        <div class="row"><span class="k">재산세 과세표준 합계</span><span class="v" id="depProp">—</span></div>
+        <div class="row"><span class="k">적용 재산 기준</span><span class="v" id="depPropRule">—</span></div>
+        <div class="row total"><span class="k">판정</span><span class="v" id="depVerdict">—</span></div>
+      </div>
+      <p class="note" id="depNote" style="margin-top:12px">입력값 기준으로 소득·재산 요건만 판정합니다. 부양요건(생계 유지 등)은 공단 확인이 필요합니다.</p>
+      <ul class="reason-list" id="depReasons"></ul>
+      <div class="btns">
+        <button type="button" class="btn" id="depCopy">결과 복사</button>
+        <a class="btn ghost" href="#guide-dep">피부양자 기준표</a>
+      </div>
+    </div>
+  </div>
+
+  <article class="prose" style="margin-top:36px">
+    <div class="toc">
+      <b>이 페이지에서 다루는 내용</b>
+      <ol>
+        <li><a href="#guide-bp">기초연금 2026 — 금액·선정기준·감액 3단계</a></li>
+        <li><a href="#guide-nps">국민연금 노령연금 — 수령 나이·조기·연기</a></li>
+        <li><a href="#guide-dep">건강보험 피부양자 — 소득·재산 기준</a></li>
+        <li><a href="#guide-apply">신청 방법과 2027년 변화</a></li>
+      </ol>
+    </div>
+
+    <h2 id="guide-bp">1. 기초연금 2026 — 월 최대 349,700원, 선정기준액 247만 원</h2>
+    <p>기초연금은 만 65세 이상이면서 가구의 <b>소득인정액</b>이 <b>선정기준액</b> 이하인 어르신에게 국가가 매월 지급하는 연금입니다. 2026년 기준연금액은 전년도 소비자물가상승률 2.1%를 반영해 <b>월 349,700원</b>으로 올랐고, 선정기준액은 단독가구 <b>247만 원</b>, 부부가구 <b>395만 2,000원</b>으로 전년보다 8.3% 인상됐습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>구분</th><th>2025년</th><th>2026년</th><th>2027년</th></tr></thead>
+        <tbody>
+          <tr><td>기준연금액 (단독 최대)</td><td>342,510원</td><td><b>349,700원</b></td><td>1월 고시 전</td></tr>
+          <tr><td>부부가구 최대 (합계)</td><td>548,000원</td><td><b>559,520원</b> (1인 279,760원)</td><td>1월 고시 전</td></tr>
+          <tr><td>선정기준액 · 단독</td><td>228만 원</td><td><b>247만 원</b></td><td>1월 고시 전</td></tr>
+          <tr><td>선정기준액 · 부부</td><td>364만 8,000원</td><td><b>395만 2,000원</b></td><td>1월 고시 전</td></tr>
+          <tr><td>최저연금액</td><td>34,251원</td><td>34,970원 (기준연금액의 10%)</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">2027년 기준연금액·선정기준액은 2026년 12월 22일 현재 고시 전입니다. 2027년 1~3월 소득 하위 45%에는 물가인상분(월 9,090원)이 반영되고, 2027년 4월부터 소득 구간별 차등 지급(하위 30% 38만 원·30~45% 35.9만 원·45~70% 35만 원)과 부부감액 10% 축소가 정부안으로 논의 중이지만 기초연금법 개정이 확정되기 전에는 2026년 기준이 유지됩니다.</p>
+
+    <h3>소득인정액 = 소득평가액 + 재산의 월 소득환산액</h3>
+    <ul>
+      <li><b>월 소득평가액</b> = 0.7 × (상시근로소득 − 월 116만 원) + 기타소득. 기타소득에는 사업소득, 재산소득, 공적연금(국민연금 포함), 무료임차소득이 들어갑니다.</li>
+      <li><b>재산의 월 소득환산액</b> = [{(일반재산 − 기본재산액) + (금융재산 − 2,000만 원) − 부채} × 연 4% ÷ 12] + 고급자동차·회원권 가액(월 100%). 괄호 안이 음수면 0으로 봅니다.</li>
+      <li><b>기본재산액</b>: 대도시 1억 3,500만 원, 중소도시 8,500만 원, 농어촌 7,250만 원(특별시·광역시의 구와 특례시는 대도시).</li>
+      <li>직역연금(공무원·사립학교교직원·군인연금 등) 수급권자와 배우자는 원칙적으로 기초연금 대상에서 빠집니다. 퇴직일시금 수령자 등은 예외가 있습니다.</li>
+    </ul>
+
+    <h3>기초연금 감액 3단계 — 이 순서로 깎입니다</h3>
+    <ol>
+      <li><b>국민연금 연계 감액</b>: 국민연금 월 급여액(부양가족연금 제외)이 524,550원(기준연금액의 150%) 이하면 기준연금액 전액을 받습니다. 이를 넘으면 ① <code>(기준연금액 − 2/3 × A급여액) + 부가연금액 174,850원</code>과 ② <code>기준연금액의 250%인 874,250원 − 국민연금 급여액</code> 중 큰 금액을 적용합니다(국민연금이 699,400원을 넘으면 ①만). 결과는 174,850원~349,700원 범위입니다.</li>
+      <li><b>부부감액</b>: 부부가 모두 기초연금 수급권자이면 각각 기초연금액의 20%를 감액합니다. 그래서 부부 합계 최대는 349,700원×2가 아니라 559,520원입니다.</li>
+      <li><b>소득역전방지 감액</b>: 소득인정액과 기초연금액을 합친 금액이 선정기준액을 넘으면 넘는 금액만큼 감액합니다. 단독가구·부부 1인 수급은 최저 34,970원(기준연금액의 10%), 부부 2인 수급은 최저 합계 69,940원(20%)까지는 지급됩니다.</li>
+    </ol>
+    <p>예를 들어 국민연금을 월 60만 원, A급여액을 월 35만 원 받으면 ① (349,700 − 233,333) + 174,850 = 291,217원, ② 874,250 − 600,000 = 274,250원 중 큰 금액인 <b>291,210원</b>(10원 미만 절사)이 기초연금액이 됩니다. 본인의 A급여액은 국민연금공단 홈페이지·앱의 ‘(기초연금) 소득재분배급여금액(A급여액) 조회’에서 확인할 수 있습니다.</p>
+
+    <h2 id="guide-nps">2. 국민연금 노령연금 — 가입 10년 이상, 출생연도별 수령 나이</h2>
+    <p>국민연금은 가입기간 10년 이상이면 출생연도에 따른 수급개시연령부터 평생 매월 받습니다. 2026년 적용 <b>A값(전체 가입자 3년 평균소득월액)은 3,193,511원</b>이고, 2025년 연금개혁으로 2026년부터 소득대체율이 43%로 올라 기본연금액 산식의 비례상수가 1.29로 바뀌었습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>출생연도</th><th>~1952년</th><th>1953~1956년</th><th>1957~1960년</th><th>1961~1964년</th><th>1965~1968년</th><th>1969년~</th></tr></thead>
+        <tbody>
+          <tr><td>노령연금 수령 나이</td><td>60세</td><td>61세</td><td>62세</td><td>63세</td><td>64세</td><td>65세</td></tr>
+          <tr><td>조기 수령 가능</td><td>55세</td><td>56세</td><td>57세</td><td>58세</td><td>59세</td><td>60세</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><code>기본연금액(연) = 1.29 × (A + B) × (1 + 0.05 × 20년 초과 가입월수 ÷ 12) × 지급률</code></p>
+    <ul>
+      <li><b>A값</b>: 연금 수급 전 3년간 전체 가입자 평균소득월액의 평균(2026년 3,193,511원). <b>B값</b>: 본인 가입기간 평균 기준소득월액.</li>
+      <li><b>지급률</b>: 가입 10년 50%, 1개월마다 5/12%p 증가해 20년 100%. 20년을 넘으면 1년마다 5%씩 가산(40년 200%)됩니다.</li>
+      <li><b>조기노령연금</b>: 가입 10년 이상, 소득이 있는 업무에 종사하지 않거나 월평균소득금액이 A값 이하일 때 정상 나이보다 최대 5년 먼저 받습니다. 1년당 6%(월 0.5%), 최대 30% 평생 감액됩니다.</li>
+      <li><b>연기연금</b>: 정상 수급 나이부터 최대 5년 늦출 수 있고, 1년당 7.2%(월 0.6%), 최대 36%가 평생 가산됩니다. 전부 또는 50~90% 일부만 연기할 수 있습니다.</li>
+      <li><b>부양가족연금</b>: 2026년 기준 배우자 연 306,630원(월 25,550원), 자녀·부모 1명당 연 204,360원(월 17,030원).</li>
+      <li>노령연금을 받는 동안 소득이 있으면 수급 나이부터 5년간 일부 감액될 수 있습니다. 2026년 6월 17일 이후에는 월평균소득금액이 <b>A값+200만 원(5,193,511원)</b> 이상일 때 감액됩니다.</li>
+    </ul>
+    <p class="muted small">계산기는 2026년 가입기간 전체에 1.29를 적용한 공단 ‘예상연금 간단계산’ 방식입니다. 실제로는 1999~2025년 가입기간의 비례상수(1.8→1.245)와 연도별 재평가율이 적용되어 달라질 수 있습니다. 2027년 A값은 고시 전입니다.</p>
+
+    <h2 id="guide-dep">3. 건강보험 피부양자 — 소득 2,000만 원, 재산 과표 5.4억 원</h2>
+    <p>직장가입자의 피부양자로 등재되어 보험료를 내지 않으려면 <b>부양요건</b>, <b>소득요건</b>, <b>재산요건</b>을 모두 충족해야 합니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>기준</th><th>일반 가족(배우자·직계존비속)</th><th>형제·자매</th></tr></thead>
+        <tbody>
+          <tr><td>소득 합계</td><td>이자·배당·사업·근로·연금·기타소득 합계 <b>연 2,000만 원 이하</b></td><td>동일</td></tr>
+          <tr><td>사업소득</td><td>사업자등록이 있으면 <b>0원</b>(원칙). 등록이 없으면 연 500만 원 이하까지 허용. 장애인·국가유공자 등은 등록 여부와 무관하게 500만 원 이하</td><td>동일</td></tr>
+          <tr><td>주택임대소득</td><td>있으면 소득과 무관하게 제외</td><td>동일</td></tr>
+          <tr><td>재산세 과세표준</td><td><b>5.4억 원 이하</b> / 5.4억 초과~9억 원 이하는 연 소득 1,000만 원 이하 / 9억 원 초과는 탈락</td><td><b>1억 8,000만 원 이하</b> + 부양요건(미혼 65세 이상·30세 미만·장애인 등)</td></tr>
+          <tr><td>기혼자</td><td>부부 모두 소득·사업소득 요건을 충족해야 함</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><b>이자·배당</b>: 합계가 연 1,000만 원 이하면 아예 더하지 않고, 1,000만 원을 넘으면 전액을 소득에 합산합니다.</li>
+      <li><b>공적연금</b>: 연금소득공제를 빼기 전, 그해 받은 공적연금 전액(비과세 유족연금 등 제외)을 포함합니다. 국민연금만 받는다면 연 2,000만 원(월 약 166만 7천 원)이 선입니다.</li>
+      <li><b>재산</b>: 시세·공시가격이 아니라 재산세 과세표준(토지·건축물·주택·선박·항공기)의 합입니다. 예금·주식·자동차·전세보증금은 재산 기준에 들어가지 않지만, 거기서 나온 이자·배당은 소득에 들어갑니다.</li>
+      <li><b>반영 시기</b>: 소득은 1~10월에 전전년도(연금소득은 전년도), <b>11~12월에 전년도</b> 자료를 씁니다. 재산은 그해 6월 1일 기준 재산세 자료가 11월부터 다음 해 10월까지 반영됩니다. 즉 2026년 11월~2027년 10월은 2025년 소득과 2026년 6월 1일 재산으로 심사하고, 2027년 1월에는 2026년 연금소득으로 다시 봅니다.</li>
+      <li>자격을 잃으면 그 다음 날부터 지역가입자가 되어 세대 단위로 소득·재산에 따라 보험료를 냅니다(2026년 최저보험료 월 19,780원). 소득이 줄었으면 공단에 <b>소득 조정</b>을 신청하고, 65세 이상 노인·70세 이상만 사는 세대·장애인이 있는 세대는 조건을 갖추면 세대 경감을 받을 수 있습니다.</li>
+      <li>자격 변동이 있으면 공단에 90일 이내 신고해야 합니다. 정확한 자격은 국민건강보험공단(1577-1000) 또는 The건강보험 앱에서 확인하세요.</li>
+    </ul>
+
+    <h2 id="guide-apply">4. 신청 방법과 2027년 변화</h2>
+    <ul>
+      <li><b>기초연금</b>: 만 65세 생일이 속하는 달의 1개월 전부터 신청할 수 있습니다. 주소지 읍·면·동 행정복지센터 또는 복지로. 1961년생은 2026년, 1962년생은 2027년이 대상입니다. 매월 25일 지급(공휴일이면 전일).</li>
+      <li><b>국민연금</b>: 수급 나이가 되면 국민연금공단 지사, 온라인(공단 홈페이지·앱), 1355 상담으로 청구합니다. 청구하지 않으면 지급되지 않으니 미리 준비하세요.</li>
+      <li><b>건강보험 피부양자</b>: 직장가입자가 취득 신고하는 것이 원칙입니다. 탈락 통지를 받았다면 소득·재산 조정 신청 또는 임의계속가입(퇴직 후 최대 36개월)을 검토하세요.</li>
+      <li><b>2027년 기초연금</b>: 1~3월 소득 하위 45%에는 물가인상분이 반영되고, 4월부터 소득 구간별 차등 지급과 부부감액 10% 축소가 정부안으로 추진 중입니다. 2026년 12월 현재 기초연금법 개정이 국회 본회의를 통과하지는 않았으니 확정 전에는 2026년 기준으로 판단하세요.</li>
+      <li><b>2027년 국민연금</b>: 2027년 A값은 12월 고시 전입니다. 기존에 받던 연금은 매년 소비자물가상승률에 따라 조정됩니다.</li>
+    </ul>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details><summary>국민연금을 받으면 기초연금이 무조건 깎이나요?</summary><p>아니요. 국민연금 월 급여액(부양가족연금 제외)이 524,550원 이하이면 기초연금은 기준연금액 전액입니다. 이를 넘더라도 A급여액에 따라 달라지며, 국민연금이 늘수록 기초연금이 1만 원씩 줄어드는 것은 아니고 위의 두 산식 중 큰 금액을 적용합니다.</p></details>
+      <details><summary>배우자 없이 혼자 살면 선정기준액이 얼마인가요?</summary><p>2026년 단독가구 선정기준액은 월 소득인정액 247만 원입니다. 부부가구는 한 명만 신청해도 395만 2,000원을 적용하며, 두 사람 모두 수급권자가 되면 각자 20% 부부감액이 붙습니다.</p></details>
+      <details><summary>집이 있으면 무조건 기초연금을 못 받나요?</summary><p>아니요. 주택 등 일반재산에서 기본재산액(대도시 1억 3,500만 원 등)을 빼고 4%를 연 소득으로 환산해 더합니다. 예를 들어 그 외 소득·재산이 없고 대도시 기준 일반재산이 1억 3,500만 원 이하라면 재산 환산액은 0원입니다. 다만 고급자동차·회원권은 월 100%를 소득으로 봅니다.</p></details>
+      <details><summary>조기노령연금과 연기연금 중 뭐가 유리한가요?</summary><p>일찍 받으면 1년당 6%씩 평생 감액, 늦추면 1년당 7.2%씩 평생 가산됩니다. 건강·소득 공백·생활비 필요성에 따라 달라지므로, 이 계산기로 월액을 비교한 뒤 공단 1355 상담으로 손익분기 기간을 확인해 보세요.</p></details>
+      <details><summary>배우자가 국민연금을 받으면 저도 피부양자에서 빠지나요?</summary><p>배우자의 국민연금 수령액은 배우자 본인의 소득이 아니라 피부양자로 등재된 사람의 소득 합계에 들어갑니다. 본인이 받는 국민연금 전액이 연 2,000만 원(월 약 166만 7천 원)을 넘으면 소득 요건에서 탈락할 수 있습니다.</p></details>
+      <details><summary>2026년 11월에 피부양자 자격이 바뀌었다는 통지를 받았어요.</summary><p>11월에는 전년도 소득과 6월 1일 기준 재산으로 자료가 새로 반영됩니다. 2026년 11월~2027년 10월은 2025년 소득과 2026년 6월 1일 재산이 기준입니다. 소득이 줄었다면 소득 조정을 신청하고, 재산 변동·주택금융부채 공제 요건이 된다면 조정을 신청하세요.</p></details>
+    </div>
+
+    <h2>기준 시점과 공식 출처</h2>
+    <ul class="src-list">
+      <li>보건복지부 고시 제2026-156호, 「기초연금 지급대상자 선정기준액, 기준연금액 및 소득인정액 산정 세부기준에 관한 고시」(2026.7.28 일부개정, 2026.7.30 시행).</li>
+      <li>보건복지부, 「2026년 노인 단독가구, 소득인정액 월 247만 원 이하면 기초연금 받는다」(2026.1.1) · 기초연금 기준연금액 2.1% 인상 보도자료(2026.1.9) · 정부24 기초연금 서비스 안내(2026.8.14).</li>
+      <li>기초연금법 제5조·제8조, 같은 법 시행령 제10조·제11조(국가법령정보센터).</li>
+      <li>국민연금공단, 「2026 국민연금 100문 100답」(2026.7) · 예상연금 간단계산 안내(2026년 A값 3,193,511원) · 중앙노후준비지원센터 노령연금 예상연금월액표(2026년).</li>
+      <li>국민연금법 제62조·제63조·제66조(국가법령정보센터) · 보건복지부 「국민연금 급여」 안내(2026.6.30 최종수정).</li>
+      <li>국민건강보험공단, 「피부양자 자격의 인정기준 중 소득 및 재산요건」·「피부양자 취득안내」 · 국민건강보험법 시행규칙 별표 1의2(2025.4.23 개정), 시행령 제41조·제42조.</li>
+      <li>2027년 기초연금 개편(안): 보건복지부 2027년 예산안 보도자료(2026.9.1) 및 국회 보건복지위원회 통과 보도(2026.12.7) 기준 — 확정 전.</li>
+    </ul>
+    <p class="muted small">기준 시점: 2026년 12월 22일. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 기초연금·국민연금 수급 자격과 금액은 국민연금공단·지자체 심사와 소득·재산 조사로 확정되고, 건강보험 피부양자 자격은 국민건강보험공단의 확인이 필요합니다. 2027년 수치는 고시·법률 개정에 따라 달라질 수 있습니다.</p>
+
+    <h2>함께 보면 좋은 계산기</h2>
+    <div class="rel-links">
+      <a href="/unemployment-benefit-calculator">실업급여·조기재취업수당 계산기</a>
+      <a href="/working-parent-tax-calculator">워킹맘 연말정산 절세 시뮬레이터</a>
+      <a href="/childcare-benefit-calculator">육아휴직·부모급여·아동수당 계산기</a>
+      <a href="/single-parent-support-calculator">한부모·조손 지원금 자가진단</a>
+    </div>
+  </article>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="mailto:shinhye7425@gmail.com">shinhye7425@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+        <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+        <li><a href="/consignment-margin">위탁 마진·MOQ 역산기</a></li>
+        <li><a href="/seller-vat-calculator">셀러 부가세 예상 계산기</a></li>
+        <li><a href="/settlement-cashflow-calculator">정산금·운전자본 계산기</a></li>
+        <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+        <li><a href="/product-name-checker">상품명 금칙어 검수기</a></li>
+        <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+        <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+        <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+        <li><a href="/saju">무료 사주·오늘의 운세</a></li>
+        <li><a href="/unemployment-benefit-calculator">실업급여·조기재취업수당 계산기</a></li>
+        <li><a href="/childcare-benefit-calculator">육아휴직·부모급여·아동수당 계산기</a></li>
+        <li><a href="/childcare-leave-calculator">육아휴직 급여 계산기(6+6)</a></li>
+        <li><a href="/single-parent-support-calculator">한부모·조손 지원금 계산기</a></li>
+        <li><a href="/basic-pension-calculator">기초연금·국민연금·피부양자 체크</a></li>
+        <li><a href="/working-parent-tax-calculator">워킹맘 연말정산 시뮬레이터</a></li>
+        <li><a href="/year-end-tax-calculator">연말정산 환급액 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+        <li><a href="/checklist">자가진단 체크리스트 (30문항)</a></li>
+        <li><a href="/guide/dbdbdeep-cpa-guide">디비디비딥 CPA 실전 수익화 가이드</a></li>
+        <li><a href="/guide/margin-basics">마진 계산 5단계: 수수료·배송비·광고비까지 넣는 법</a></li>
+        <li><a href="/guide/product-name-100byte">100바이트 상품명 작성법: 노출과 클릭을 동시에</a></li>
+        <li><a href="/guide/shortform-income">숏폼 수익 구조: RPM·CPM·협찬 단가 이해하기</a></li>
+        <li><a href="/about">사이트 소개</a></li>
+        <li><a href="/contact">문의하기</a></li>
+        <li><a href="/terms">이용약관</a></li>
+        <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수익·세금은 계약과 정책에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/common.js?v=20261219a"></script>
+<script id="calc-core">
+
+var BP_CONST = {
+  base: 349700, add: 174850, n150: 524550, n200: 699400, n250: 874250,
+  minSingle: 34970, minCouple: 69940,
+  limitSingle: 2470000, limitCouple: 3952000,
+  basicDed: { metro: 135000000, mid: 85000000, rural: 72500000 }
+};
+var NPS_A = 3193511;
+
+function computeBasicPension(inp){
+  var age = Number(inp.age)||0;
+  var house = inp.house || 'single';
+  var region = BP_CONST.basicDed[inp.region] || BP_CONST.basicDed.metro;
+  var work = Math.max(0, Number(inp.work)||0);
+  var other = Math.max(0, Number(inp.other)||0);
+  var general = Math.max(0, Number(inp.general)||0);
+  var fin = Math.max(0, Number(inp.fin)||0);
+  var debt = Math.max(0, Number(inp.debt)||0);
+  var car = Math.max(0, Number(inp.car)||0);
+  var nps = Math.max(0, Number(inp.nps)||0);
+  var aAmt = Math.max(0, Number(inp.aAmount)||0);
+
+  var workEval = 0.7 * Math.max(0, work - 1160000);
+  var incomeEval = Math.round(workEval + other);
+  var propBase = Math.max(0, general - region) + Math.max(0, fin - 20000000);
+  var afterDebt = Math.max(0, propBase - debt);
+  var prop = Math.round(afterDebt * 0.04 / 12 + car);
+  var incomeRecognized = incomeEval + prop;
+  var isCouple = house !== 'single';
+  var limit = isCouple ? BP_CONST.limitCouple : BP_CONST.limitSingle;
+  var eligible = (age >= 65) && (incomeRecognized <= limit);
+
+  var baseAfterNps = 0, aFormula = 0, npsFormula = 0;
+  if (eligible) {
+    if (nps <= BP_CONST.n150) {
+      baseAfterNps = BP_CONST.base;
+    } else {
+      aFormula = Math.max(0, BP_CONST.base - (2/3)*aAmt) + BP_CONST.add;
+      aFormula = Math.min(BP_CONST.base, Math.max(BP_CONST.add, aFormula));
+      if (nps <= BP_CONST.n200) {
+        npsFormula = BP_CONST.n250 - nps;
+        baseAfterNps = Math.max(aFormula, npsFormula);
+      } else {
+        baseAfterNps = aFormula;
+      }
+      baseAfterNps = Math.min(BP_CONST.base, Math.max(BP_CONST.add, baseAfterNps));
+    }
+  }
+  var perAfterCouple = baseAfterNps;
+  if (house === 'coupleBoth') perAfterCouple = baseAfterNps * 0.8;
+
+  var finalPer = 0, finalTotal = 0;
+  if (eligible) {
+    if (house === 'coupleBoth') {
+      var beforeTotal = perAfterCouple * 2;
+      if (incomeRecognized + beforeTotal > limit) {
+        var diffC = limit - incomeRecognized;
+        var totalC = Math.min(beforeTotal, Math.max(diffC, BP_CONST.minCouple));
+        finalPer = Math.floor((totalC / 2) / 10) * 10;
+        if (finalPer < BP_CONST.minSingle) finalPer = BP_CONST.minSingle;
+        finalTotal = finalPer * 2;
+      } else {
+        finalPer = Math.floor(perAfterCouple / 10) * 10;
+        finalTotal = finalPer * 2;
+      }
+    } else {
+      var amt = perAfterCouple;
+      if (incomeRecognized + amt > limit) {
+        var diff = limit - incomeRecognized;
+        amt = Math.min(amt, Math.max(diff, BP_CONST.minSingle));
+      }
+      finalPer = Math.floor(amt / 10) * 10;
+      finalTotal = finalPer;
+    }
+  }
+  return {
+    age: age, house: house, eligible: eligible, limit: limit,
+    incomeEval: incomeEval, prop: prop, incomeRecognized: incomeRecognized,
+    base: BP_CONST.base, baseAfterNps: Math.floor(baseAfterNps/10)*10,
+    aFormula: Math.round(aFormula), npsFormula: Math.round(npsFormula),
+    perAfterCouple: Math.floor(perAfterCouple/10)*10,
+    finalPer: finalPer, finalTotal: finalTotal, annual: finalTotal*12,
+    nps: nps, aAmt: aAmt,
+    warnA: (nps > BP_CONST.n150 && aAmt === 0)
+  };
+}
+
+function computeNps(inp){
+  var years = Math.min(40, Math.max(0, Number(inp.years)||0));
+  var months = Math.round(years * 12);
+  var B = Math.max(0, Number(inp.b)||0);
+  var adj = Math.max(-5, Math.min(5, Math.round(Number(inp.adjYears)||0)));
+  var spouse = !!inp.spouse;
+  var fam = Math.max(0, Math.round(Number(inp.fam)||0));
+  var eligible = months >= 120;
+  var rate = 0, factor = 1, basicMonthly = 0;
+  if (eligible) {
+    var n = Math.max(0, months - 240);
+    factor = 1 + 0.05 * n / 12;
+    rate = months >= 240 ? 1 : (0.5 + (months - 120) * (5/12) / 100);
+    basicMonthly = 1.29 * (NPS_A + B) * factor * rate / 12;
+  }
+  var adjRate = adj < 0 ? (1 + adj*0.06) : (1 + adj*0.072);
+  var family = (spouse ? 25550 : 0) + 17030 * fam;
+  var adjusted = eligible ? basicMonthly * adjRate : 0;
+  var total = eligible ? adjusted + family : 0;
+  return {
+    years: years, months: months, eligible: eligible, B: B, A: NPS_A,
+    rate: rate, factor: factor, basicMonthly: Math.round(basicMonthly),
+    adj: adj, adjRate: adjRate,
+    adjusted: Math.round(adjusted), family: family, total: Math.round(total),
+    normal: Math.round(basicMonthly + family),
+    early5: Math.round(eligible ? basicMonthly * 0.7 + family : 0),
+    late5: Math.round(eligible ? basicMonthly * 1.36 + family : 0),
+    nOver: Math.max(0, months - 240)
+  };
+}
+
+function computeDependant(inp){
+  var wage = Math.max(0, Number(inp.wage)||0);
+  var biz = Math.max(0, Number(inp.biz)||0);
+  var pension = Math.max(0, Number(inp.pension)||0);
+  var interest = Math.max(0, Number(inp.interest)||0);
+  var other = Math.max(0, Number(inp.other)||0);
+  var interestInc = interest > 10000000 ? interest : 0;
+  var totalIncome = wage + biz + pension + interestInc + other;
+  var property = Math.max(0, Number(inp.property)||0);
+  var relation = inp.relation || 'spouse';
+  var bizReg = !!inp.bizReg, rental = !!inp.rental, exception = !!inp.exception;
+  var married = !!inp.married, spouseOk = inp.spouseOk !== false;
+  var fails = [];
+  if (totalIncome > 20000000) fails.push('소득 합계 ' + Math.round(totalIncome).toLocaleString('ko-KR') + '원이 연 2,000만 원을 넘습니다.');
+  if (rental) fails.push('주택임대소득이 있으면 사업자등록 여부와 관계없이 피부양자에서 제외됩니다.');
+  var bizAllowed = (bizReg && !exception) ? 0 : 5000000;
+  if (!rental && biz > bizAllowed) {
+    if (bizReg && !exception) fails.push('사업자등록이 있으면 사업소득이 0원이어야 합니다(현재 ' + Math.round(biz).toLocaleString('ko-KR') + '원).');
+    else fails.push('사업소득 ' + Math.round(biz).toLocaleString('ko-KR') + '원이 연 500만 원을 넘습니다.');
+  }
+  if (relation === 'sibling') {
+    if (property > 180000000) fails.push('형제·자매는 재산세 과세표준 1억 8,000만 원 이하이어야 합니다.');
+  } else {
+    if (property > 900000000) fails.push('재산세 과세표준이 9억 원을 넘습니다.');
+    else if (property > 540000000 && totalIncome > 10000000) fails.push('재산세 과세표준이 5.4억 초과~9억 이하 구간이면 연 소득 1,000만 원 이하여야 합니다.');
+  }
+  if (married && !spouseOk) fails.push('기혼자는 배우자도 소득·사업소득 요건을 함께 충족해야 합니다.');
+  var propRule = relation === 'sibling' ? '1억 8,000만 원 이하' : '5.4억 원 이하(5.4~9억은 소득 1,000만 원 이하), 9억 초과 탈락';
+  return {
+    totalIncome: totalIncome, interestInc: interestInc, property: property,
+    relation: relation, fails: fails, ok: fails.length === 0, propRule: propRule,
+    bizAllowed: bizAllowed
+  };
+}
+if (typeof module !== 'undefined' && module.exports) { module.exports = { computeBasicPension: computeBasicPension, computeNps: computeNps, computeDependant: computeDependant, BP_CONST: BP_CONST, NPS_A: NPS_A }; }
+if (typeof window !== 'undefined') { window.__computeBasicPension = computeBasicPension; window.__computeNps = computeNps; window.__computeDependant = computeDependant; }
+
+</script>
+<script id="calc-ui">
+
+(function(){
+  function $(id){ return document.getElementById(id); }
+  function fmt(n){ return Math.round(Number(n)||0).toLocaleString('ko-KR') + '원'; }
+  function fmtMan(n){ return (Math.round((Number(n)||0)/10000)).toLocaleString('ko-KR') + '만 원'; }
+
+  // 1) 기초연금
+  function bpRead(){
+    return {
+      age: $('bpAge').value, house: $('bpHouse').value, region: $('bpRegion').value,
+      work: $('bpWork').value, other: $('bpOther').value, general: $('bpGeneral').value,
+      fin: $('bpFin').value, debt: $('bpDebt').value, car: $('bpCar').value,
+      nps: $('bpNps').value, aAmount: $('bpA').value
+    };
+  }
+  function bpRender(){
+    var inp = bpRead();
+    var r = window.__computeBasicPension(inp);
+    var hero = $('bpHero');
+    hero.classList.remove('bad','warn');
+    if (r.eligible && r.finalTotal > 0) {
+      $('bpMain').textContent = fmt(r.finalTotal) + (r.house === 'coupleBoth' ? ' (부부 합계)' : '');
+      $('bpBadge').textContent = '수급 가능';
+    } else if (r.age < 65) {
+      $('bpMain').textContent = '만 65세 미만';
+      $('bpBadge').textContent = '신청 전';
+      hero.classList.add('warn');
+    } else {
+      $('bpMain').textContent = '수급 기준 초과';
+      $('bpBadge').textContent = '대상 아님';
+      hero.classList.add('bad');
+    }
+    $('bpAnnual').textContent = fmt(r.annual);
+    $('bpIncomeTop').textContent = fmt(r.incomeRecognized);
+    $('bpIncEval').textContent = fmt(r.incomeEval);
+    $('bpProp').textContent = fmt(r.prop);
+    $('bpIncome').textContent = fmt(r.incomeRecognized);
+    $('bpLimit').textContent = fmt(r.limit) + (r.house === 'single' ? ' (단독)' : ' (부부)');
+    $('bpBaseAmt').textContent = fmt(r.base);
+    $('bpAfterNps').textContent = r.eligible ? fmt(r.baseAfterNps) : '—';
+    $('bpAfterCouple').textContent = r.eligible ? fmt(r.house === 'coupleBoth' ? r.perAfterCouple*2 : r.perAfterCouple) : '—';
+    $('bpAfterClaw').textContent = r.eligible ? fmt(r.finalTotal) : '—';
+    $('bpFinal').textContent = r.eligible ? fmt(r.finalTotal) : '—';
+
+    var notes = [];
+    if (r.age < 65) notes.push('만 65세 이상부터 신청할 수 있습니다(생일이 속하는 달의 1개월 전부터 신청 가능).');
+    else if (!r.eligible) notes.push('소득인정액 ' + fmt(r.incomeRecognized) + '이 선정기준액 ' + fmt(r.limit) + '을 넘어 기초연금 대상이 아닙니다.');
+    else {
+      notes.push('소득인정액 ' + fmt(r.incomeRecognized) + ' ≤ 선정기준액 ' + fmt(r.limit) + ' — 수급 가능 범위입니다.');
+      if (r.nps <= 524550) notes.push('국민연금 월 급여액이 524,550원(기준연금액의 150%) 이하라 국민연금 연계 감액은 없습니다.');
+      else if (r.warnA) notes.push('국민연금이 524,550원을 넘는데 A급여액이 0으로 입력되었습니다. A급여액을 넣어야 연계 감액이 정확합니다(A급여액 조회: 국민연금공단).');
+      else notes.push('국민연금 연계: A급여 산식 ' + fmt(r.aFormula) + ', 국민연금 급여액 산식 ' + fmt(r.npsFormula) + ' 중 큰 금액을 적용했습니다.');
+      if (r.house === 'coupleBoth') notes.push('부부 둘 다 수급이면 각자 기초연금액의 20%를 감액합니다. 배우자도 같은 조건이라고 가정한 결과입니다.');
+      if (r.incomeRecognized + (r.house==='coupleBoth' ? r.perAfterCouple*2 : r.perAfterCouple) > r.limit) notes.push('소득인정액과 기초연금액의 합이 선정기준액을 넘어 소득역전방지 감액이 적용되었습니다(최저 34,970원, 부부 합계 69,940원).');
+    }
+    $('bpNote').innerHTML = notes.map(function(t){ return '• ' + t; }).join('<br>');
+  }
+
+  // 2) 국민연금
+  function npsRead(){
+    return { years: $('npsYears').value, b: $('npsB').value, adjYears: $('npsAdj').value, spouse: $('npsSpouse').checked, fam: $('npsFam').value };
+  }
+  function npsRender(){
+    var inp = npsRead();
+    var r = window.__computeNps(inp);
+    var hero = $('npsHero');
+    hero.classList.remove('bad','warn');
+    if (!r.eligible) {
+      $('npsMain').textContent = '가입기간 10년 미만';
+      $('npsBadge').textContent = '노령연금 대상 아님';
+      hero.classList.add('bad');
+    } else {
+      $('npsMain').textContent = fmt(r.total);
+      $('npsBadge').textContent = r.adj < 0 ? '조기 ' + Math.abs(r.adj) + '년' : (r.adj > 0 ? '연기 ' + r.adj + '년' : '정상 수령');
+    }
+    $('npsNormal').textContent = fmt(r.normal);
+    $('npsEarly').textContent = fmt(r.early5);
+    $('npsLate').textContent = fmt(r.late5);
+    $('npsA').textContent = fmt(r.A);
+    $('npsBOut').textContent = fmt(r.B);
+    $('npsRate').textContent = r.eligible ? (Math.round(r.rate*1000)/10) + '%' : '—';
+    $('npsExtra').textContent = r.eligible ? ('×' + (Math.round(r.factor*1000)/1000) + ' (' + r.nOver + '개월 초과)') : '—';
+    $('npsBasic').textContent = r.eligible ? fmt(r.basicMonthly) : '—';
+    $('npsAdjRate').textContent = r.adj < 0 ? (Math.round(r.adjRate*1000)/10) + '% (연 −6%)' : (r.adj > 0 ? (Math.round(r.adjRate*1000)/10) + '% (연 +7.2%)' : '100%');
+    $('npsAdjusted').textContent = r.eligible ? fmt(r.adjusted) : '—';
+    $('npsFamily').textContent = fmt(r.family);
+    $('npsTotal').textContent = r.eligible ? fmt(r.total) : '—';
+    var note = '2026년 공단 간단계산식(1.29 × (A+B) × 20년 초과 가산 × 지급률 ÷ 12)을 적용했습니다. 실제로는 가입 시기별 비례상수와 재평가율이 반영되어 달라질 수 있고, 2027년 A값은 고시 전입니다.';
+    if (!r.eligible) note = '노령연금은 가입기간 10년(120개월) 이상부터 받을 수 있습니다.';
+    if (r.eligible && r.adj < 0) note += ' 조기 수령은 가입기간 10년 이상이고 월평균소득금액이 A값(3,193,511원) 이하여야 합니다.';
+    if (r.eligible && r.adj > 0) note += ' 연기 가산은 부양가족연금을 제외한 노령연금액에만 적용됩니다.';
+    $('npsNote').innerHTML = '• ' + note;
+  }
+
+  // 3) 피부양자
+  function depRead(){
+    return {
+      relation: $('depRelation').value, wage: $('depWage').value, biz: $('depBiz').value,
+      pension: $('depPension').value, interest: $('depInterest').value, other: $('depOther').value,
+      property: $('depProperty').value, bizReg: $('depBizReg').checked, rental: $('depRental').checked,
+      exception: $('depException').checked, married: $('depMarried').checked, spouseOk: $('depSpouseOk').checked
+    };
+  }
+  function depRender(){
+    var inp = depRead();
+    var r = window.__computeDependant(inp);
+    var hero = $('depHero');
+    hero.classList.remove('bad','warn');
+    if (r.ok) {
+      $('depMain').textContent = '유지 가능';
+      $('depBadge').textContent = '요건 충족';
+    } else {
+      $('depMain').textContent = '탈락 위험 ' + r.fails.length + '건';
+      $('depBadge').textContent = '요건 미충족';
+      hero.classList.add('bad');
+    }
+    $('depIncomeTop').textContent = fmt(r.totalIncome);
+    $('depPropTop').textContent = fmtMan(r.property);
+    $('depIncome').textContent = fmt(r.totalIncome);
+    $('depInterestInc').textContent = fmt(r.interestInc) + (r.interestInc ? ' (1,000만 원 초과로 전액 반영)' : ' (1,000만 원 이하 비반영)');
+    $('depProp').textContent = fmt(r.property);
+    $('depPropRule').textContent = r.propRule;
+    $('depVerdict').textContent = r.ok ? '요건 충족' : '미충족';
+    $('depVerdict').className = 'v ' + (r.ok ? 'ok-text' : 'bad-text');
+    $('depReasons').innerHTML = r.ok
+      ? '<li class="ok-text">소득·재산·사업소득 요건을 모두 충족합니다. 다만 부양요건(생계 유지)은 공단이 함께 확인합니다.</li>'
+      : r.fails.map(function(t){ return '<li>' + t + '</li>'; }).join('');
+    var note = '이 판정은 소득·재산 요건만 본 것입니다. 부양요건과 실제 소득·재산 자료(2026년 11월~2027년 10월은 2025년 소득·2026년 6월 1일 재산, 2027년 1월에는 2026년 연금소득)는 국민건강보험공단 확인이 필요합니다.';
+    $('depNote').innerHTML = '• ' + note;
+  }
+
+  ['bpAge','bpHouse','bpRegion','bpWork','bpOther','bpGeneral','bpFin','bpDebt','bpCar','bpNps','bpA'].forEach(function(id){ $(id).addEventListener('input', bpRender); $(id).addEventListener('change', bpRender); });
+  ['npsYears','npsB','npsAdj','npsSpouse','npsFam'].forEach(function(id){ $(id).addEventListener('input', npsRender); $(id).addEventListener('change', npsRender); });
+  ['depRelation','depWage','depBiz','depPension','depInterest','depOther','depProperty','depBizReg','depRental','depException','depMarried','depSpouseOk'].forEach(function(id){ $(id).addEventListener('input', depRender); $(id).addEventListener('change', depRender); });
+
+  function copy(text, btn){
+    if (window.AR && AR.copy) { AR.copy(text, btn); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ var old = btn.textContent; btn.textContent = '복사됨 ✓'; setTimeout(function(){ btn.textContent = old; }, 1600); }, function(){ window.prompt('결과를 복사하세요', text); });
+    } else { window.prompt('결과를 복사하세요', text); }
+  }
+  $('bpCopy').addEventListener('click', function(){
+    var r = window.__computeBasicPension(bpRead());
+    copy('기초연금 예상 결과\n소득인정액: ' + fmt(r.incomeRecognized) + ' / 선정기준액 ' + fmt(r.limit) + '\n예상 월 기초연금: ' + (r.eligible ? fmt(r.finalTotal) : '대상 아님') + '\n연간: ' + fmt(r.annual), $('bpCopy'));
+  });
+  $('npsCopy').addEventListener('click', function(){
+    var r = window.__computeNps(npsRead());
+    copy('국민연금 노령연금 예상 결과\n가입기간: ' + r.years + '년 / B값 ' + fmt(r.B) + '\n정상 수령 ' + fmt(r.normal) + ' / 조기 5년 ' + fmt(r.early5) + ' / 연기 5년 ' + fmt(r.late5) + '\n선택 조건 월 수령액: ' + (r.eligible ? fmt(r.total) : '대상 아님'), $('npsCopy'));
+  });
+  $('depCopy').addEventListener('click', function(){
+    var r = window.__computeDependant(depRead());
+    copy('건강보험 피부양자 판정\n합산 소득: ' + fmt(r.totalIncome) + ' / 재산세 과표: ' + fmt(r.property) + '\n판정: ' + (r.ok ? '요건 충족' : '미충족 — ' + r.fails.join(' / ')), $('depCopy'));
+  });
+
+  bpRender(); npsRender(); depRender();
+})();
+
+</script>
+</body>
+</html>

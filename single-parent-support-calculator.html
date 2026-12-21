@@ -1,0 +1,1138 @@
+<!--meta
+{
+  "site": "autorich.kr",
+  "type": "calculator",
+  "status": "published",
+  "title": "한부모·조손가족 아동양육비 자가진단 계산기 (2026~2027)",
+  "slug": "single-parent-support-calculator",
+  "category": "가족·복지 > 한부모·조손 지원금 계산기",
+  "summary": "소득인정액(소득평가액+재산 소득환산액)을 계산해 2026년 기준 중위소득 65%, 2027년 66% 확대 기준과 비교하고 아동양육비·학용품비 예상액을 보여주는 자가진단 계산기.",
+  "tags": [
+    "한부모가족 아동양육비",
+    "조손가족",
+    "청소년 한부모",
+    "한부모가족증명서",
+    "기준 중위소득 65%",
+    "2026",
+    "2027"
+  ],
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "author": "AutoRich 편집",
+  "canonical": "https://autorich.kr/single-parent-support-calculator",
+  "keywords": [
+    "한부모 아동양육비 계산기",
+    "조손가족 지원금",
+    "한부모 소득인정액",
+    "청소년 한부모 아동양육비",
+    "2027 한부모 지원금"
+  ]
+}
+-->
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한부모·조손가족 아동양육비 자가진단 계산기 (2026~2027) | AutoRich</title>
+<meta name="description" content="월 소득과 재산을 넣으면 2026~2027년 한부모·조손·청소년 한부모 가족의 아동양육비, 추가 아동양육비, 학용품비 대상 여부와 월 지원금을 계산합니다. 기준 중위소득 65%·2027년 66% 확대와 신청 방법까지 정리.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/single-parent-support-calculator">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="한부모·조손가족 아동양육비 자가진단 계산기 (2026~2027) | AutoRich">
+<meta property="og:description" content="월 소득과 재산을 넣으면 2026~2027년 한부모·조손·청소년 한부모 가족의 아동양육비, 추가 아동양육비, 학용품비 대상 여부와 월 지원금을 계산합니다. 기준 중위소득 65%·2027년 66% 확대와 신청 방법까지 정리.">
+<meta property="og:url" content="https://autorich.kr/single-parent-support-calculator">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="한부모·조손가족 아동양육비 자가진단 계산기 (2026~2027) | AutoRich">
+<meta name="twitter:description" content="월 소득과 재산을 넣으면 2026~2027년 한부모·조손·청소년 한부모 가족의 아동양육비, 추가 아동양육비, 학용품비 대상 여부와 월 지원금을 계산합니다. 기준 중위소득 65%·2027년 66% 확대와 신청 방법까지 정리.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<style>
+/* AutoRich (오토리치) — autorich.kr */
+:root {
+  --ink: #0e1726;
+  --ink-2: #263349;
+  --muted: #5d6b80;
+  --line: #e3e8ef;
+  --bg: #f6f8fa;
+  --card: #ffffff;
+  --brand: #0f766e;
+  --brand-dark: #0b5b55;
+  --brand-soft: #e6f4f1;
+  --accent: #f59e0b;
+  --accent-soft: #fff7e6;
+  --danger: #dc2626;
+  --ok: #15803d;
+  --radius: 16px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px rgba(16, 24, 40, .06);
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Malgun Gothic", "맑은 고딕", "Noto Sans KR", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.7;
+  font-size: 16px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3, h4 { line-height: 1.35; letter-spacing: -.02em; margin: 0 0 .6em; }
+h1 { font-size: clamp(1.6rem, 4.2vw, 2.35rem); }
+h2 { font-size: clamp(1.28rem, 3vw, 1.6rem); margin-top: 2.2em; }
+h3 { font-size: 1.12rem; margin-top: 1.8em; }
+p { margin: 0 0 1em; }
+ul, ol { padding-left: 1.25em; margin: 0 0 1em; }
+li { margin-bottom: .45em; }
+small { color: var(--muted); }
+code { background: #eef2f6; padding: .1em .4em; border-radius: 6px; font-size: .92em; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2.4em 0; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 780px; }
+
+/* header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, .92);
+  backdrop-filter: saturate(180%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px; gap: 16px;
+}
+.logo { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 1.12rem; color: var(--ink); letter-spacing: -.03em; }
+.logo:hover { text-decoration: none; }
+.logo-mark {
+  width: 28px; height: 28px; border-radius: 9px;
+  background: linear-gradient(135deg, var(--brand), #14b8a6);
+  display: grid; place-items: center; color: #fff; font-size: 15px; font-weight: 800;
+}
+.logo small { display: block; font-size: .62rem; font-weight: 600; color: var(--muted); letter-spacing: .06em; }
+.nav { display: flex; align-items: center; gap: 22px; }
+.nav a { color: var(--ink-2); font-size: .94rem; font-weight: 600; }
+.nav a:hover { color: var(--brand); text-decoration: none; }
+.nav-toggle {
+  display: none; border: 1px solid var(--line); background: #fff; border-radius: 10px;
+  width: 40px; height: 40px; font-size: 1.1rem; cursor: pointer; color: var(--ink);
+}
+@media (max-width: 760px) {
+  .nav { display: none; position: absolute; left: 0; right: 0; top: 64px; background: #fff;
+    border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start;
+    gap: 0; padding: 8px 20px 16px; box-shadow: var(--shadow); }
+  .nav.open { display: flex; }
+  .nav a { padding: 10px 0; width: 100%; border-bottom: 1px solid #f1f4f8; }
+  .nav-toggle { display: grid; place-items: center; }
+}
+
+/* hero */
+.hero { padding: 56px 0 32px; background:
+  radial-gradient(900px 320px at 12% -10%, #e6f4f1 0%, transparent 60%),
+  radial-gradient(700px 300px at 100% 0%, #fff4dd 0%, transparent 55%); }
+.hero h1 { margin-bottom: .35em; }
+.hero .lead { font-size: 1.06rem; color: var(--ink-2); max-width: 620px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--brand-soft); color: var(--brand-dark);
+  font-size: .8rem; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+  margin-bottom: 18px; letter-spacing: .01em;
+}
+.hero-stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.hero-stats span {
+  background: #fff; border: 1px solid var(--line); border-radius: 999px;
+  padding: 7px 14px; font-size: .86rem; color: var(--ink-2); box-shadow: var(--shadow);
+}
+.hero-stats b { color: var(--brand); }
+
+/* cards */
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.card h3 { margin-top: 0; }
+.tool-card { display: flex; flex-direction: column; transition: transform .15s ease, box-shadow .15s ease; }
+.tool-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(16, 24, 40, .10); text-decoration: none; }
+.tool-card .icon {
+  width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+  background: var(--brand-soft); color: var(--brand-dark); font-size: 21px; margin-bottom: 14px;
+}
+.tool-card h3 { color: var(--ink); font-size: 1.06rem; margin-bottom: .35em; }
+.tool-card p { color: var(--muted); font-size: .92rem; margin-bottom: 1em; }
+.tool-card .go { margin-top: auto; font-size: .88rem; font-weight: 700; color: var(--brand); }
+
+/* calculator */
+.calc {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 20px; align-items: start;
+  margin: 26px 0 10px;
+}
+@media (max-width: 860px) { .calc { grid-template-columns: 1fr; } }
+.panel {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.panel h2, .panel h3 { margin-top: 0; }
+.field { margin-bottom: 15px; }
+.field:last-child { margin-bottom: 0; }
+.field label, .field .label { display: block; font-size: .88rem; font-weight: 700; color: var(--ink-2); margin-bottom: 6px; }
+.field .hint { font-size: .78rem; color: var(--muted); font-weight: 500; margin-top: 4px; display: block; }
+.input-row { display: flex; gap: 8px; align-items: stretch; }
+input[type="number"], input[type="text"], select, textarea {
+  width: 100%; font: inherit; font-size: .95rem; color: var(--ink);
+  background: #fff; border: 1px solid #cfd8e3; border-radius: 10px; padding: 11px 12px;
+  outline: none; transition: border-color .12s, box-shadow .12s;
+}
+input[type="number"]:focus, input[type="text"]:focus, select:focus, textarea:focus {
+  border-color: var(--brand); box-shadow: 0 0 0 3px rgba(15, 118, 110, .12);
+}
+.input-row .unit {
+  display: grid; place-items: center; padding: 0 12px; background: #f1f5f9;
+  border: 1px solid #cfd8e3; border-left: 0; border-radius: 0 10px 10px 0; font-size: .85rem; color: var(--muted);
+}
+.input-row input { border-radius: 10px 0 0 10px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 520px) { .two-col { grid-template-columns: 1fr; } }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button {
+  font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer;
+  border: 1px solid #cfd8e3; background: #fff; color: var(--ink-2);
+  border-radius: 999px; padding: 6px 12px;
+}
+.seg button:hover { border-color: var(--brand); color: var(--brand-dark); }
+.seg button.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+/* results */
+.result-hero {
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; border-radius: 14px; padding: 20px; margin-bottom: 14px;
+}
+.result-hero .k { font-size: .82rem; opacity: .85; font-weight: 600; }
+.result-hero .v { font-size: clamp(1.7rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.2; }
+.result-hero .sub { font-size: .86rem; opacity: .9; margin-top: 4px; }
+.result-hero.bad { background: linear-gradient(135deg, #b91c1c, #991b1b); }
+.result-hero.warn { background: linear-gradient(135deg, #b45309, #92400e); }
+.rows { border-top: 1px solid var(--line); }
+.row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.row .k { color: var(--muted); }
+.row .v { font-weight: 700; font-variant-numeric: tabular-nums; }
+.row.total { font-size: 1rem; }
+.row.total .v { color: var(--brand-dark); }
+.row.neg .v { color: var(--danger); }
+.badge { display: inline-block; font-size: .74rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+.badge.ok { background: #dcfce7; color: var(--ok); }
+.badge.bad { background: #fee2e2; color: var(--danger); }
+.badge.warn { background: var(--accent-soft); color: #b45309; }
+.note { font-size: .82rem; color: var(--muted); background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px; padding: 12px 14px; }
+.note.warn { background: #fffaf0; border-color: #f5d9a8; color: #8a5a08; }
+.btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 6px; justify-content: center;
+  font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer;
+  border: 1px solid var(--brand); background: var(--brand); color: #fff;
+  border-radius: 10px; padding: 10px 16px;
+}
+.btn:hover { background: var(--brand-dark); text-decoration: none; }
+.btn.ghost { background: #fff; color: var(--brand-dark); }
+.btn.ghost:hover { background: var(--brand-soft); }
+.btn:disabled { opacity: .5; cursor: default; }
+
+/* gauge / meter */
+.meter { height: 10px; background: #e9eef4; border-radius: 999px; overflow: hidden; margin: 8px 0 6px; }
+.meter > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; transition: width .2s; }
+.meter.over > i { background: linear-gradient(90deg, #f59e0b, #dc2626); }
+
+/* prose */
+.prose { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 4vw, 40px); box-shadow: var(--shadow); }
+.prose h2 { margin-top: 2em; padding-top: .2em; }
+.prose h2:first-of-type { margin-top: 1.2em; }
+.prose h3 { color: var(--ink); }
+.prose table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 1em 0 1.4em; }
+.prose th, .prose td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+.prose th { background: #f3f7f6; font-weight: 700; }
+.prose blockquote { margin: 1.2em 0; padding: 12px 16px; background: var(--brand-soft); border-left: 3px solid var(--brand); border-radius: 0 10px 10px 0; }
+.prose blockquote p:last-child { margin-bottom: 0; }
+.prose .toc { background: #f8fafc; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; font-size: .9rem; }
+.prose .toc ol { margin: 0; }
+
+/* misc sections */
+.section { padding: 44px 0; }
+.section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.section-title h2 { margin: 0; }
+.section-title a { font-size: .88rem; font-weight: 700; }
+.faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details[open] summary { margin-bottom: 8px; }
+.faq p:last-child { margin-bottom: 0; }
+.breadcrumb { font-size: .84rem; color: var(--muted); padding: 18px 0 0; }
+.breadcrumb a { color: var(--muted); }
+.updated { font-size: .82rem; color: var(--muted); }
+
+/* footer */
+.site-footer { margin-top: 60px; background: #0e1726; color: #cbd5e1; padding: 44px 0 30px; font-size: .9rem; }
+.site-footer a { color: #e2e8f0; }
+.site-footer a:hover { color: #fff; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
+@media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 22px; } }
+.site-footer .logo { color: #fff; }
+.site-footer .logo small { color: #94a3b8; }
+.site-footer ul { list-style: none; padding: 0; margin: 0; }
+.site-footer li { margin-bottom: 8px; }
+.site-footer h4 { color: #fff; font-size: .9rem; letter-spacing: .02em; }
+.footer-bottom { border-top: 1px solid #1e293b; margin-top: 30px; padding-top: 18px; color: #94a3b8; font-size: .82rem; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* utilities */
+.mt-0 { margin-top: 0 !important; }
+.center { text-align: center; }
+.muted { color: var(--muted); }
+.small { font-size: .86rem; }
+.nowrap { white-space: nowrap; }
+.skip { position: absolute; left: -9999px; }
+@media print { .site-header, .site-footer, .btns { display: none; } body { background: #fff; } }
+
+/* 검수기 하이라이트 · 칩 */
+.preview {
+  background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px;
+  padding: 12px 14px; font-size: .95rem; line-height: 1.95; min-height: 52px; word-break: break-all;
+}
+.preview mark {
+  background: #fef3c7; color: #92400e; padding: 1px 2px; border-radius: 4px; font-weight: 700;
+}
+.preview mark.bad {
+  background: #fee2e2; color: #b91c1c; text-decoration: underline wavy #dc2626;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips .badge { font-size: .8rem; padding: 4px 10px; font-weight: 700; }
+.chips .badge small { font-weight: 600; }
+
+/* 숫자 입력 스피너 정리 */
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+/* 작은 화면 보정 */
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  .hero { padding: 36px 0 22px; }
+  .panel { padding: 18px; }
+  .result-hero { padding: 16px; }
+  .prose { padding: 18px; }
+  .site-header .wrap { height: 58px; }
+  .nav { top: 58px; }
+}
+
+/* 좁은 화면에서 표 가로 스크롤 */
+@media (max-width: 620px) {
+  .prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .prose th, .prose td { white-space: nowrap; }
+  .row { font-size: .88rem; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 0 auto; }
+  .btns .btn { flex: 1 1 auto; }
+}
+
+/* 자가진단 체크리스트 */
+.check-overview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .check-overview { grid-template-columns: 1fr; } }
+.check-stat {
+  font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+  background: #fff; border: 1px solid var(--line); border-radius: 14px;
+  padding: 15px 16px; box-shadow: var(--shadow);
+  transition: border-color .15s, transform .15s;
+}
+.check-stat:hover { border-color: var(--brand); transform: translateY(-2px); }
+.check-stat.on { border-color: var(--brand); box-shadow: 0 0 0 2px rgba(15, 118, 110, .16), var(--shadow); }
+.check-stat .t { display: flex; align-items: center; gap: 8px; font-size: .84rem; font-weight: 700; color: var(--ink-2); }
+.check-stat .t .n { margin-left: auto; font-size: .74rem; font-weight: 700; color: var(--brand-dark); background: var(--brand-soft); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.check-stat .score { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.check-stat .score b { font-size: 1.42rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+.check-stat .meter { display: block; margin: 10px 0 6px; }
+.check-stat .sub { display: block; font-size: .78rem; color: var(--muted); }
+
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 24px; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.tabs [role="tab"] {
+  font: inherit; font-size: .92rem; font-weight: 700; cursor: pointer;
+  color: var(--ink-2); background: #eef2f6; border: 1px solid var(--line); border-bottom: 0;
+  border-radius: 12px 12px 0 0; padding: 11px 16px;
+}
+.tabs [role="tab"]:hover { color: var(--brand-dark); }
+.tabs [role="tab"][aria-selected="true"] { background: #fff; color: var(--brand-dark); box-shadow: inset 0 3px 0 var(--brand); }
+.tabs [role="tab"] .cnt { margin-left: 6px; font-size: .76rem; color: var(--muted); }
+.tabs [role="tab"][aria-selected="true"] .cnt { color: var(--brand); }
+.tab-panel { display: none; }
+.tab-panel.on { display: block; }
+
+.checklist { list-style: none; padding: 0; margin: 14px 0 0; }
+.checklist li[data-key] { margin: 0; border-bottom: 1px solid var(--line); }
+.checklist li[data-key]:last-child { border-bottom: 0; }
+.check-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 2px; cursor: pointer; }
+.check-item input[type="checkbox"] { flex: 0 0 auto; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--brand); cursor: pointer; }
+.check-text { display: block; min-width: 0; }
+.check-text b { display: block; font-size: .94rem; font-weight: 700; line-height: 1.5; color: var(--ink); }
+.check-text small { display: block; margin-top: 3px; font-size: .8rem; line-height: 1.55; }
+.check-item input:checked + .check-text b { color: var(--brand-dark); }
+.check-item input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+.check-actions { list-style: none; padding: 0; margin: 8px 0 0; }
+.check-actions li { margin: 0 0 8px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: #f8fafc; }
+.check-actions .act-t { display: block; font-size: .88rem; font-weight: 700; color: var(--ink); line-height: 1.45; }
+.check-actions p { margin: 4px 0 8px; font-size: .83rem; color: var(--ink-2); line-height: 1.55; }
+.act-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.act-links a { font-size: .79rem; font-weight: 700; color: var(--brand-dark); border: 1px solid var(--brand); border-radius: 999px; padding: 4px 10px; background: #fff; }
+.act-links a:hover { background: var(--brand-soft); text-decoration: none; }
+.all-good { border: 1px dashed #9fd3cc; background: var(--brand-soft); color: var(--brand-dark); border-radius: 12px; padding: 12px 14px; font-size: .86rem; font-weight: 600; line-height: 1.55; }
+
+.rel-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.rel-links a {
+  display: inline-flex; align-items: center; font-size: .82rem; font-weight: 700;
+  color: var(--brand-dark); background: #fff; border: 1px solid var(--line);
+  border-radius: 10px; padding: 7px 11px; box-shadow: var(--shadow);
+}
+.rel-links a:hover { border-color: var(--brand); background: var(--brand-soft); text-decoration: none; }
+
+/* 체크리스트 유도 배너 */
+.cta-banner {
+  display: flex; align-items: center; gap: 14px; margin-top: 22px; padding: 18px 22px;
+  border-radius: var(--radius); background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; box-shadow: var(--shadow);
+}
+.cta-banner:hover { text-decoration: none; filter: brightness(1.06); }
+.cta-banner .ic { flex: 0 0 auto; font-size: 1.5rem; line-height: 1; }
+.cta-banner .body { flex: 1 1 auto; min-width: 0; }
+.cta-banner b { display: block; font-size: .98rem; line-height: 1.4; letter-spacing: -.01em; }
+.cta-banner small { display: block; margin-top: 2px; font-size: .82rem; line-height: 1.5; color: #d5efeb; }
+.cta-banner .go { flex: 0 0 auto; font-size: .84rem; font-weight: 800; color: var(--brand-dark); background: #fff; border-radius: 999px; padding: 8px 14px; white-space: nowrap; }
+@media (max-width: 620px) {
+  .cta-banner { flex-wrap: wrap; padding: 16px 18px; gap: 10px; }
+  .cta-banner .go { width: 100%; text-align: center; }
+  .tabs [role="tab"] { padding: 10px 12px; font-size: .86rem; }
+}
+
+/* 무료 사주·오늘의 운세 */
+.date-row { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 8px; }
+.saju-empty { text-align: center; padding: 26px 8px; color: var(--muted); }
+.saju-empty .ic { display: block; font-size: 2.2rem; line-height: 1.2; margin-bottom: 8px; }
+.saju-empty b { display: block; color: var(--ink); font-size: 1.02rem; margin-bottom: 6px; }
+.saju-empty p { margin: 0; font-size: .88rem; line-height: 1.6; }
+.result-hero.saju-hero .v { font-size: clamp(1.28rem, 4.2vw, 1.66rem); }
+.pillars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 4px 0; }
+.pillar { display: flex; flex-direction: column; align-items: center; gap: 1px; background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 4px; text-align: center; }
+.pillar .p-pos { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.pillar .p-gan, .pillar .p-ji { font-size: 1.5rem; font-weight: 800; line-height: 1.28; letter-spacing: 0; }
+.pillar .p-el { font-size: .72rem; color: var(--muted); }
+.pillar .p-hanja { font-size: .7rem; color: #94a3b8; letter-spacing: .02em; }
+.pillar.off .p-gan, .pillar.off .p-ji { color: #cbd5e1; }
+.el-wood { color: #15803d; }
+.el-fire { color: #dc2626; }
+.el-earth { color: #b45309; }
+.el-metal { color: #64748b; }
+.el-water { color: #1d4ed8; }
+.el-bars { display: flex; flex-direction: column; gap: 10px; }
+.el-row { display: grid; grid-template-columns: 122px minmax(0, 1fr) 92px; gap: 10px; align-items: center; }
+.el-name { display: flex; align-items: baseline; gap: 6px; font-size: .88rem; }
+.el-name b { font-size: 1.05rem; }
+.el-name small { font-size: .72rem; font-weight: 500; }
+.el-meter { display: block; height: 12px; background: #eef2f6; border-radius: 999px; overflow: hidden; }
+.el-meter > i { display: block; height: 100%; border-radius: 999px; transition: width .25s; }
+.el-cnt { text-align: right; font-size: .86rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.el-cnt small { font-weight: 500; }
+.el-row.zero .el-cnt { color: var(--danger); }
+.mini-card { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #f8fafc; }
+.mini-card b { display: block; font-size: .86rem; margin-bottom: 4px; color: var(--ink); }
+.mini-card p { margin: 0; font-size: .84rem; color: var(--ink-2); line-height: 1.62; }
+.mini-card.strong { border-left: 3px solid var(--brand); }
+.mini-card.weak { border-left: 3px solid var(--accent); }
+.talent-cards { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+.talent-card { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; background: #f8fafc; }
+.talent-card.top { border-color: var(--brand); background: #f0faf8; box-shadow: 0 0 0 2px rgba(15, 118, 110, .12); }
+.tc-head { display: flex; gap: 10px; align-items: flex-start; }
+.tc-icon { font-size: 1.3rem; line-height: 1.3; }
+.tc-head b { font-size: .98rem; margin-right: 6px; }
+.tc-pct { font-size: .78rem; color: var(--muted); margin-top: 2px; }
+.tc-pct b { color: var(--brand-dark); }
+.tc-bar { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin: 8px 0; }
+.tc-bar > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; }
+.talent-card p { font-size: .86rem; margin: 0 0 8px; line-height: 1.65; }
+.talent-card .tc-fit { font-size: .8rem; color: var(--ink-2); }
+.god-bars { display: flex; flex-direction: column; gap: 8px; }
+.god-row { display: grid; grid-template-columns: 156px minmax(0, 1fr) 46px; gap: 10px; align-items: center; }
+.god-name { font-size: .86rem; font-weight: 700; }
+.god-name small { font-weight: 500; font-size: .72rem; }
+.god-cnt { text-align: right; font-size: .84rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.today-box .meter { margin: 8px 0 0; }
+.today-score-row { display: flex; align-items: center; gap: 10px; }
+.today-score-row .big { font-size: clamp(1.8rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.15; color: var(--brand-dark); }
+.fstars { letter-spacing: 1px; font-size: .95rem; }
+.fstars span { color: #d7dee7; }
+.fstars span.on { color: #f59e0b; }
+.luck-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.luck-card { background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }
+.luck-card .luck-k { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.luck-card b { font-size: 1.02rem; }
+.luck-card small { font-size: .74rem; }
+.luck-swatch { width: 30px; height: 30px; border-radius: 999px; border: 1px solid rgba(0, 0, 0, .12); margin: 4px 0 2px; }
+.luck-num { display: inline-grid; place-items: center; min-width: 42px; height: 42px; padding: 0 8px; border-radius: 12px; background: var(--brand-soft); color: var(--brand-dark); font-size: 1.4rem; font-weight: 800; margin: 2px 0; }
+@media (max-width: 760px) {
+  .luck-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .el-row { grid-template-columns: 98px minmax(0, 1fr) 72px; }
+  .el-name small { display: none; }
+  .god-row { grid-template-columns: 118px minmax(0, 1fr) 40px; }
+  .pillars { gap: 6px; }
+  .pillar { padding: 10px 3px; }
+  .pillar .p-gan, .pillar .p-ji { font-size: 1.3rem; }
+  .row .v[style*="max-width"] { max-width: 62% !important; }
+}
+
+
+/* page-level helpers added for the 2026-12-22 calculator batch */
+.input-row .unit { flex: 0 0 auto; min-width: 44px; white-space: nowrap; }
+.chk { display: flex; align-items: flex-start; gap: 9px; font-size: .88rem; font-weight: 600; color: var(--ink-2); cursor: pointer; margin: 0 0 12px; line-height: 1.5; }
+.chk input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--brand); flex: 0 0 auto; }
+.sub-h { font-size: .82rem; font-weight: 800; color: var(--brand-dark); letter-spacing: .02em; margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.sub-h:first-child { margin-top: 0; }
+.table-wrap { overflow-x: auto; margin: 10px 0 16px; }
+.breakdown { width: 100%; border-collapse: collapse; font-size: .86rem; font-variant-numeric: tabular-nums; }
+.breakdown th, .breakdown td { border-bottom: 1px solid var(--line); padding: 7px 8px; text-align: right; white-space: nowrap; }
+.breakdown th { background: #f3f7f6; font-weight: 700; color: var(--ink-2); }
+.breakdown th:first-child, .breakdown td:first-child { text-align: left; }
+.reason-list { margin: 8px 0 0; padding-left: 1.15em; font-size: .86rem; color: var(--ink-2); }
+.reason-list li { margin-bottom: 4px; }
+.ok-text { color: var(--ok); font-weight: 700; }
+.bad-text { color: var(--danger); font-weight: 700; }
+.warn-text { color: #b45309; font-weight: 700; }
+.src-list { font-size: .84rem; color: var(--muted); line-height: 1.65; }
+.src-list li { margin-bottom: 6px; }
+.faq details { scroll-margin-top: 90px; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+.pill { display: inline-block; font-size: .8rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-dark); }
+.pill.warn { background: var(--accent-soft); color: #b45309; }
+.pill.bad { background: #fee2e2; color: var(--danger); }
+.result-hero .v small { font-size: .5em; font-weight: 700; opacity: .9; }
+.guide-lead { font-size: 1rem; color: var(--ink-2); }
+.toc { margin-bottom: 1.4em; }
+.small-list li { margin-bottom: .3em; }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; font-size: .88rem; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font-weight: 700; text-align: right; }
+@media (max-width: 620px) {
+  .row { flex-wrap: wrap; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 1 auto; max-width: 62%; text-align: right; white-space: normal; overflow-wrap: anywhere; }
+}
+@media (max-width: 560px) {
+  .breakdown { font-size: .8rem; }
+  .breakdown th, .breakdown td { padding: 6px 5px; }
+}
+
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "한부모·조손가족 아동양육비 자가진단 계산기 (2026~2027)", "url": "https://autorich.kr/single-parent-support-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "browserRequirements": "자바스크립트가 켜진 최신 웹 브라우저", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "inLanguage": "ko-KR", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/saju">사주·운세</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › <a href="/#tools">무료 계산기</a> › 한부모·조손가족 지원금 계산기</div>
+  <h1>한부모·조손가족 아동양육비 자가진단 계산기</h1>
+  <p class="lead muted" style="max-width:780px">월 소득과 재산을 넣으면 <b>2026년 한부모가족 기준 중위소득 65%</b>(2027년 66% 확대)와 비교해 <b>아동양육비</b>, <b>추가 아동양육비</b>, <b>아동교육지원비(학용품비)</b> 대상 여부와 예상 월 지원금을 계산합니다. 실제 선정은 주민센터 통합조사로 확정됩니다.</p>
+
+  <div class="calc">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">가족·소득 정보</h2>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="year">기준 연도</label>
+          <select id="year">
+            <option value="2026" selected>2026년 (중위 65% 이하)</option>
+            <option value="2027">2027년 (중위 66% 이하 확대)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="ftype">가족 유형</label>
+          <select id="ftype">
+            <option value="general" selected>한부모 (만 35세 이상)</option>
+            <option value="young">청년 한부모 (만 25~34세)</option>
+            <option value="unmarried35">35세 이상 미혼 한부모</option>
+            <option value="grand">조손가족 (조부모 양육)</option>
+            <option value="teen">청소년 한부모 (만 24세 이하)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="age">한부모(또는 조부모) 만 나이</label>
+          <div class="input-row"><input type="number" id="age" value="38" min="15" max="95" step="1" inputmode="numeric"><span class="unit">세</span></div>
+          <span class="hint">34세 이하면 근로·사업소득 60만 원 + 나머지 30% 공제, 65세 이상·등록장애인은 20만 원 + 나머지 30% 공제를 적용합니다.</span>
+        </div>
+        <div class="field">
+          <label for="region">거주 지역</label>
+          <select id="region">
+            <option value="seoul">서울 (기본재산액 9,900만 원)</option>
+            <option value="gyeonggi" selected>경기 (기본재산액 8,000만 원)</option>
+            <option value="metro">광역시·세종·창원 (7,700만 원)</option>
+            <option value="etc">그 외 지역 (5,300만 원)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="households">가구원 수 <span class="hint">한부모+자녀</span></label>
+          <select id="households">
+            <option value="2" selected>2인 가구</option>
+            <option value="3">3인 가구</option>
+            <option value="4">4인 가구</option>
+            <option value="5">5인 가구</option>
+            <option value="6">6인 가구</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="work">월 근로·사업소득 <span class="hint">세전</span></label>
+          <div class="input-row"><input type="number" id="work" value="2500000" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="other">그 밖의 월 소득 <span class="hint">연금·이자·임대·양육비 등</span></label>
+        <div class="input-row"><input type="number" id="other" value="0" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+        <span class="hint">아동양육비·아동수당·부모급여·근로장려금은 넣지 않습니다. 양육비·사적이전소득은 소득에 포함되며 공제가 없습니다.</span>
+      </div>
+
+      <label class="chk"><input type="checkbox" id="disabled"> 등록장애인 (근로·사업소득 20만 원 추가 공제)</label>
+
+      <h2 style="font-size:1.05rem;margin-top:20px">재산 정보</h2>
+      <div class="two-col">
+        <div class="field">
+          <label for="housing">주거용 재산 <span class="hint">실거주 주택 공시가격 또는 전·월세 보증금</span></label>
+          <div class="input-row"><input type="number" id="housing" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="isDeposit">주거용 재산 종류</label>
+          <select id="isDeposit">
+            <option value="0" selected>실거주 주택 (공시가격)</option>
+            <option value="1">전·월세 보증금 (95% 반영)</option>
+          </select>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="general">일반재산 <span class="hint">토지·건물·기타 보증금 등</span></label>
+          <div class="input-row"><input type="number" id="general" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="financial">금융재산 <span class="hint">예금·적금·보험 등</span></label>
+          <div class="input-row"><input type="number" id="financial" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="longTerm">장기금융저축 공제액 <span class="hint">3년 이상 가입, 연 500만·최대 1,500만</span></label>
+          <div class="input-row"><input type="number" id="longTerm" value="0" min="0" max="15000000" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">금융재산에서 생활준비금 500만 원과 이 금액을 뺍니다.</span>
+        </div>
+        <div class="field">
+          <label for="debt">부채 <span class="hint">대출·임대보증금 등</span></label>
+          <div class="input-row"><input type="number" id="debt" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+      <p class="note" id="grandNote" style="display:none">조손가족은 <b>실거주 주택과 토지를 재산에서 제외</b>합니다. 주거용 재산은 입력해도 계산에서 빼고, 일반재산에는 토지를 제외한 금액만 넣으세요. 또한 조손가족은 부모의 소득인정액도 65% 이하여야 합니다.</p>
+
+      <h2 style="font-size:1.05rem;margin-top:20px">자녀 정보</h2>
+      <div class="two-col">
+        <div class="field">
+          <label for="childCount">지원대상 자녀 수 <span class="hint">18세 미만 · 고교 재학 시 22세 미만</span></label>
+          <div class="input-row"><input type="number" id="childCount" value="1" min="0" max="6" step="1" inputmode="numeric"><span class="unit">명</span></div>
+        </div>
+        <div class="field">
+          <label for="under5">그중 5세 이하 아동 수</label>
+          <div class="input-row"><input type="number" id="under5" value="0" min="0" max="6" step="1" inputmode="numeric"><span class="unit">명</span></div>
+          <span class="hint">조손가족·35세 이상 미혼 한부모는 5세 이하 아동에만 월 10만 원 추가.</span>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="under2">그중 2세 미만 아동 수 <span class="hint">청소년 한부모 전용</span></label>
+          <div class="input-row"><input type="number" id="under2" value="0" min="0" max="6" step="1" inputmode="numeric"><span class="unit">명</span></div>
+        </div>
+        <div class="field">
+          <label for="schoolCount">초·중·고 재학 자녀 수 <span class="hint">학용품비 연 10만 원</span></label>
+          <div class="input-row"><input type="number" id="schoolCount" value="1" min="0" max="6" step="1" inputmode="numeric"><span class="unit">명</span></div>
+        </div>
+      </div>
+      <label class="chk"><input type="checkbox" id="facility"> 한부모가족복지시설에 입소 (생활보조금 월 10만 원)</label>
+    </div>
+
+    <div class="panel" id="resultPanel">
+      <div class="result-hero" id="rHero">
+        <div class="k">자가진단 결과 <span class="badge" id="rBadge" style="background:rgba(255,255,255,.18);color:#fff">—</span></div>
+        <div class="v" id="rMain">—</div>
+        <div class="sub">소득인정액 <b id="rIncome">—</b> · 기준선 <b id="rLimit">—</b> · 연 <b id="rAnnualTop">—</b></div>
+      </div>
+
+      <div class="rows">
+        <div class="row"><span class="k">소득평가액 (근로·사업 30% 공제 반영)</span><span class="v" id="rIncEval">—</span></div>
+        <div class="row"><span class="k">재산의 월 소득환산액</span><span class="v" id="rProp">—</span></div>
+        <div class="row total"><span class="k">소득인정액 (월)</span><span class="v" id="rIncome2">—</span></div>
+        <div class="row"><span class="k">기준선 (기준 중위소득 <span id="rPct">65</span>%)</span><span class="v" id="rLimit2">—</span></div>
+        <div class="row"><span class="k">기준선과 차이</span><span class="v" id="rDiff">—</span></div>
+        <div class="row"><span class="k">아동양육비 (월)</span><span class="v" id="rChild">—</span></div>
+        <div class="row"><span class="k">아동교육지원비(학용품비, 연)</span><span class="v" id="rEdu">—</span></div>
+        <div class="row"><span class="k">생활보조금 (월, 시설 입소)</span><span class="v" id="rLiving">—</span></div>
+        <div class="row total"><span class="k">예상 월 지원금</span><span class="v" id="rMonthly">—</span></div>
+        <div class="row"><span class="k">예상 연간 지원금</span><span class="v" id="rAnnual">—</span></div>
+      </div>
+
+      <p class="note" id="rNote" style="margin-top:12px">값을 입력하면 판정 사유를 함께 보여줍니다.</p>
+      <ul class="reason-list" id="rReasons"></ul>
+
+      <div class="btns">
+        <button type="button" class="btn" id="copyResult">결과 복사</button>
+        <a class="btn ghost" href="#guide">신청 가이드</a>
+      </div>
+      <p class="note" style="margin-top:14px">이 결과는 <b>참고용 자가진단</b>입니다. 실제 선정은 소득·재산 조사, 가구원 확인, 부모의 소득(조손가족) 등을 거쳐 시·군·구가 정합니다. 한부모가족증명서는 청소년 한부모의 경우 기준 중위소득 72% 이하까지 발급됩니다.</p>
+    </div>
+  </div>
+
+  <article class="prose" id="guide" style="margin-top:30px">
+    <h2>2026~2027년 한부모·조손가족 지원, 한눈에</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>지원</th><th>대상</th><th>2026년 금액</th><th>2027년</th></tr></thead>
+        <tbody>
+          <tr><td><b>아동양육비</b></td><td>기준 중위소득 65% 이하(2027년 66%), 18세 미만 자녀(고교 재학 시 22세 미만)</td><td>자녀 1인당 월 23만 원</td><td>기존 대상 금액 동일, 65~66% 신규 구간은 별도 금액</td></tr>
+          <tr><td><b>추가 아동양육비</b></td><td>조손가족·35세 이상 미혼 한부모의 5세 이하 아동 / 청년 한부모(25~34세)의 18세 미만 아동</td><td>자녀 1인당 월 10만 원</td><td>동일</td></tr>
+          <tr><td><b>청소년 한부모 아동양육비</b></td><td>부 또는 모가 24세 이하, 기준 중위소득 65% 이하</td><td>2세 이상 월 37만 원 · 2세 미만 월 40만 원</td><td>소득 기준 66%로 확대</td></tr>
+          <tr><td><b>아동교육지원비(학용품비)</b></td><td>초·중·고 재학 자녀</td><td>자녀 1인당 연 10만 원</td><td>동일</td></tr>
+          <tr><td><b>생활보조금</b></td><td>한부모가족복지시설 입소 가구</td><td>가구당 월 10만 원</td><td>동일</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">출처: 성평등가족부 고시 제2025-13호(2026년도 한부모가족 지원대상자의 범위), 성평등가족부 「한부모가족 자녀양육 지원」, 2026년 한부모가족지원사업 안내, 2027년 예산 확정(2026.12.2) 및 성평등가족부 2027년 예산안 설명자료(2026.9.15).</p>
+
+    <h2>1. 소득 기준 — 내 월급이 아니라 '소득인정액'으로 봅니다</h2>
+    <p>한부모가족 지원은 월급 명목이 아니라 <b>소득인정액</b>이라는 숫자로 결정됩니다. 소득인정액은 ① 소득평가액과 ② 재산을 소득으로 환산한 금액을 더한 값입니다.</p>
+    <p><code>소득인정액 = 소득평가액 + 재산의 월 소득환산액</code></p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>가구원 수</th><th>2026년 기준 중위소득</th><th>2026년 65% 이하</th><th>2027년 66% 이하(확대)</th><th>2026년 72% 이하(청소년 증명서)</th></tr></thead>
+        <tbody>
+          <tr><td>2인</td><td>4,199,292원</td><td>2,729,540원</td><td>2,957,226원</td><td>3,023,490원</td></tr>
+          <tr><td>3인</td><td>5,359,036원</td><td>3,483,373원</td><td>3,773,940원</td><td>3,858,506원</td></tr>
+          <tr><td>4인</td><td>6,494,738원</td><td>4,221,580원</td><td>4,573,724원</td><td>4,676,211원</td></tr>
+          <tr><td>5인</td><td>7,556,719원</td><td>4,911,867원</td><td>5,321,593원</td><td>5,440,838원</td></tr>
+          <tr><td>6인</td><td>8,555,952원</td><td>5,561,369원</td><td>6,025,273원</td><td>6,160,285원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>2027년 기준 중위소득은 2026년보다 6.7% 올랐고(2인 4,480,645원·3인 5,718,091원·4인 6,929,885원), 국회가 2027년 예산을 확정하며 복지급여 소득 기준을 65%에서 <b>66%</b>로 넓혔습니다. 다만 65~66% 사이 새로 들어오는 가구의 금액은 2027년 사업 지침에서 확인해야 합니다(예산안 기준 일반 한부모 월 12만 원 안팎, 기존 대상 월 23만 원).</p>
+
+    <h3>소득평가액 — 근로·사업소득은 30%를 빼 줍니다</h3>
+    <ul>
+      <li><b>근로·사업소득</b>: 30%를 공제합니다. 만 34세 이하는 <b>60만 원을 먼저 빼고</b> 남은 금액의 30%를, 만 65세 이상·등록장애인은 <b>20만 원을 먼저 빼고</b> 남은 금액의 30%를 추가 공제합니다.</li>
+      <li><b>기타소득</b>: 연금·이자·임대·양육비·사적이전소득 등은 공제 없이 그대로 반영합니다.</li>
+      <li>아동양육비·아동수당·부모급여·근로장려금·자녀장려금 등은 소득에서 빼 줍니다.</li>
+      <li>함께 사는 부모·형제자매가 있어도 한부모 본인과 자녀의 소득·재산만 봅니다(조손가족은 부모의 소득인정액도 확인).</li>
+    </ul>
+    <p>예를 들어 월급 280만 원인 2인 가구(만 40세 부모+자녀 1명)라면 30% 공제 후 소득평가액은 <b>196만 원</b>입니다. 2026년 2인 기준 272만 9,540원보다 낮아 대상이 될 수 있습니다. 반대로 월급 400만 원이면 280만 원이 되어 기준을 넘습니다.</p>
+
+    <h3>재산의 소득환산액 — 주거용 1.04%, 일반 4.17%, 금융 6.26%</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>재산 종류</th><th>월 소득환산율</th><th>공제</th></tr></thead>
+        <tbody>
+          <tr><td>주거용 재산(실거주 주택·전세보증금)</td><td>월 1.04%</td><td>지역별 인정한도까지만 적용, 초과분은 일반재산 4.17%. 임차보증금은 95% 반영</td></tr>
+          <tr><td>일반재산(토지·건물·기타)</td><td>월 4.17%</td><td>—</td></tr>
+          <tr><td>금융재산(예금·적금·보험)</td><td>월 6.26%</td><td>생활준비금 500만 원 + 장기금융저축 연 500만·최대 1,500만 원</td></tr>
+          <tr><td>자동차(일반 기준)</td><td>월 100%</td><td>2026년 지침상 소형·노후 차량 등은 일반재산 4.17%로 완화</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>지역</th><th>기본재산액</th><th>주거용 재산 인정한도</th></tr></thead>
+        <tbody>
+          <tr><td>서울</td><td>9,900만 원</td><td>1억 7,200만 원</td></tr>
+          <tr><td>경기</td><td>8,000만 원</td><td>1억 5,100만 원</td></tr>
+          <tr><td>광역시·세종·창원</td><td>7,700만 원</td><td>1억 4,600만 원</td></tr>
+          <tr><td>그 외 지역</td><td>5,300만 원</td><td>1억 1,200만 원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>기본재산액은 주거용 재산 → 일반재산 → 금융재산 순서로 차감합니다. 예를 들어 경기에 살면서 전세보증금 8,000만 원만 있으면 95% 반영한 7,600만 원이 기본재산액 8,000만 원 안에 들어 재산 환산액은 0원입니다. 같은 조건에서 예금 3,000만 원이 있으면 생활준비금 500만 원을 뺀 2,500만 원에 6.26%를 곱해 월 156,500원이 소득인정액에 더해집니다.</p>
+
+    <h3>조손가족은 계산이 조금 다릅니다</h3>
+    <p>조부모가 손자녀를 양육하는 조손가족은 <b>실거주용 주택과 토지를 재산에서 제외</b>합니다. 다만 ① 부모의 소득인정액이 기준 중위소득 65% 이하이고, ② 조부모의 소득인정액도 65% 이하일 때 선정됩니다. 추가 아동양육비는 5세 이하 손자녀에게 자녀 1인당 월 10만 원이 붙습니다.</p>
+
+    <h2>2. 지원금은 어떻게 계산되나요</h2>
+    <ul>
+      <li><b>한부모(35세 이상)</b>: 자녀 1인당 월 23만 원.</li>
+      <li><b>청년 한부모(25~34세)</b>: 자녀 1인당 월 23만 원 + 10만 원 = 월 33만 원.</li>
+      <li><b>35세 이상 미혼 한부모·조손가족</b>: 자녀 1인당 월 23만 원 + 5세 이하 아동 1인당 월 10만 원.</li>
+      <li><b>청소년 한부모(24세 이하)</b>: 2세 이상 자녀 월 37만 원, 2세 미만 자녀 월 40만 원(이미 아동양육비를 받는 가구는 차액 지급).</li>
+      <li><b>학용품비</b>: 초·중·고 재학 자녀 1인당 연 10만 원(교육급여를 받으면 중복 지급하지 않음).</li>
+      <li><b>생활보조금</b>: 한부모가족복지시설 입소 가구 월 10만 원.</li>
+    </ul>
+    <p>아동양육비는 생계급여 수급자도 함께 받을 수 있습니다. 반면 아동복지법상 가정위탁양육보조금을 받는 경우는 아동양육비 대상에서 빠집니다.</p>
+
+    <h2>3. 한부모가족증명서 — 65%, 청소년 한부모는 72%까지</h2>
+    <p>한부모가족증명서는 소득인정액이 기준 중위소득 65% 이하(청소년 한부모는 72% 이하)인 가구에 발급됩니다. 복지급여(아동양육비 등)는 청소년 한부모도 65% 이하가 기준이므로, 65~72% 구간의 청소년 한부모는 <b>증명서는 받을 수 있지만 아동양육비는 받지 못할 수 있습니다</b>. 증명서는 각종 감면·장학금·주거 지원 신청에 쓰이니 해당된다면 함께 발급받으세요.</p>
+
+    <h2>4. 신청 방법과 준비물</h2>
+    <ol>
+      <li><b>신청처</b>: 복지로(www.bokjiro.go.kr) 또는 주민등록 주소지 읍·면·동 행정복지센터. 연중 상시 신청할 수 있습니다.</li>
+      <li><b>준비물</b>: 사회복지서비스 및 급여제공(변경) 신청서, 금융정보 등 제공동의서, 임대차계약서·소득증빙 등 소득·재산 확인서류. 이혼·사별 등 가족관계 증빙서류가 필요할 수 있습니다.</li>
+      <li><b>처리 기간</b>: 60일(연장 시 60일 추가). 시·군·구청이 소득·재산을 조사한 뒤 지원 여부와 금액을 정합니다.</li>
+      <li><b>지급</b>: 결정된 달부터 매월 지급되며, 지자체별 지급일이 다를 수 있습니다.</li>
+    </ol>
+    <p>2027년에는 기준이 66%로 넓어지지만, 2026년 65% 기준에서 탈락한 가구를 자동으로 다시 심사한다는 안내는 없습니다. 해당될 가능성이 있다면 2027년 새 기준이 적용되는 시점에 주민센터에 재신청·재심사 여부를 확인하세요.</p>
+
+    <h2>5. 같이 챙기면 좋은 지원</h2>
+    <ul>
+      <li><b>아동수당</b>: 2026년 9세 미만, 2027년 10세 미만 월 10만 원(지역 추가). 한부모 가구 여부와 관계없이 지급됩니다.</li>
+      <li><b>양육비 선지급제</b>: 2026년 10월 29일부터 소득 기준이 폐지되어, 양육비를 받지 못하는 경우 자녀 1인당 월 20만 원을 만 18세까지 먼저 받을 수 있습니다.</li>
+      <li><b>청소년부모 아동양육비</b>: 부모가 모두 24세 이하인 청소년부모 가구에 자녀 1인당 월 25만 원을 지급하는 별도 사업이 있습니다(소득 기준 2027년 66% 확대).</li>
+      <li><b>기초생활보장·차상위·긴급복지</b>: 소득인정액이 생계급여 기준(기준 중위소득 32%) 이하라면 생계급여를, 주거·교육·의료 급여는 각각의 기준에 따라 함께 받을 수 있습니다.</li>
+      <li><b>한부모가족 매입임대주택</b>, 지자체별 아동양육비·학원비·명절 위문금 등은 거주 시·군·구에 문의하세요.</li>
+      <li><b>상담</b>: 보건복지상담센터 129, 여성·가족 상담 1366, 한부모가족지원 상담(지자체 가족센터).</li>
+    </ul>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details><summary>월급이 300만 원인데도 받을 수 있나요?</summary><p>가능성이 있습니다. 근로·사업소득의 30%를 공제하고 재산 환산액을 더해 소득인정액을 만들기 때문에, 2인 가구라면 월급 300만 원이 210만 원으로 낮아져 2026년 기준 272만 9,540원 이하에 들어올 수 있습니다. 다만 전세보증금·예금 환산액이 더해지면 달라지니 이 계산기로 직접 확인해 보세요.</p></details>
+      <details><summary>이혼 후 전 배우자의 소득도 보나요?</summary><p>아니요. 한부모가족은 별도 가구로 보장하므로 한부모 본인과 자녀의 소득·재산만 봅니다. 양육비를 받고 있다면 그 양육비는 사적이전소득으로 소득에 포함됩니다. 조손가족은 부모의 소득인정액을 함께 확인합니다.</p></details>
+      <details><summary>조손가족인데 손자녀가 5살이 아니면 추가 지원이 없나요?</summary><p>아동양육비 월 23만 원은 18세 미만 손자녀에게 지급되고, 추가 아동양육비 월 10만 원은 5세 이하 손자녀에게만 붙습니다. 초·중·고 재학 손자녀에게는 별도로 학용품비 연 10만 원이 지급됩니다.</p></details>
+      <details><summary>한부모가족증명서만 받고 싶은데 소득 기준이 다른가요?</summary><p>청소년 한부모(24세 이하)는 기준 중위소득 72% 이하까지 증명서가 발급되지만, 복지급여는 65% 이하가 기준입니다. 일반 한부모·조손가족은 증명서와 복지급여 모두 65% 이하(2027년 66%)입니다.</p></details>
+      <details><summary>2027년에는 아동양육비 금액이 오르나요?</summary><p>2027년 예산안·확정 자료에는 기존 대상의 월 23만 원(청소년 한부모 37~40만 원, 추가 10만 원)을 올린다는 계획이 없습니다. 소득 기준이 65%에서 66%로 넓어지고, 새로 들어오는 65~66% 구간에는 기존보다 낮은 금액이 지급될 예정입니다(최종 금액은 2027년 사업 지침 확정 필요).</p></details>
+      <details><summary>재산이 집 한 채밖에 없는데 탈락하나요?</summary><p>주거용 재산은 지역별 인정한도(경기 1억 5,100만 원 등)까지 월 1.04%의 낮은 환산율을 적용하고 기본재산액(경기 8,000만 원)을 뺍니다. 실거주용 한 채뿐이라면 지금 살고 있는 집의 공시가격·보증금이 기준 아래에서 환산액이 크지 않을 수 있으니 계산기로 확인해 보세요.</p></details>
+    </div>
+
+    <h2>기준 시점과 공식 출처</h2>
+    <ul class="src-list">
+      <li>성평등가족부 고시 제2025-13호, 「2026년도 한부모가족 지원대상자의 범위」(2025.12.31, 2026.1.1 시행).</li>
+      <li>성평등가족부, 「한부모가족 자녀양육 지원」(mogef.go.kr 정책정보, 2026년 기준) · 「2026년 한부모가족지원사업 안내 지침」(2026.1.23 게시).</li>
+      <li>찾기 쉬운 생활법령정보, 「한부모가족 — 소득 기준」(2026.11.15 기준, 성평등가족부 2026년 한부모가족지원사업 안내 인용).</li>
+      <li>보건복지부, 「기준 중위소득」(2026년·2027년 표, 2027년 6.70% 인상 의결 2026.7.28).</li>
+      <li>성평등가족부, 「한부모 가족정책, 임신부터 자립까지 지원 강화」(2027년도 예산안, 2026.9.15) · 2027년 예산 확정(2026.12.3) 관련 보도.</li>
+      <li>보건복지부, 「2026년 부모급여 안내」·아동수당 안내, 2026년도 한부모가족 지원 및 보건복지상담센터 129 안내.</li>
+    </ul>
+    <p class="muted small">기준 시점: 2026년 12월 22일. 이 계산기는 공개된 2026년 지침과 2027년 확정 예산·고시를 바탕으로 한 참고용 자가진단이며, 법적 효력이 없습니다. 실제 선정 여부와 지급액은 주민센터·시군구의 소득재산 조사, 부양·가구 요건 확인으로 정해집니다. 제도와 금액은 지침 개정에 따라 달라질 수 있습니다.</p>
+
+    <h2>함께 보면 좋은 계산기</h2>
+    <div class="rel-links">
+      <a href="/childcare-benefit-calculator">육아휴직·부모급여·아동수당 계산기</a>
+      <a href="/basic-pension-calculator">기초연금·국민연금 수령액 계산</a>
+      <a href="/working-parent-tax-calculator">워킹맘 연말정산 절세 시뮬레이터</a>
+      <a href="/checklist">자가진단 체크리스트 (30문항)</a>
+    </div>
+  </article>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="mailto:shinhye7425@gmail.com">shinhye7425@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+        <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+        <li><a href="/consignment-margin">위탁 마진·MOQ 역산기</a></li>
+        <li><a href="/seller-vat-calculator">셀러 부가세 예상 계산기</a></li>
+        <li><a href="/settlement-cashflow-calculator">정산금·운전자본 계산기</a></li>
+        <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+        <li><a href="/product-name-checker">상품명 금칙어 검수기</a></li>
+        <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+        <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+        <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+        <li><a href="/saju">무료 사주·오늘의 운세</a></li>
+        <li><a href="/unemployment-benefit-calculator">실업급여·조기재취업수당 계산기</a></li>
+        <li><a href="/childcare-benefit-calculator">육아휴직·부모급여·아동수당 계산기</a></li>
+        <li><a href="/childcare-leave-calculator">육아휴직 급여 계산기(6+6)</a></li>
+        <li><a href="/single-parent-support-calculator">한부모·조손 지원금 계산기</a></li>
+        <li><a href="/basic-pension-calculator">기초연금·국민연금·피부양자 체크</a></li>
+        <li><a href="/working-parent-tax-calculator">워킹맘 연말정산 시뮬레이터</a></li>
+        <li><a href="/year-end-tax-calculator">연말정산 환급액 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+        <li><a href="/checklist">자가진단 체크리스트 (30문항)</a></li>
+        <li><a href="/guide/dbdbdeep-cpa-guide">디비디비딥 CPA 실전 수익화 가이드</a></li>
+        <li><a href="/guide/margin-basics">마진 계산 5단계: 수수료·배송비·광고비까지 넣는 법</a></li>
+        <li><a href="/guide/product-name-100byte">100바이트 상품명 작성법: 노출과 클릭을 동시에</a></li>
+        <li><a href="/guide/shortform-income">숏폼 수익 구조: RPM·CPM·협찬 단가 이해하기</a></li>
+        <li><a href="/about">사이트 소개</a></li>
+        <li><a href="/contact">문의하기</a></li>
+        <li><a href="/terms">이용약관</a></li>
+        <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수익·세금은 계약과 정책에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/common.js?v=20261219a"></script>
+<script id="calc-core">
+
+var SP_MID = {
+  2026: {2:4199292, 3:5359036, 4:6494738, 5:7556719, 6:8555952},
+  2027: {2:4480645, 3:5718091, 4:6929885, 5:8063019, 6:9129201}
+};
+var SP_T65 = {
+  2026: {2:2729540, 3:3483373, 4:4221580, 5:4911867, 6:5561369},
+  2027: {2:2912419, 3:3716759, 4:4504425, 5:5240962, 6:5933980}
+};
+var SP_T66 = {
+  2026: {2:2729540, 3:3483373, 4:4221580, 5:4911867, 6:5561369},
+  2027: {2:2957226, 3:3773940, 4:4573724, 5:5321593, 6:6025273}
+};
+var SP_T72 = {
+  2026: {2:3023490, 3:3858506, 4:4676211, 5:5440838, 6:6160285},
+  2027: {2:3226064, 3:4117026, 4:4989517, 5:5805374, 6:6573025}
+};
+var SP_REGION = {
+  seoul:    {basic: 99000000, housingLimit: 172000000, label: '서울'},
+  gyeonggi: {basic: 80000000, housingLimit: 151000000, label: '경기'},
+  metro:    {basic: 77000000, housingLimit: 146000000, label: '광역시·세종·창원'},
+  etc:      {basic: 53000000, housingLimit: 112000000, label: '그 외 지역'}
+};
+
+function spBenefits(type, childCount, under5, under2, schoolCount, facility){
+  var c = Math.max(0, childCount||0);
+  var u5 = Math.min(c, Math.max(0, under5||0));
+  var u2 = Math.min(c, Math.max(0, under2||0));
+  var base = 0;
+  if (type === 'teen') base = 400000*u2 + 370000*Math.max(0, c-u2);
+  else if (type === 'young') base = 330000*c;
+  else if (type === 'general') base = 230000*c;
+  else if (type === 'unmarried35' || type === 'grand') base = 230000*c + 100000*u5;
+  var living = facility ? 100000 : 0;
+  var edu = 100000*Math.max(0, schoolCount||0);
+  return {base: base, living: living, eduAnnual: edu, monthly: base+living, annual: (base+living)*12 + edu};
+}
+
+function computeSingleParent(inp){
+  var year = Number(inp.year)||2026;
+  var type = inp.ftype || 'general';
+  var age = Number(inp.age)||0;
+  var disabled = !!inp.disabled;
+  var hh = Math.min(6, Math.max(2, Math.round(Number(inp.households)||2)));
+  var region = SP_REGION[inp.region] || SP_REGION.gyeonggi;
+  var work = Math.max(0, Number(inp.work)||0);
+  var other = Math.max(0, Number(inp.other)||0);
+  var housingRaw = Math.max(0, Number(inp.housing)||0);
+  var isDeposit = !!inp.isDeposit;
+  var general = Math.max(0, Number(inp.general)||0);
+  var financial = Math.max(0, Number(inp.financial)||0);
+  var longTerm = Math.min(15000000, Math.max(0, Number(inp.longTerm)||0));
+  var debt = Math.max(0, Number(inp.debt)||0);
+
+  // 1) 소득평가액
+  var ded = 0;
+  if (age <= 34) ded = 600000;
+  else if (age >= 65 || disabled) ded = 200000;
+  var workEvaluated = Math.max(0, work - ded) * 0.7;
+  var incomeEvaluated = Math.round(workEvaluated + other);
+
+  // 2) 재산의 월 소득환산액
+  var housingValue = isDeposit ? housingRaw * 0.95 : housingRaw;
+  var h = 0, g = 0, f = 0;
+  if (type !== 'grand') {
+    h = Math.min(housingValue, region.housingLimit);
+    g = general + Math.max(0, housingValue - region.housingLimit);
+  } else {
+    h = 0;
+    g = general; // 조손가족: 토지 제외 입력 전제. 실거주 주택 제외
+  }
+  f = Math.max(0, financial - 5000000 - longTerm);
+
+  // 기본재산액: 주거 → 일반 → 금융
+  var rem = region.basic;
+  var use = Math.min(h, rem); h -= use; rem -= use;
+  use = Math.min(g, rem); g -= use; rem -= use;
+  use = Math.min(f, rem); f -= use; rem -= use;
+
+  // 부채: 금융 → 일반 → 주거 순으로 차감
+  var d = debt;
+  use = Math.min(f, d); f -= use; d -= use;
+  use = Math.min(g, d); g -= use; d -= use;
+  use = Math.min(h, d); h -= use; d -= use;
+
+  var propHousing = Math.round(h * 0.0104);
+  var propGeneral = Math.round(g * 0.0417);
+  var propFinancial = Math.round(f * 0.0626);
+  var propertyIncome = propHousing + propGeneral + propFinancial;
+
+  var incomeRecognized = incomeEvaluated + propertyIncome;
+
+  var t65 = SP_T65[year][hh];
+  var t66 = SP_T66[year][hh];
+  var t72 = SP_T72[year][hh];
+  var isTeen = type === 'teen';
+
+  var status, payLimit, pct;
+  if (incomeRecognized <= t65) { status = 'eligible'; payLimit = t65; pct = 65; }
+  else if (year === 2027 && incomeRecognized <= t66) { status = 'expanded'; payLimit = t66; pct = 66; }
+  else if (isTeen && incomeRecognized <= t72) { status = 'certificate'; payLimit = t72; pct = 72; }
+  else { status = 'none'; payLimit = (year === 2027 ? t66 : t65); pct = (year === 2027 ? 66 : 65); }
+
+  var certificate = isTeen ? (incomeRecognized <= t72) : (incomeRecognized <= (year === 2027 ? t66 : t65));
+
+  var benefits = {base:0, living:0, eduAnnual:0, monthly:0, annual:0};
+  if (status === 'eligible') {
+    benefits = spBenefits(type, Number(inp.childCount)||0, Number(inp.under5)||0, Number(inp.under2)||0, Number(inp.schoolCount)||0, !!inp.facility);
+  }
+
+  return {
+    year: year, type: type, age: age, households: hh, regionLabel: region.label,
+    deduction: ded, workEvaluated: Math.round(workEvaluated),
+    incomeEvaluated: incomeEvaluated, propertyIncome: propertyIncome,
+    propHousing: propHousing, propGeneral: propGeneral, propFinancial: propFinancial,
+    housingUsed: Math.round(h), generalUsed: Math.round(g), financialUsed: Math.round(f),
+    incomeRecognized: incomeRecognized,
+    t65: t65, t66: t66, t72: t72, payLimit: payLimit, pct: pct,
+    status: status, certificate: certificate, benefits: benefits,
+    diff: payLimit - incomeRecognized,
+    annual: benefits.annual
+  };
+}
+if (typeof module !== 'undefined' && module.exports) { module.exports = { computeSingleParent: computeSingleParent, spBenefits: spBenefits }; }
+if (typeof window !== 'undefined') { window.__computeSingleParent = computeSingleParent; }
+
+</script>
+<script id="calc-ui">
+
+(function(){
+  function $(id){ return document.getElementById(id); }
+  function fmt(n){ return Math.round(Number(n)||0).toLocaleString('ko-KR') + '원'; }
+  function read(){
+    return {
+      year: $('year').value, ftype: $('ftype').value, age: $('age').value, disabled: $('disabled').checked,
+      region: $('region').value, households: $('households').value, work: $('work').value, other: $('other').value,
+      housing: $('housing').value, isDeposit: $('isDeposit').value === '1', general: $('general').value,
+      financial: $('financial').value, longTerm: $('longTerm').value, debt: $('debt').value,
+      childCount: $('childCount').value, under5: $('under5').value, under2: $('under2').value,
+      schoolCount: $('schoolCount').value, facility: $('facility').checked
+    };
+  }
+  function render(){
+    var inp = read();
+    $('grandNote').style.display = (inp.ftype === 'grand') ? 'block' : 'none';
+    var r = window.__computeSingleParent(inp);
+    var hero = $('rHero');
+    hero.classList.remove('bad','warn');
+    var main, badge, badgeClass;
+    if (r.status === 'eligible') {
+      main = '월 ' + fmt(r.benefits.monthly);
+      badge = '복지급여 대상';
+      badgeClass = 'ok';
+    } else if (r.status === 'expanded') {
+      main = '2027년 확대 구간 (별도 금액)';
+      badge = '65~66% 구간';
+      badgeClass = 'warn'; hero.classList.add('warn');
+    } else if (r.status === 'certificate') {
+      main = '증명서 발급 가능 · 급여는 기준 초과';
+      badge = '증명서 대상';
+      badgeClass = 'warn'; hero.classList.add('warn');
+    } else {
+      main = '기준 초과';
+      badge = '지원 대상 아님';
+      badgeClass = 'bad'; hero.classList.add('bad');
+    }
+    $('rMain').textContent = main;
+    $('rBadge').textContent = badge;
+    $('rIncome').textContent = fmt(r.incomeRecognized);
+    $('rLimit').textContent = fmt(r.payLimit);
+    $('rAnnualTop').textContent = r.status === 'eligible' ? fmt(r.benefits.annual) : '—';
+    $('rIncEval').textContent = fmt(r.incomeEvaluated);
+    $('rProp').textContent = fmt(r.propertyIncome);
+    $('rIncome2').textContent = fmt(r.incomeRecognized);
+    $('rPct').textContent = r.pct;
+    $('rLimit2').textContent = fmt(r.payLimit) + ' (' + r.households + '인)';
+    $('rDiff').textContent = (r.diff >= 0 ? '여유 ' : '초과 ') + fmt(Math.abs(r.diff));
+    $('rDiff').className = 'v ' + (r.diff >= 0 ? 'ok-text' : 'bad-text');
+    $('rChild').textContent = r.status === 'eligible' ? fmt(r.benefits.base) : '—';
+    $('rEdu').textContent = r.status === 'eligible' ? fmt(r.benefits.eduAnnual) : '—';
+    $('rLiving').textContent = r.status === 'eligible' ? fmt(r.benefits.living) : '—';
+    $('rMonthly').textContent = r.status === 'eligible' ? fmt(r.benefits.monthly) : '—';
+    $('rAnnual').textContent = r.status === 'eligible' ? fmt(r.benefits.annual) : '—';
+
+    var reasons = [];
+    if (r.deduction) reasons.push('근로·사업소득에서 ' + fmt(r.deduction) + ' 먼저 공제 후 나머지의 30%를 공제했습니다.');
+    else reasons.push('근로·사업소득의 30%를 공제했습니다.');
+    reasons.push('재산 환산: 주거용 ' + fmt(r.propHousing) + ' + 일반 ' + fmt(r.propGeneral) + ' + 금융 ' + fmt(r.propFinancial) + ' = 월 ' + fmt(r.propertyIncome));
+    if (r.status === 'eligible') {
+      reasons.push('소득인정액 ' + fmt(r.incomeRecognized) + ' ≤ 기준 중위소득 ' + r.pct + '% ' + fmt(r.payLimit) + ' — 복지급여 대상입니다.');
+      reasons.push('아동양육비 월 ' + fmt(r.benefits.base) + ', 생활보조금 월 ' + fmt(r.benefits.living) + ', 학용품비 연 ' + fmt(r.benefits.eduAnnual) + '입니다.');
+    } else if (r.status === 'expanded') {
+      reasons.push('소득인정액이 2026년 65% 기준(' + fmt(r.t65) + ')은 넘지만 2027년 66% 기준(' + fmt(r.t66) + ') 이하입니다. 2027년 확대 구간의 구체적 지급액은 사업 지침 확정 후 주민센터에서 확인하세요.');
+    } else if (r.status === 'certificate') {
+      reasons.push('청소년 한부모 증명서 기준(72% ' + fmt(r.t72) + ') 이하이지만, 복지급여 기준(65% ' + fmt(r.t65) + ')은 넘습니다. 증명서는 발급 가능합니다.');
+    } else {
+      reasons.push('소득인정액이 기준선(' + fmt(r.payLimit) + ')보다 ' + fmt(Math.abs(r.diff)) + ' 많습니다.');
+      reasons.push('근로·사업소득이 줄었거나 가구원이 바뀌면 결과가 달라집니다. 2027년 66% 기준 신청도 확인해 보세요.');
+    }
+    if (r.type === 'grand') reasons.push('조손가족: 주거용 재산을 재산에서 제외했습니다. 일반재산에는 토지를 제외한 금액만 넣었는지 확인하세요.');
+    if (r.type === 'teen') reasons.push('청소년 한부모: 2세 미만 월 40만 원, 2세 이상 월 37만 원으로 계산했습니다.');
+    if (r.type === 'young') reasons.push('청년 한부모(25~34세): 자녀 1인당 월 33만 원(23만+10만)으로 계산했습니다.');
+    if ((r.type === 'unmarried35' || r.type === 'grand') && Number(inp.under5) > 0) reasons.push('5세 이하 아동 ' + Math.min(Number(inp.childCount)||0, Number(inp.under5)||0) + '명에 월 10만 원 추가 아동양육비를 반영했습니다.');
+    if (r.certificate) reasons.push('한부모가족증명서 발급 기준을 충족합니다.');
+    $('rNote').innerHTML = '아래 ' + reasons.length + '개 항목을 확인하세요.';
+    $('rReasons').innerHTML = reasons.map(function(t){ return '<li>' + t + '</li>'; }).join('');
+  }
+  ['year','ftype','age','disabled','region','households','work','other','housing','isDeposit','general','financial','longTerm','debt','childCount','under5','under2','schoolCount','facility'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  $('copyResult').addEventListener('click', function(){
+    var r = window.__computeSingleParent(read());
+    var text = '한부모·조손 자가진단 결과\n소득인정액: ' + fmt(r.incomeRecognized) + ' / 기준선 ' + fmt(r.payLimit) + ' (' + r.pct + '%, ' + r.households + '인)\n판정: ' + $('rMain').textContent + '\n예상 월 지원금: ' + (r.status === 'eligible' ? fmt(r.benefits.monthly) : '—') + '\n예상 연간 지원금: ' + (r.status === 'eligible' ? fmt(r.benefits.annual) : '—');
+    if (window.AR && AR.copy) { AR.copy(text, $('copyResult')); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ $('copyResult').textContent = '복사됨 ✓'; setTimeout(function(){ $('copyResult').textContent = '결과 복사'; }, 1600); }, function(){ window.prompt('결과를 복사하세요', text); });
+    } else { window.prompt('결과를 복사하세요', text); }
+  });
+  render();
+})();
+
+</script>
+</body>
+</html>
