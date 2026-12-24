@@ -1,0 +1,1045 @@
+<!--meta
+{
+  "site": "autorich.kr",
+  "type": "calculator",
+  "status": "published",
+  "title": "청년미래적금 만기 수령액·정부기여금 계산기 (2027년 3차 모집)",
+  "slug": "youth-future-savings-calculator",
+  "category": "청년·자산형성 > 청년미래적금 계산기",
+  "summary": "2027년 청년미래적금(3년 만기·월 최대 50만 원)의 정부기여금 6%·15%·25%와 예상 이자·비과세 혜택을 반영해 만기 수령액을 계산하는 도구와 3차 모집·청년도약계좌 갈아타기 가이드.",
+  "tags": [
+    "청년미래적금",
+    "청년미래적금 3차",
+    "청년도약계좌",
+    "정부기여금",
+    "비과세",
+    "만기 수령액",
+    "2027"
+  ],
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "author": "AutoRich 편집",
+  "canonical": "https://autorich.kr/youth-future-savings-calculator",
+  "keywords": [
+    "청년미래적금 계산기",
+    "청년미래적금 3차 모집",
+    "청년미래적금 기여금",
+    "청년미래적금 만기 수령액",
+    "청년도약계좌 갈아타기"
+  ]
+}
+-->
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>청년미래적금 만기 수령액·정부기여금 계산기 (2027년 3차 모집) | AutoRich</title>
+<meta name="description" content="월 납입액과 유형을 고르면 2027년 청년미래적금(3년 만기·월 최대 50만 원)의 정부기여금(일반형 6%·우대형 15%·비수도권 중소기업 25%), 예상 이자, 비과세 절감액을 계산합니다. 3차 모집 일정과 청년도약계좌 갈아타기까지 정리.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/youth-future-savings-calculator">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="청년미래적금 만기 수령액·정부기여금 계산기 (2027년 3차 모집) | AutoRich">
+<meta property="og:description" content="월 납입액과 유형을 고르면 2027년 청년미래적금(3년 만기·월 최대 50만 원)의 정부기여금(일반형 6%·우대형 15%·비수도권 중소기업 25%), 예상 이자, 비과세 절감액을 계산합니다. 3차 모집 일정과 청년도약계좌 갈아타기까지 정리.">
+<meta property="og:url" content="https://autorich.kr/youth-future-savings-calculator">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="청년미래적금 만기 수령액·정부기여금 계산기 (2027년 3차 모집) | AutoRich">
+<meta name="twitter:description" content="월 납입액과 유형을 고르면 2027년 청년미래적금(3년 만기·월 최대 50만 원)의 정부기여금(일반형 6%·우대형 15%·비수도권 중소기업 25%), 예상 이자, 비과세 절감액을 계산합니다. 3차 모집 일정과 청년도약계좌 갈아타기까지 정리.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<style>
+/* AutoRich (오토리치) — autorich.kr */
+:root {
+  --ink: #0e1726;
+  --ink-2: #263349;
+  --muted: #5d6b80;
+  --line: #e3e8ef;
+  --bg: #f6f8fa;
+  --card: #ffffff;
+  --brand: #0f766e;
+  --brand-dark: #0b5b55;
+  --brand-soft: #e6f4f1;
+  --accent: #f59e0b;
+  --accent-soft: #fff7e6;
+  --danger: #dc2626;
+  --ok: #15803d;
+  --radius: 16px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px rgba(16, 24, 40, .06);
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Malgun Gothic", "맑은 고딕", "Noto Sans KR", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.7;
+  font-size: 16px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3, h4 { line-height: 1.35; letter-spacing: -.02em; margin: 0 0 .6em; }
+h1 { font-size: clamp(1.6rem, 4.2vw, 2.35rem); }
+h2 { font-size: clamp(1.28rem, 3vw, 1.6rem); margin-top: 2.2em; }
+h3 { font-size: 1.12rem; margin-top: 1.8em; }
+p { margin: 0 0 1em; }
+ul, ol { padding-left: 1.25em; margin: 0 0 1em; }
+li { margin-bottom: .45em; }
+small { color: var(--muted); }
+code { background: #eef2f6; padding: .1em .4em; border-radius: 6px; font-size: .92em; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2.4em 0; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 780px; }
+
+/* header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, .92);
+  backdrop-filter: saturate(180%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px; gap: 16px;
+}
+.logo { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 1.12rem; color: var(--ink); letter-spacing: -.03em; }
+.logo:hover { text-decoration: none; }
+.logo-mark {
+  width: 28px; height: 28px; border-radius: 9px;
+  background: linear-gradient(135deg, var(--brand), #14b8a6);
+  display: grid; place-items: center; color: #fff; font-size: 15px; font-weight: 800;
+}
+.logo small { display: block; font-size: .62rem; font-weight: 600; color: var(--muted); letter-spacing: .06em; }
+.nav { display: flex; align-items: center; gap: 22px; }
+.nav a { color: var(--ink-2); font-size: .94rem; font-weight: 600; }
+.nav a:hover { color: var(--brand); text-decoration: none; }
+.nav-toggle {
+  display: none; border: 1px solid var(--line); background: #fff; border-radius: 10px;
+  width: 40px; height: 40px; font-size: 1.1rem; cursor: pointer; color: var(--ink);
+}
+@media (max-width: 760px) {
+  .nav { display: none; position: absolute; left: 0; right: 0; top: 64px; background: #fff;
+    border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start;
+    gap: 0; padding: 8px 20px 16px; box-shadow: var(--shadow); }
+  .nav.open { display: flex; }
+  .nav a { padding: 10px 0; width: 100%; border-bottom: 1px solid #f1f4f8; }
+  .nav-toggle { display: grid; place-items: center; }
+}
+
+/* hero */
+.hero { padding: 56px 0 32px; background:
+  radial-gradient(900px 320px at 12% -10%, #e6f4f1 0%, transparent 60%),
+  radial-gradient(700px 300px at 100% 0%, #fff4dd 0%, transparent 55%); }
+.hero h1 { margin-bottom: .35em; }
+.hero .lead { font-size: 1.06rem; color: var(--ink-2); max-width: 620px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--brand-soft); color: var(--brand-dark);
+  font-size: .8rem; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+  margin-bottom: 18px; letter-spacing: .01em;
+}
+.hero-stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.hero-stats span {
+  background: #fff; border: 1px solid var(--line); border-radius: 999px;
+  padding: 7px 14px; font-size: .86rem; color: var(--ink-2); box-shadow: var(--shadow);
+}
+.hero-stats b { color: var(--brand); }
+
+/* cards */
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.card h3 { margin-top: 0; }
+.tool-card { display: flex; flex-direction: column; transition: transform .15s ease, box-shadow .15s ease; }
+.tool-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(16, 24, 40, .10); text-decoration: none; }
+.tool-card .icon {
+  width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+  background: var(--brand-soft); color: var(--brand-dark); font-size: 21px; margin-bottom: 14px;
+}
+.tool-card h3 { color: var(--ink); font-size: 1.06rem; margin-bottom: .35em; }
+.tool-card p { color: var(--muted); font-size: .92rem; margin-bottom: 1em; }
+.tool-card .go { margin-top: auto; font-size: .88rem; font-weight: 700; color: var(--brand); }
+
+/* calculator */
+.calc {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 20px; align-items: start;
+  margin: 26px 0 10px;
+}
+@media (max-width: 860px) { .calc { grid-template-columns: 1fr; } }
+.panel {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.panel h2, .panel h3 { margin-top: 0; }
+.field { margin-bottom: 15px; }
+.field:last-child { margin-bottom: 0; }
+.field label, .field .label { display: block; font-size: .88rem; font-weight: 700; color: var(--ink-2); margin-bottom: 6px; }
+.field .hint { font-size: .78rem; color: var(--muted); font-weight: 500; margin-top: 4px; display: block; }
+.input-row { display: flex; gap: 8px; align-items: stretch; }
+input[type="number"], input[type="text"], select, textarea {
+  width: 100%; font: inherit; font-size: .95rem; color: var(--ink);
+  background: #fff; border: 1px solid #cfd8e3; border-radius: 10px; padding: 11px 12px;
+  outline: none; transition: border-color .12s, box-shadow .12s;
+}
+input[type="number"]:focus, input[type="text"]:focus, select:focus, textarea:focus {
+  border-color: var(--brand); box-shadow: 0 0 0 3px rgba(15, 118, 110, .12);
+}
+.input-row .unit {
+  display: grid; place-items: center; padding: 0 12px; background: #f1f5f9;
+  border: 1px solid #cfd8e3; border-left: 0; border-radius: 0 10px 10px 0; font-size: .85rem; color: var(--muted);
+}
+.input-row input { border-radius: 10px 0 0 10px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 520px) { .two-col { grid-template-columns: 1fr; } }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button {
+  font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer;
+  border: 1px solid #cfd8e3; background: #fff; color: var(--ink-2);
+  border-radius: 999px; padding: 6px 12px;
+}
+.seg button:hover { border-color: var(--brand); color: var(--brand-dark); }
+.seg button.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+/* results */
+.result-hero {
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; border-radius: 14px; padding: 20px; margin-bottom: 14px;
+}
+.result-hero .k { font-size: .82rem; opacity: .85; font-weight: 600; }
+.result-hero .v { font-size: clamp(1.7rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.2; }
+.result-hero .sub { font-size: .86rem; opacity: .9; margin-top: 4px; }
+.result-hero.bad { background: linear-gradient(135deg, #b91c1c, #991b1b); }
+.result-hero.warn { background: linear-gradient(135deg, #b45309, #92400e); }
+.rows { border-top: 1px solid var(--line); }
+.row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.row .k { color: var(--muted); }
+.row .v { font-weight: 700; font-variant-numeric: tabular-nums; }
+.row.total { font-size: 1rem; }
+.row.total .v { color: var(--brand-dark); }
+.row.neg .v { color: var(--danger); }
+.badge { display: inline-block; font-size: .74rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+.badge.ok { background: #dcfce7; color: var(--ok); }
+.badge.bad { background: #fee2e2; color: var(--danger); }
+.badge.warn { background: var(--accent-soft); color: #b45309; }
+.note { font-size: .82rem; color: var(--muted); background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px; padding: 12px 14px; }
+.note.warn { background: #fffaf0; border-color: #f5d9a8; color: #8a5a08; }
+.btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 6px; justify-content: center;
+  font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer;
+  border: 1px solid var(--brand); background: var(--brand); color: #fff;
+  border-radius: 10px; padding: 10px 16px;
+}
+.btn:hover { background: var(--brand-dark); text-decoration: none; }
+.btn.ghost { background: #fff; color: var(--brand-dark); }
+.btn.ghost:hover { background: var(--brand-soft); }
+.btn:disabled { opacity: .5; cursor: default; }
+
+/* gauge / meter */
+.meter { height: 10px; background: #e9eef4; border-radius: 999px; overflow: hidden; margin: 8px 0 6px; }
+.meter > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; transition: width .2s; }
+.meter.over > i { background: linear-gradient(90deg, #f59e0b, #dc2626); }
+
+/* prose */
+.prose { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 4vw, 40px); box-shadow: var(--shadow); }
+.prose h2 { margin-top: 2em; padding-top: .2em; }
+.prose h2:first-of-type { margin-top: 1.2em; }
+.prose h3 { color: var(--ink); }
+.prose table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 1em 0 1.4em; }
+.prose th, .prose td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+.prose th { background: #f3f7f6; font-weight: 700; }
+.prose blockquote { margin: 1.2em 0; padding: 12px 16px; background: var(--brand-soft); border-left: 3px solid var(--brand); border-radius: 0 10px 10px 0; }
+.prose blockquote p:last-child { margin-bottom: 0; }
+.prose .toc { background: #f8fafc; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; font-size: .9rem; }
+.prose .toc ol { margin: 0; }
+
+/* misc sections */
+.section { padding: 44px 0; }
+.section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.section-title h2 { margin: 0; }
+.section-title a { font-size: .88rem; font-weight: 700; }
+.faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details[open] summary { margin-bottom: 8px; }
+.faq p:last-child { margin-bottom: 0; }
+.breadcrumb { font-size: .84rem; color: var(--muted); padding: 18px 0 0; }
+.breadcrumb a { color: var(--muted); }
+.updated { font-size: .82rem; color: var(--muted); }
+
+/* footer */
+.site-footer { margin-top: 60px; background: #0e1726; color: #cbd5e1; padding: 44px 0 30px; font-size: .9rem; }
+.site-footer a { color: #e2e8f0; }
+.site-footer a:hover { color: #fff; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
+@media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 22px; } }
+.site-footer .logo { color: #fff; }
+.site-footer .logo small { color: #94a3b8; }
+.site-footer ul { list-style: none; padding: 0; margin: 0; }
+.site-footer li { margin-bottom: 8px; }
+.site-footer h4 { color: #fff; font-size: .9rem; letter-spacing: .02em; }
+.footer-bottom { border-top: 1px solid #1e293b; margin-top: 30px; padding-top: 18px; color: #94a3b8; font-size: .82rem; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* utilities */
+.mt-0 { margin-top: 0 !important; }
+.center { text-align: center; }
+.muted { color: var(--muted); }
+.small { font-size: .86rem; }
+.nowrap { white-space: nowrap; }
+.skip { position: absolute; left: -9999px; }
+@media print { .site-header, .site-footer, .btns { display: none; } body { background: #fff; } }
+
+/* 검수기 하이라이트 · 칩 */
+.preview {
+  background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px;
+  padding: 12px 14px; font-size: .95rem; line-height: 1.95; min-height: 52px; word-break: break-all;
+}
+.preview mark {
+  background: #fef3c7; color: #92400e; padding: 1px 2px; border-radius: 4px; font-weight: 700;
+}
+.preview mark.bad {
+  background: #fee2e2; color: #b91c1c; text-decoration: underline wavy #dc2626;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips .badge { font-size: .8rem; padding: 4px 10px; font-weight: 700; }
+.chips .badge small { font-weight: 600; }
+
+/* 숫자 입력 스피너 정리 */
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+/* 작은 화면 보정 */
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  .hero { padding: 36px 0 22px; }
+  .panel { padding: 18px; }
+  .result-hero { padding: 16px; }
+  .prose { padding: 18px; }
+  .site-header .wrap { height: 58px; }
+  .nav { top: 58px; }
+}
+
+/* 좁은 화면에서 표 가로 스크롤 */
+@media (max-width: 620px) {
+  .prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .prose th, .prose td { white-space: nowrap; }
+  .row { font-size: .88rem; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 0 auto; }
+  .btns .btn { flex: 1 1 auto; }
+}
+
+/* 자가진단 체크리스트 */
+.check-overview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .check-overview { grid-template-columns: 1fr; } }
+.check-stat {
+  font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+  background: #fff; border: 1px solid var(--line); border-radius: 14px;
+  padding: 15px 16px; box-shadow: var(--shadow);
+  transition: border-color .15s, transform .15s;
+}
+.check-stat:hover { border-color: var(--brand); transform: translateY(-2px); }
+.check-stat.on { border-color: var(--brand); box-shadow: 0 0 0 2px rgba(15, 118, 110, .16), var(--shadow); }
+.check-stat .t { display: flex; align-items: center; gap: 8px; font-size: .84rem; font-weight: 700; color: var(--ink-2); }
+.check-stat .t .n { margin-left: auto; font-size: .74rem; font-weight: 700; color: var(--brand-dark); background: var(--brand-soft); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.check-stat .score { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.check-stat .score b { font-size: 1.42rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+.check-stat .meter { display: block; margin: 10px 0 6px; }
+.check-stat .sub { display: block; font-size: .78rem; color: var(--muted); }
+
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 24px; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.tabs [role="tab"] {
+  font: inherit; font-size: .92rem; font-weight: 700; cursor: pointer;
+  color: var(--ink-2); background: #eef2f6; border: 1px solid var(--line); border-bottom: 0;
+  border-radius: 12px 12px 0 0; padding: 11px 16px;
+}
+.tabs [role="tab"]:hover { color: var(--brand-dark); }
+.tabs [role="tab"][aria-selected="true"] { background: #fff; color: var(--brand-dark); box-shadow: inset 0 3px 0 var(--brand); }
+.tabs [role="tab"] .cnt { margin-left: 6px; font-size: .76rem; color: var(--muted); }
+.tabs [role="tab"][aria-selected="true"] .cnt { color: var(--brand); }
+.tab-panel { display: none; }
+.tab-panel.on { display: block; }
+
+.checklist { list-style: none; padding: 0; margin: 14px 0 0; }
+.checklist li[data-key] { margin: 0; border-bottom: 1px solid var(--line); }
+.checklist li[data-key]:last-child { border-bottom: 0; }
+.check-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 2px; cursor: pointer; }
+.check-item input[type="checkbox"] { flex: 0 0 auto; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--brand); cursor: pointer; }
+.check-text { display: block; min-width: 0; }
+.check-text b { display: block; font-size: .94rem; font-weight: 700; line-height: 1.5; color: var(--ink); }
+.check-text small { display: block; margin-top: 3px; font-size: .8rem; line-height: 1.55; }
+.check-item input:checked + .check-text b { color: var(--brand-dark); }
+.check-item input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+.check-actions { list-style: none; padding: 0; margin: 8px 0 0; }
+.check-actions li { margin: 0 0 8px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: #f8fafc; }
+.check-actions .act-t { display: block; font-size: .88rem; font-weight: 700; color: var(--ink); line-height: 1.45; }
+.check-actions p { margin: 4px 0 8px; font-size: .83rem; color: var(--ink-2); line-height: 1.55; }
+.act-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.act-links a { font-size: .79rem; font-weight: 700; color: var(--brand-dark); border: 1px solid var(--brand); border-radius: 999px; padding: 4px 10px; background: #fff; }
+.act-links a:hover { background: var(--brand-soft); text-decoration: none; }
+.all-good { border: 1px dashed #9fd3cc; background: var(--brand-soft); color: var(--brand-dark); border-radius: 12px; padding: 12px 14px; font-size: .86rem; font-weight: 600; line-height: 1.55; }
+
+.rel-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.rel-links a {
+  display: inline-flex; align-items: center; font-size: .82rem; font-weight: 700;
+  color: var(--brand-dark); background: #fff; border: 1px solid var(--line);
+  border-radius: 10px; padding: 7px 11px; box-shadow: var(--shadow);
+}
+.rel-links a:hover { border-color: var(--brand); background: var(--brand-soft); text-decoration: none; }
+
+/* 체크리스트 유도 배너 */
+.cta-banner {
+  display: flex; align-items: center; gap: 14px; margin-top: 22px; padding: 18px 22px;
+  border-radius: var(--radius); background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; box-shadow: var(--shadow);
+}
+.cta-banner:hover { text-decoration: none; filter: brightness(1.06); }
+.cta-banner .ic { flex: 0 0 auto; font-size: 1.5rem; line-height: 1; }
+.cta-banner .body { flex: 1 1 auto; min-width: 0; }
+.cta-banner b { display: block; font-size: .98rem; line-height: 1.4; letter-spacing: -.01em; }
+.cta-banner small { display: block; margin-top: 2px; font-size: .82rem; line-height: 1.5; color: #d5efeb; }
+.cta-banner .go { flex: 0 0 auto; font-size: .84rem; font-weight: 800; color: var(--brand-dark); background: #fff; border-radius: 999px; padding: 8px 14px; white-space: nowrap; }
+@media (max-width: 620px) {
+  .cta-banner { flex-wrap: wrap; padding: 16px 18px; gap: 10px; }
+  .cta-banner .go { width: 100%; text-align: center; }
+  .tabs [role="tab"] { padding: 10px 12px; font-size: .86rem; }
+}
+
+/* 무료 사주·오늘의 운세 */
+.date-row { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 8px; }
+.saju-empty { text-align: center; padding: 26px 8px; color: var(--muted); }
+.saju-empty .ic { display: block; font-size: 2.2rem; line-height: 1.2; margin-bottom: 8px; }
+.saju-empty b { display: block; color: var(--ink); font-size: 1.02rem; margin-bottom: 6px; }
+.saju-empty p { margin: 0; font-size: .88rem; line-height: 1.6; }
+.result-hero.saju-hero .v { font-size: clamp(1.28rem, 4.2vw, 1.66rem); }
+.pillars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 4px 0; }
+.pillar { display: flex; flex-direction: column; align-items: center; gap: 1px; background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 4px; text-align: center; }
+.pillar .p-pos { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.pillar .p-gan, .pillar .p-ji { font-size: 1.5rem; font-weight: 800; line-height: 1.28; letter-spacing: 0; }
+.pillar .p-el { font-size: .72rem; color: var(--muted); }
+.pillar .p-hanja { font-size: .7rem; color: #94a3b8; letter-spacing: .02em; }
+.pillar.off .p-gan, .pillar.off .p-ji { color: #cbd5e1; }
+.el-wood { color: #15803d; }
+.el-fire { color: #dc2626; }
+.el-earth { color: #b45309; }
+.el-metal { color: #64748b; }
+.el-water { color: #1d4ed8; }
+.el-bars { display: flex; flex-direction: column; gap: 10px; }
+.el-row { display: grid; grid-template-columns: 122px minmax(0, 1fr) 92px; gap: 10px; align-items: center; }
+.el-name { display: flex; align-items: baseline; gap: 6px; font-size: .88rem; }
+.el-name b { font-size: 1.05rem; }
+.el-name small { font-size: .72rem; font-weight: 500; }
+.el-meter { display: block; height: 12px; background: #eef2f6; border-radius: 999px; overflow: hidden; }
+.el-meter > i { display: block; height: 100%; border-radius: 999px; transition: width .25s; }
+.el-cnt { text-align: right; font-size: .86rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.el-cnt small { font-weight: 500; }
+.el-row.zero .el-cnt { color: var(--danger); }
+.mini-card { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #f8fafc; }
+.mini-card b { display: block; font-size: .86rem; margin-bottom: 4px; color: var(--ink); }
+.mini-card p { margin: 0; font-size: .84rem; color: var(--ink-2); line-height: 1.62; }
+.mini-card.strong { border-left: 3px solid var(--brand); }
+.mini-card.weak { border-left: 3px solid var(--accent); }
+.talent-cards { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+.talent-card { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; background: #f8fafc; }
+.talent-card.top { border-color: var(--brand); background: #f0faf8; box-shadow: 0 0 0 2px rgba(15, 118, 110, .12); }
+.tc-head { display: flex; gap: 10px; align-items: flex-start; }
+.tc-icon { font-size: 1.3rem; line-height: 1.3; }
+.tc-head b { font-size: .98rem; margin-right: 6px; }
+.tc-pct { font-size: .78rem; color: var(--muted); margin-top: 2px; }
+.tc-pct b { color: var(--brand-dark); }
+.tc-bar { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin: 8px 0; }
+.tc-bar > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; }
+.talent-card p { font-size: .86rem; margin: 0 0 8px; line-height: 1.65; }
+.talent-card .tc-fit { font-size: .8rem; color: var(--ink-2); }
+.god-bars { display: flex; flex-direction: column; gap: 8px; }
+.god-row { display: grid; grid-template-columns: 156px minmax(0, 1fr) 46px; gap: 10px; align-items: center; }
+.god-name { font-size: .86rem; font-weight: 700; }
+.god-name small { font-weight: 500; font-size: .72rem; }
+.god-cnt { text-align: right; font-size: .84rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.today-box .meter { margin: 8px 0 0; }
+.today-score-row { display: flex; align-items: center; gap: 10px; }
+.today-score-row .big { font-size: clamp(1.8rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.15; color: var(--brand-dark); }
+.fstars { letter-spacing: 1px; font-size: .95rem; }
+.fstars span { color: #d7dee7; }
+.fstars span.on { color: #f59e0b; }
+.luck-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.luck-card { background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }
+.luck-card .luck-k { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.luck-card b { font-size: 1.02rem; }
+.luck-card small { font-size: .74rem; }
+.luck-swatch { width: 30px; height: 30px; border-radius: 999px; border: 1px solid rgba(0, 0, 0, .12); margin: 4px 0 2px; }
+.luck-num { display: inline-grid; place-items: center; min-width: 42px; height: 42px; padding: 0 8px; border-radius: 12px; background: var(--brand-soft); color: var(--brand-dark); font-size: 1.4rem; font-weight: 800; margin: 2px 0; }
+@media (max-width: 760px) {
+  .luck-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .el-row { grid-template-columns: 98px minmax(0, 1fr) 72px; }
+  .el-name small { display: none; }
+  .god-row { grid-template-columns: 118px minmax(0, 1fr) 40px; }
+  .pillars { gap: 6px; }
+  .pillar { padding: 10px 3px; }
+  .pillar .p-gan, .pillar .p-ji { font-size: 1.3rem; }
+  .row .v[style*="max-width"] { max-width: 62% !important; }
+}
+
+
+/* page-level helpers added for the 2026-12-22 calculator batch */
+.input-row .unit { flex: 0 0 auto; min-width: 44px; white-space: nowrap; }
+.chk { display: flex; align-items: flex-start; gap: 9px; font-size: .88rem; font-weight: 600; color: var(--ink-2); cursor: pointer; margin: 0 0 12px; line-height: 1.5; }
+.chk input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--brand); flex: 0 0 auto; }
+.sub-h { font-size: .82rem; font-weight: 800; color: var(--brand-dark); letter-spacing: .02em; margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.sub-h:first-child { margin-top: 0; }
+.table-wrap { overflow-x: auto; margin: 10px 0 16px; }
+.breakdown { width: 100%; border-collapse: collapse; font-size: .86rem; font-variant-numeric: tabular-nums; }
+.breakdown th, .breakdown td { border-bottom: 1px solid var(--line); padding: 7px 8px; text-align: right; white-space: nowrap; }
+.breakdown th { background: #f3f7f6; font-weight: 700; color: var(--ink-2); }
+.breakdown th:first-child, .breakdown td:first-child { text-align: left; }
+.reason-list { margin: 8px 0 0; padding-left: 1.15em; font-size: .86rem; color: var(--ink-2); }
+.reason-list li { margin-bottom: 4px; }
+.ok-text { color: var(--ok); font-weight: 700; }
+.bad-text { color: var(--danger); font-weight: 700; }
+.warn-text { color: #b45309; font-weight: 700; }
+.src-list { font-size: .84rem; color: var(--muted); line-height: 1.65; }
+.src-list li { margin-bottom: 6px; }
+.faq details { scroll-margin-top: 90px; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+.pill { display: inline-block; font-size: .8rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-dark); }
+.pill.warn { background: var(--accent-soft); color: #b45309; }
+.pill.bad { background: #fee2e2; color: var(--danger); }
+.result-hero .v small { font-size: .5em; font-weight: 700; opacity: .9; }
+.guide-lead { font-size: 1rem; color: var(--ink-2); }
+.toc { margin-bottom: 1.4em; }
+.small-list li { margin-bottom: .3em; }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; font-size: .88rem; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font-weight: 700; text-align: right; }
+@media (max-width: 620px) {
+  .row { flex-wrap: wrap; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 1 auto; max-width: 62%; text-align: right; white-space: normal; overflow-wrap: anywhere; }
+}
+@media (max-width: 560px) {
+  .breakdown { font-size: .8rem; }
+  .breakdown th, .breakdown td { padding: 6px 5px; }
+}
+
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "청년미래적금 만기 수령액·정부기여금 계산기 (2027년 3차 모집)", "url": "https://autorich.kr/youth-future-savings-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "browserRequirements": "자바스크립트가 켜진 최신 웹 브라우저", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "inLanguage": "ko-KR", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/saju">사주·운세</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › <a href="/#tools">무료 계산기</a> › 청년미래적금 만기 계산기</div>
+  <h1>청년미래적금 만기 수령액·정부기여금 계산기</h1>
+  <p class="lead muted" style="max-width:780px">월 납입액과 가입 유형만 넣으면 <b>3년 만기 원금</b>, <b>정부기여금</b>(일반형 6%·우대형 15%·비수도권 중소기업 우대 25%), <b>예상 이자</b>, <b>비과세 절감액</b>을 한 번에 계산합니다. 2027년 3차 모집은 <b>2027년 1분기 예정</b>이며, 신청 날짜와 금리는 2026년 12월 25일 기준 아직 공고되지 않았습니다.</p>
+
+  <div class="calc">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">납입 계획 입력</h2>
+
+      <div class="field">
+        <label for="monthly">월 납입액 <span class="hint">1,000원 ~ 최대 50만 원 (연 600만 원)</span></label>
+        <div class="input-row"><input type="number" id="monthly" value="500000" min="1000" max="500000" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+        <div class="seg" style="margin-top:8px">
+          <button type="button" data-monthly="500000">월 50만 원</button>
+          <button type="button" data-monthly="400000">월 40만 원</button>
+          <button type="button" data-monthly="300000">월 30만 원</button>
+          <button type="button" data-monthly="200000">월 20만 원</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="type">가입 유형 (정부기여금 비율)</label>
+        <select id="type">
+          <option value="general" selected>일반형 — 정부기여금 6% (2027년 소득요건 폐지)</option>
+          <option value="preferential">우대형 — 정부기여금 15% (중소기업 재직·신규취업·소상공인)</option>
+          <option value="local">비수도권 중소기업 우대 — 정부기여금 25%</option>
+        </select>
+        <span class="hint">우대형·비수도권 우대는 소득·재직 요건을 충족해야 합니다. 요건표는 아래 가이드 3번에 있습니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="rate">적용 연 이자율 <span class="hint">3년 고정 · 2차 모집 기본 5% + 기관별 우대 2~3%p</span></label>
+        <div class="input-row"><input type="number" id="rate" value="5" min="0" max="10" step="0.1" inputmode="decimal"><span class="unit">%</span></div>
+        <span class="hint">3차 모집 금리는 아직 발표되지 않았습니다. 내가 받을 수 있는 금리를 직접 넣어 비교해 보세요.</span>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="birthYear">출생연도</label>
+          <select id="birthYear">
+            <option value="1985">1985년생</option>
+            <option value="1986">1986년생</option>
+            <option value="1987">1987년생</option>
+            <option value="1988">1988년생</option>
+            <option value="1989">1989년생</option>
+            <option value="1990">1990년생</option>
+            <option value="1991">1991년생</option>
+            <option value="1992">1992년생</option>
+            <option value="1993">1993년생</option>
+            <option value="1994">1994년생</option>
+            <option value="1995">1995년생</option>
+            <option value="1996">1996년생</option>
+            <option value="1997">1997년생</option>
+            <option value="1998">1998년생</option>
+            <option value="1999">1999년생</option>
+            <option value="2000" selected>2000년생</option>
+            <option value="2001">2001년생</option>
+            <option value="2002">2002년생</option>
+            <option value="2003">2003년생</option>
+            <option value="2004">2004년생</option>
+            <option value="2005">2005년생</option>
+            <option value="2006">2006년생</option>
+            <option value="2007">2007년생</option>
+            <option value="2008">2008년생</option>
+            <option value="2009">2009년생</option>
+            <option value="2010">2010년생</option>
+          </select>
+          <span class="hint">2027년 기준 만 나이 19~34세인지 간이 판정합니다.</span>
+        </div>
+        <div class="field">
+          <label for="mil">병역 이행 기간</label>
+          <select id="mil">
+            <option value="0" selected>없음</option>
+            <option value="1">1년</option>
+            <option value="2">2년</option>
+            <option value="3">3년</option>
+            <option value="4">4년</option>
+            <option value="5">5년</option>
+            <option value="6">6년</option>
+          </select>
+          <span class="hint">병역 기간은 최대 6년까지 나이에서 빼 줍니다.</span>
+        </div>
+      </div>
+
+      <p class="note">2027년 3차 모집은 <b>2027년 1분기</b> 예정이고, 신청 날짜·3차 금리·우대형 세부 기준은 공고 전입니다. 이 계산기는 공개된 2027년 제도 변경(예산 확정·경제정책방향)과 2차 모집 기준 금리를 바탕으로 한 참고용 추정치입니다.</p>
+    </div>
+
+    <div class="panel" id="resultPanel">
+      <div class="result-hero" id="rHero">
+        <div class="k">3년 만기 예상 수령액 (원금+기여금+이자) <span class="badge" id="rEligBadge" style="background:rgba(255,255,255,.18);color:#fff">—</span></div>
+        <div class="v" id="rMaturity">—</div>
+        <div class="sub">원금 <b id="rPrincipalTop">—</b> · 정부기여금 <b id="rGovTop">—</b> · 예상 이자 <b id="rInterestTop">—</b></div>
+      </div>
+
+      <div class="rows">
+        <div class="row"><span class="k">월 납입액</span><span class="v" id="rMonthly">—</span></div>
+        <div class="row"><span class="k">3년 납입 원금 (36개월)</span><span class="v" id="rPrincipal">—</span></div>
+        <div class="row"><span class="k">정부기여금 (월)</span><span class="v" id="rGovMonthly">—</span></div>
+        <div class="row"><span class="k">정부기여금 합계 (3년)</span><span class="v" id="rGov">—</span></div>
+        <div class="row"><span class="k">예상 이자 (원금분)</span><span class="v" id="rIntPrincipal">—</span></div>
+        <div class="row"><span class="k">예상 이자 (기여금분)</span><span class="v" id="rIntGov">—</span></div>
+        <div class="row"><span class="k">비과세 혜택 (이자소득세 15.4% 절감)</span><span class="v" id="rTax">—</span></div>
+        <div class="row total"><span class="k">원금 대비 총 수익 (기여금+이자)</span><span class="v" id="rGain">—</span></div>
+        <div class="row"><span class="k">가입 나이 (병역 기간 차감)</span><span class="v" id="rAge">—</span></div>
+      </div>
+
+      <p class="note" id="rNote" style="margin-top:12px">값을 입력하면 계산 근거와 주의사항을 함께 보여줍니다.</p>
+      <div class="btns">
+        <button type="button" class="btn" id="copyResult">결과 복사</button>
+        <a class="btn ghost" href="#scenarios">유형별 비교표</a>
+        <a class="btn ghost" href="#guide">가이드</a>
+      </div>
+      <p class="note" style="margin-top:14px">모든 금액은 <b>세전·비과세 기준 추정치</b>입니다. 실제 만기 수령액은 취급기관의 확정 금리, 우대조건 충족 여부, 납입 중단·중도해지 여부에 따라 달라집니다.</p>
+    </div>
+  </div>
+
+  <section class="section" id="scenarios" style="padding-left:0;padding-right:0;padding-bottom:10px">
+    <div class="section-title">
+      <h2>월 납입액·유형별 3년 만기 예상 수령액</h2>
+      <a href="#main">맨 위로 ↑</a>
+    </div>
+    <div class="panel">
+      <div class="table-wrap">
+        <table class="breakdown" id="scenarioTable">
+          <thead><tr><th>월 납입액</th><th>3년 원금</th><th>일반형 6%</th><th>우대형 15%</th><th>비수도권 25%</th></tr></thead>
+          <tbody>
+            <tr><td><b>월 50만 원</b></td><td>18,000,000원</td><td>20,550,750원</td><td>22,295,625원</td><td>24,234,375원</td></tr>
+            <tr><td><b>월 40만 원</b></td><td>14,400,000원</td><td>16,440,600원</td><td>17,836,500원</td><td>19,387,500원</td></tr>
+            <tr><td><b>월 30만 원</b></td><td>10,800,000원</td><td>12,330,450원</td><td>13,377,375원</td><td>14,540,625원</td></tr>
+            <tr><td><b>월 20만 원</b></td><td>7,200,000원</td><td>8,220,300원</td><td>8,918,250원</td><td>9,693,750원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">연 이자율 5%, 36개월 매월 납입, 기여금도 납입 시점에 함께 적립(기여금에도 이자)되는 것으로 가정한 단순 계산입니다. 이자 = 월 납입액 × 연이율 ÷ 12 × 666(36개월 단리 합계), 기여금 이자는 별도 합산했습니다. 3차 모집 금리는 기관별로 다르므로 위 계산기에 내 금리를 넣어 확인하세요.</p>
+    </div>
+  </section>
+
+  <article class="prose" id="guide">
+    <h2>1. 2027년 청년미래적금 — 달라지는 것</h2>
+    <p>청년미래적금은 만 19~34세 청년이 3년 동안 매월 1,000원에서 최대 50만 원까지 자유롭게 납입하면, 정부가 납입액의 일정 비율을 기여금으로 더해 주고 이자소득에 세금을 매기지 않는 정책적금입니다(조세특례제한법 제91조의25). 2026년 12월 2일 국회에서 2027년도 예산(사업비 1.4조 원)이 확정됐고, 12월 22일 정부의 ‘2027년 경제정책방향’에서 가입 문턱을 낮추는 내용이 발표됐습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>구분</th><th>2026년 (1·2차 모집)</th><th>2027년 (3차 모집부터)</th><th>확정 상태</th></tr></thead>
+        <tbody>
+          <tr><td><b>일반형 가입 요건</b></td><td>총급여 7,500만 원 이하 또는 연매출 3억 원 이하 소상공인 + 가구소득 기준 중위소득 200% 이하(맞벌이 250%)</td><td><b>개인·가구소득 요건 폐지</b> — 만 19~34세면 소득과 관계없이 가입</td><td><span class="badge ok">예산 확정</span> (시행령·공고 확인)</td></tr>
+          <tr><td><b>일반형 정부기여금</b></td><td>납입액의 6%</td><td>6% 그대로 (일반형 가입자 모두)</td><td><span class="badge ok">예산 확정</span></td></tr>
+          <tr><td><b>우대형 정부기여금</b></td><td>납입액의 12% (월 최대 6만 원)</td><td><b>15%</b> (월 최대 7.5만 원)</td><td><span class="badge ok">예산 확정</span></td></tr>
+          <tr><td><b>비수도권 중소기업 우대</b></td><td>없음</td><td><b>25%</b> (월 최대 12.5만 원) 신설</td><td><span class="badge ok">예산 확정</span> (지역 범위·요건 공고 전)</td></tr>
+          <tr><td><b>기존 가입자</b></td><td>—</td><td>상향된 기여금 <b>소급 적용</b> — 2027년 1분기 지급 추진</td><td><span class="badge warn">추진 예정</span></td></tr>
+          <tr><td><b>3차 모집</b></td><td>1차 6.22~8.7 · 2차 10.7~16 신청</td><td><b>2027년 1분기</b> 예정</td><td><span class="badge warn">날짜·금리 미공고</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">근거: 금융위원회 카드뉴스(2026.12.23), 재정경제부 「2027년 경제정책방향」(2026.12.22), 금융위원회 2027회계연도 예산 확정 자료(2026.12.3), 금융위원회 「청년미래적금 2차 가입 신청을 받습니다」(2026.9.17). ‘예산 확정’은 국회 예산 의결로 금액·방향이 정해진 것이고, 실제 가입은 조세특례제한법 시행령 개정과 3차 모집 공고를 거쳐 확정됩니다.</p>
+
+    <h2>2. 상품 구조 — 3년·월 50만 원·비과세</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>항목</th><th>내용</th><th>비고</th></tr></thead>
+        <tbody>
+          <tr><td>가입 연령</td><td>만 19~34세</td><td>병역 이행 기간은 최대 6년까지 나이에서 빼 줍니다</td></tr>
+          <tr><td>계약 기간</td><td>3년(36개월)</td><td>만기 전 중도해지 시 기여금·비과세 제한</td></tr>
+          <tr><td>월 납입 한도</td><td>1,000원 ~ 50만 원 (연 600만 원, 총 1,800만 원)</td><td>매월 자유롭게 증액·감액</td></tr>
+          <tr><td>정부기여금</td><td>일반형 6% · 우대형 15% · 비수도권 중소기업 우대 25%</td><td>2027년 3차 모집부터</td></tr>
+          <tr><td>이자소득 비과세</td><td>이자소득세(15.4%) 면제</td><td>2028년 12월 31일까지 가입한 계좌</td></tr>
+          <tr><td>가입 계좌</td><td>1인 1계좌</td><td>청년도약계좌와 중복 가입 불가</td></tr>
+          <tr><td>가입 제한</td><td>최근 3개 과세기간 중 1회 이상 금융소득종합과세 대상자</td><td>소득요건이 폐지돼도 이 제한은 유지</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>정부기여금은 납입한 달에 함께 적립되며, <b>기여금에도 이자가 붙습니다</b>(취급기관 약관 기준). 그래서 똑같이 월 50만 원을 3년 넣어도 유형과 금리에 따라 만기 수령액이 달라집니다. 금융위원회는 금리 가정에 따라 일반형은 약 2,100만 원대, 비수도권 중소기업 우대형은 약 2,480만 원 안팎이라고 예시했습니다(이자·우대조건에 따라 달라지는 예시 금액).</p>
+
+    <h2>3. 정부기여금 3가지 — 누가 얼마를 받나</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>유형</th><th>기여금 비율</th><th>월 최대 (월 50만 원 납입 시)</th><th>3년 합계</th><th>3년 원금+기여금</th></tr></thead>
+        <tbody>
+          <tr><td>일반형</td><td>6%</td><td>3만 원</td><td>108만 원</td><td>1,908만 원</td></tr>
+          <tr><td>우대형</td><td>15%</td><td>7.5만 원</td><td>270만 원</td><td>2,070만 원</td></tr>
+          <tr><td>비수도권 중소기업 우대</td><td>25%</td><td>12.5만 원</td><td>450만 원</td><td>2,250만 원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">이자 제외 금액입니다. 일반형 대비 비수도권 우대형은 원금+기여금만 342만 원 많습니다.</p>
+
+    <h3>우대형·비수도권 우대 요건 (2026년 모집 기준 · 2027년 3차 공고에서 재확인 필요)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>유형</th><th>대상</th><th>개인소득 기준</th><th>가구소득 기준</th></tr></thead>
+        <tbody>
+          <tr><td rowspan="2">일반형 (6%)</td><td>일반 소득자</td><td>총급여 6,000만 원 이하 (종합소득 4,800만 원 이하)</td><td>중위소득 200% 이하 (맞벌이 2인 250%)</td></tr>
+          <tr><td>소상공인</td><td>연매출 3억 원 이하</td><td>중위소득 200% 이하 (맞벌이 250%)</td></tr>
+          <tr><td rowspan="3">우대형 (2027년 15%)</td><td>중소기업 재직자</td><td>총급여 3,600만 원 이하 (종합소득 2,600만 원 이하)</td><td>중위소득 150% 이하 (맞벌이 200%)</td></tr>
+          <tr><td>중소기업 신규 취업자</td><td>총급여 6,000만 원 이하 (종합소득 4,800만 원 이하)</td><td>중위소득 200% 이하 (맞벌이 250%)</td></tr>
+          <tr><td>소상공인</td><td>연매출 1억 원 이하</td><td>중위소득 150% 이하 (맞벌이 200%)</td></tr>
+          <tr><td>비수도권 중소기업 우대 (25%)</td><td>비수도권 소재 중소기업 재직자</td><td colspan="2">우대형 요건 충족 + 실제 근무지가 비수도권 (산재보험 자료 기준 심사)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><b>2027년 바뀌는 점:</b> 일반형은 소득요건이 사라져 만 19~34세 청년이면 누구나 6%를 받습니다. 우대형 소득요건은 “현행대로 유지”라고 정부가 밝혔습니다(2026년 기준표를 참고하되, 3차 공고의 소득 기준 연도·재직 확인 방법을 다시 확인하세요).</li>
+      <li><b>29개월 근속 요건:</b> 중소기업 재직자·신규 취업자 우대형은 계약기간 중 <b>29개월 이상</b> 중소기업에 근무해야 합니다(이직은 2회까지 허용). 요건을 못 채우면 계약기간 동안 일반형 6%가 적용됩니다.</li>
+      <li><b>비수도권 우대:</b> 본사가 수도권이어도 실제 근무지가 비수도권이면 인정되고, 반대면 인정되지 않습니다. 지방 소재의 범위와 세부 요건은 3차 공고에서 확정됩니다.</li>
+      <li><b>가구소득:</b> 맞벌이 2인 가구는 기준이 완화(200%→250% 등)됩니다. 가구원 범위는 주민등록표 등본상 본인·배우자·부모·자녀·미성년 형제자매입니다.</li>
+    </ul>
+
+    <h2>4. 만기 수령액은 어떻게 계산되나</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>구성</th><th>계산식</th><th>월 50만 원·36개월 예시</th></tr></thead>
+        <tbody>
+          <tr><td>납입 원금</td><td>월 납입액 × 36개월</td><td>1,800만 원</td></tr>
+          <tr><td>정부기여금</td><td>월 납입액 × 기여금 비율 × 36개월</td><td>일반형 108만 · 우대형 270만 · 비수도권 450만 원</td></tr>
+          <tr><td>예상 이자</td><td>월 납입액(과 기여금) × 연이율 ÷ 12 × 666</td><td>연 5%면 원금 이자 약 138.8만 원 + 기여금 이자</td></tr>
+          <tr><td>비과세</td><td>이자소득세 15.4% 면제</td><td>과세였다면 내는 세금을 그대로 절약</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>666은 36개월 동안 매달 납입한 돈이 만기까지 남아 있는 개월 수(36+35+…+1)를 더한 값입니다. 은행 적금과 같은 단리 방식으로 계산했고, 기여금도 매달 함께 적립돼 같은 방식으로 이자가 붙는다고 봤습니다. 금융위원회가 예시로 든 가정(연 7%)으로 계산하면 일반형 50만 원 납입 시 만기 약 2,100만 원대, 지방 중소기업 25% 우대형은 약 2,480만 원 안팎입니다. 실제 금리는 3차 모집에서 기관별로 고시됩니다.</p>
+
+    <h2>5. 3차 모집 일정과 신청 방법</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>단계</th><th>2차 모집(2026년) 실제 일정</th><th>3차 모집(2027년)</th></tr></thead>
+        <tbody>
+          <tr><td>가입 신청</td><td>10월 7일 ~ 10월 16일</td><td rowspan="3"><b>2027년 1분기 중</b> — 정확한 날짜·금리·절차는 공고 전(2026.12.25 확인)</td></tr>
+          <tr><td>가입 심사</td><td>10월 19일 ~ 11월 13일</td></tr>
+          <tr><td>계좌 개설</td><td>11월 16일 ~ 11월 27일</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><b>신청처:</b> 서민금융진흥원 청년미래적금 누리집(fill4young.kinfa.or.kr·kinfa.or.kr) 안내에 따라 취급기관(은행) 모바일 앱에서 신청합니다. 3차 모집부터 토스뱅크도 취급기관으로 참여할 예정입니다.</li>
+      <li><b>선착순이 아닙니다:</b> 신청 기간 안에 신청하면 순서와 관계없이 심사합니다. 대부분의 서류는 관계기관 전산 연계로 확인하고, 추가 확인이 필요한 사람에게만 서류를 요청합니다.</li>
+      <li><b>계좌개설 기간을 꼭 지키세요:</b> 심사를 통과했어도 계좌개설 기간이 지나면 계좌를 열 수 없었습니다.</li>
+      <li><b>문의:</b> 서민금융진흥원 1397, 금융위원회·서민금융진흥원 공지사항.</li>
+    </ul>
+
+    <h2>6. 기존 가입자 소급 적용과 청년도약계좌 갈아타기</h2>
+    <ul>
+      <li><b>기존 가입자 소급:</b> 2026년에 가입한 분도 우대형이면 12% → 15% 상향분을 소급 적용받습니다. 별도 신청 없이 자동 적용되며, 관련 시스템 구축 뒤 2027년 1분기 지급이 추진됩니다. 다만 소급은 차액 지급일까지 계좌를 유지한 가입자에게 적용됩니다.</li>
+      <li><b>비수도권 중소기업 재직자 소급:</b> 25%를 적용받으려면 별도 재직요건 심사가 필요합니다. 2026년 12월 23일 ~ <b>2027년 1월 8일</b> 청년미래적금 홈페이지에서 ‘비수도권(지방) 중소기업 재직자(우대형) 대상 소급 적용 신청’을 해야 합니다. 안내 문자를 받았어도 본인이 직접 신청·동의해야 합니다.</li>
+      <li><b>청년도약계좌는 신규 가입 종료:</b> 2025년 12월 31일로 새 가입이 끝났습니다. 도약계좌를 5년 만기까지 채운 사람은 청년미래적금 가입 대상이 아니고, 도약계좌가 있는 사람은 ‘끝까지 유지’ 또는 ‘특별중도해지로 갈아타기’ 두 가지 길뿐입니다.</li>
+      <li><b>갈아타기 순서:</b> ① 청년미래적금 가입 승인 → ② 계좌개설 기간에 0원 계좌 개설 → ③ 도약계좌를 ‘청년미래적금 가입 목적의 특별중도해지’로 해지 → ④ 다음 영업일부터 미래적금 납입. 도약계좌를 먼저 일반해지하면 기여금·비과세를 잃을 수 있습니다. 2026년 2차 때는 계좌 개설 41.4만 명 중 약 6.1만 명이 갈아탔습니다. 3차에서 갈아타기를 허용할지는 아직 공고 전입니다.</li>
+    </ul>
+
+    <h2>7. 중도해지·주의사항</h2>
+    <ul>
+      <li>만기·특별중도해지(사망, 해외이주, 퇴직, 사업장 폐업, 3개월 이상 입원·요양, 생애최초 주택 취득, 혼인, 출산, 천재지변)에는 기여금 전액과 비과세가 유지됩니다.</li>
+      <li>사유 없는 중도해지는 기여금과 비과세가 제한됩니다. 재가입 시에는 남은 가입기간 비율만큼 기여금이 조정됩니다.</li>
+      <li>만 19~34세 연령은 신청일(계좌개설 기간) 기준으로 심사합니다. 3차 모집의 정확한 기준일은 공고를 확인하세요.</li>
+      <li>우대형은 가입 후 유형이 바뀌지 않으므로, 중소기업 재직 여부·소득 기준을 신청 전에 확인하는 것이 좋습니다.</li>
+    </ul>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details><summary>2027년에는 소득이 많아도 청년미래적금에 들 수 있나요?</summary><p>일반형은 2027년 3차 모집부터 개인·가구소득 요건이 폐지돼 만 19~34세면 가입해 정부기여금 6%를 받을 수 있습니다. 다만 최근 3개 과세기간 중 1회 이상 금융소득종합과세 대상자였던 사람은 제외됩니다. 우대형은 기존 소득·재직 요건이 유지됩니다.</p></details>
+      <details><summary>지금 청년도약계좌를 해지하고 청년미래적금으로 갈아타도 되나요?</summary><p>먼저 해지하지 마세요. 청년도약계좌를 일반해지하면 기여금과 비과세를 잃을 수 있습니다. 3차 모집의 갈아타기 허용 여부가 공고된 뒤, 미래적금 가입 승인 → 0원 계좌 개설 → 도약계좌 특별중도해지 순서로 진행합니다.</p></details>
+      <details><summary>월 50만 원씩 3년 넣으면 정부기여금은 얼마인가요?</summary><p>일반형 108만 원(6%), 우대형 270만 원(15%), 비수도권 중소기업 우대 450만 원(25%)입니다. 여기에 은행 금리에 따른 이자와 기여금 이자가 더해지고 이자소득세가 면제됩니다.</p></details>
+      <details><summary>병역을 다녀왔는데 나이가 35세가 넘었어요.</summary><p>병역 이행 기간은 최대 6년까지 나이 계산에서 빼 줍니다. 예를 들어 35세인 분이 병역을 2년 이행했다면 33세로 심사됩니다. 실제 기준일은 3차 모집 공고에서 확인하세요.</p></details>
+      <details><summary>2026년에 청년미래적금에 들었는데 기여금이 오르나요?</summary><p>네. 우대형 12% 가입자는 15%로, 비수도권 중소기업 재직자는 별도 심사를 거쳐 25%로 소급 적용됩니다. 상향분은 2027년 1분기 중 지급이 추진되고, 비수도권 재직자는 2027년 1월 8일까지 홈페이지에서 소급 적용을 신청해야 합니다.</p></details>
+      <details><summary>3차 모집 날짜는 언제 확정되나요?</summary><p>2026년 12월 25일 기준 공고되지 않았습니다. 금융위원회는 ‘2027년 1분기 중’ 모집한다고만 밝혔습니다. 정확한 신청 기간은 서민금융진흥원 청년미래적금 홈페이지와 금융위원회 보도자료에서 확인하세요.</p></details>
+    </div>
+
+    <h2>기준 시점과 공식 출처</h2>
+    <ul class="src-list">
+      <li>금융위원회, 「2027년 달라지는 청년미래적금을 알아보세요!」 카드뉴스(2026.12.23) — 일반형 소득요건 폐지·기여금 6%, 우대형 15%, 지방 중소기업 25%, 기존 가입자 소급.</li>
+      <li>재정경제부, 「2027년 경제정책방향」(2026.12.22) — 청년미래적금 가입 문턱 완화·1분기 모집 계획.</li>
+      <li>금융위원회, 2027회계연도 소관 예산 확정 자료(2026.12.3, 국회 의결 2026.12.2) — 청년미래적금 사업비 1.4조 원.</li>
+      <li>금융위원회·서민금융진흥원, 「청년미래적금 2차 가입 신청을 받습니다」(2026.9.17) — 소득기준·기여금 매칭비율표, 29개월 재직 요건, 갈아타기.</li>
+      <li>금융위원회·서민금융진흥원, 비수도권 중소기업 재직자 소급 적용 신청 안내(2026.12.23) — 신청 기간 2026.12.23~2027.1.8.</li>
+      <li>조세특례제한법 제91조의25(청년미래적금 비과세, 2028.12.31까지 가입분), 취급기관 약관(정부기여금에도 이자 지급).</li>
+    </ul>
+    <p class="muted small">기준 시점: 2026년 12월 25일. 이 페이지의 계산 결과는 입력값을 공개된 기준에 대입한 참고용 추정치이며, 법적 효력이 있는 결정이 아닙니다. 3차 모집 일정·금리·우대형 세부 요건은 공고 전이므로 신청 전 서민금융진흥원·금융위원회 공식 안내를 확인하세요.</p>
+
+    <h2>함께 보면 좋은 계산기·가이드</h2>
+    <div class="rel-links">
+      <a href="/guide/government-subsidy-checklist-2027">2027년 지원금 신청 체크리스트</a>
+      <a href="/guide/isa-pension-tax-credit-guide">ISA·연금저축 세액공제 가이드</a>
+      <a href="/guide/2027-new-year-money-reset-guide">2027 신년 돈 리셋 가이드</a>
+      <a href="/basic-livelihood-2027-calculator">기초생활보장 4대 급여 계산기</a>
+      <a href="/national-employment-support-2027-calculator">국민취업지원제도 계산기</a>
+      <a href="/idolbom-2027-calculator">아이돌봄 본인부담 계산기</a>
+    </div>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서, 그리고 살림을 챙기는 가정을 위한 무료 생활·수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="/contact">사이트 문의 페이지</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+          <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+          <li><a href="/consignment-margin">위탁 마진·MOQ 역산기</a></li>
+          <li><a href="/seller-vat-calculator">셀러 부가세 예상 계산기</a></li>
+          <li><a href="/settlement-cashflow-calculator">정산금·운전자본 계산기</a></li>
+          <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+          <li><a href="/product-name-checker">상품명 금칙어 검수기</a></li>
+          <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+          <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+          <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+          <li><a href="/saju">무료 사주·오늘의 운세</a></li>
+          <li><a href="/unemployment-benefit-calculator">실업급여·조기재취업수당 계산기</a></li>
+          <li><a href="/childcare-benefit-calculator">육아휴직·부모급여·아동수당 계산기</a></li>
+          <li><a href="/childcare-leave-calculator">육아휴직 급여 계산기(6+6)</a></li>
+          <li><a href="/single-parent-support-calculator">한부모·조손 지원금 계산기</a></li>
+          <li><a href="/basic-pension-calculator">기초연금·국민연금·피부양자 체크</a></li>
+          <li><a href="/working-parent-tax-calculator">워킹맘 연말정산 시뮬레이터</a></li>
+          <li><a href="/year-end-tax-calculator">연말정산 환급액 계산기</a></li>
+          <li><a href="/severance-pay-calculator">퇴직금·퇴직소득세 실수령 계산기</a></li>
+          <li><a href="/mortgage-dsr-calculator">주담대 월 상환액·DSR 한도 계산기</a></li>
+          <li><a href="/youth-future-savings-calculator">청년미래적금 만기 계산기</a></li>
+          <li><a href="/basic-livelihood-2027-calculator">기초생활보장 4대 급여 계산기</a></li>
+          <li><a href="/national-employment-support-2027-calculator">국민취업지원제도 계산기</a></li>
+          <li><a href="/idolbom-2027-calculator">아이돌봄 본인부담 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+          <li><a href="/guide/">실무 가이드</a></li>
+          <li><a href="/checklist">자가진단 체크리스트 (30문항)</a></li>
+          <li><a href="/about">사이트 소개</a></li>
+          <li><a href="/contact">문의하기</a></li>
+          <li><a href="/terms">이용약관</a></li>
+          <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수급·세금은 계약과 정책, 시점에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var t=document.querySelector('.nav-toggle');
+  var n=document.querySelector('.nav');
+  if(t&&n){t.addEventListener('click',function(){n.classList.toggle('open');t.setAttribute('aria-expanded',n.classList.contains('open')?'true':'false');});}
+})();
+</script>
+<script id="calc-core">
+var YFS_CONST = {
+  MONTHLY_MAX: 500000,
+  MONTHS: 36,
+  BASE_YEAR: 2027,
+  GOV_RATE: { general: 0.06, preferential: 0.15, local: 0.25 },
+  TAX_RATE: 0.154
+};
+
+function computeYouthSavings(inp) {
+  inp = inp || {};
+  var rawMonthly = Math.max(0, Math.round(Number(inp.monthly) || 0));
+  var capped = rawMonthly > YFS_CONST.MONTHLY_MAX;
+  var monthly = capped ? YFS_CONST.MONTHLY_MAX : rawMonthly;
+  var months = YFS_CONST.MONTHS;
+  var type = inp.type || 'general';
+  var govRate = YFS_CONST.GOV_RATE[type];
+  if (govRate == null) { govRate = YFS_CONST.GOV_RATE.general; type = 'general'; }
+  var ratePct = Math.max(0, Math.min(20, Number(inp.rate) || 0));
+  var rate = ratePct / 100;
+
+  var monthlyGov = Math.round(monthly * govRate);
+  var principal = monthly * months;
+  var govTotal = monthlyGov * months;
+  var factor = rate / 12 * (months * (months + 1) / 2); // 36개월 단리 합계(666개월분)
+  var intPrincipal = Math.round(monthly * factor);
+  var intGov = Math.round(monthlyGov * factor);
+  var interest = intPrincipal + intGov;
+  var taxSave = Math.round(interest * YFS_CONST.TAX_RATE);
+  var maturity = principal + govTotal + interest;
+  var gain = govTotal + interest;
+  var roi = principal > 0 ? (gain / principal) * 100 : 0;
+
+  var birthYear = Number(inp.birthYear) || 0;
+  var mil = Math.min(6, Math.max(0, Math.round(Number(inp.mil) || 0)));
+  var age = birthYear ? (YFS_CONST.BASE_YEAR - birthYear - mil) : 0;
+  var ageOk = birthYear ? (age >= 19 && age <= 34) : false;
+
+  return {
+    monthly: monthly,
+    capped: capped,
+    months: months,
+    type: type,
+    govRate: govRate,
+    ratePct: ratePct,
+    monthlyGov: monthlyGov,
+    principal: principal,
+    govTotal: govTotal,
+    factor: factor,
+    intPrincipal: intPrincipal,
+    intGov: intGov,
+    interest: interest,
+    taxSave: taxSave,
+    maturity: maturity,
+    gain: gain,
+    roi: roi,
+    birthYear: birthYear,
+    mil: mil,
+    age: age,
+    ageOk: ageOk
+  };
+}
+
+if (typeof module !== 'undefined' && module.exports) { module.exports = { computeYouthSavings: computeYouthSavings, YFS_CONST: YFS_CONST }; }
+if (typeof window !== 'undefined') { window.__computeYouthSavings = computeYouthSavings; window.YFS_CONST = YFS_CONST; }
+</script>
+<script id="calc-ui">
+(function(){
+  function $(id){ return document.getElementById(id); }
+  function fmt(n){ return Math.round(Number(n)||0).toLocaleString('ko-KR') + '원'; }
+  function fmtMan(n){ var v = (Number(n)||0)/10000; return (Math.round(v*10)/10).toLocaleString('ko-KR') + '만 원'; }
+  function read(){
+    return {
+      monthly: $('monthly').value,
+      type: $('type').value,
+      rate: $('rate').value,
+      birthYear: $('birthYear').value,
+      mil: $('mil').value
+    };
+  }
+  function typeLabel(t){
+    if (t === 'preferential') return '우대형 15%';
+    if (t === 'local') return '비수도권 중소기업 우대 25%';
+    return '일반형 6%';
+  }
+  function render(){
+    var inp = read();
+    var r = window.__computeYouthSavings(inp);
+    $('rMaturity').textContent = fmt(r.maturity);
+    $('rPrincipalTop').textContent = fmt(r.principal);
+    $('rGovTop').textContent = fmt(r.govTotal);
+    $('rInterestTop').textContent = fmt(r.interest);
+    $('rMonthly').textContent = fmt(r.monthly);
+    $('rPrincipal').textContent = fmt(r.principal);
+    $('rGovMonthly').textContent = fmt(r.monthlyGov) + ' (' + Math.round(r.govRate*100) + '%)';
+    $('rGov').textContent = fmt(r.govTotal);
+    $('rIntPrincipal').textContent = fmt(r.intPrincipal);
+    $('rIntGov').textContent = fmt(r.intGov);
+    $('rTax').textContent = fmt(r.taxSave);
+    $('rGain').textContent = fmt(r.gain) + ' (' + (Math.round(r.roi*10)/10) + '%)';
+    $('rAge').textContent = r.birthYear ? (r.age + '세' + (r.mil ? ' (병역 ' + r.mil + '년 차감)' : '')) : '—';
+    var badge = $('rEligBadge');
+    if (!r.birthYear) { badge.textContent = '출생연도 확인'; }
+    else if (r.ageOk) { badge.textContent = '만 19~34세 · 가입 연령 가능'; }
+    else { badge.textContent = '만 19~34세 기준 밖 · ' + r.age + '세'; }
+
+    var notes = [];
+    notes.push(typeLabel(r.type) + ' 기준 월 정부기여금 ' + fmt(r.monthlyGov) + '을 36개월 적립하는 것으로 계산했습니다.');
+    if (r.capped) notes.push('월 납입 한도는 50만 원입니다. 입력한 금액은 50만 원으로 계산했습니다.');
+    if (r.monthly < 1000) notes.push('월 납입액은 최소 1,000원 이상이어야 합니다.');
+    if (r.birthYear && !r.ageOk) notes.push('2027년 기준 만 나이(병역 기간 차감) ' + r.age + '세로 가입 연령(만 19~34세) 밖입니다. 실제 심사는 계좌개설 기간 첫날 기준이며, 군 복무 등 병역 이행 기간은 최대 6년까지 빼 줍니다.');
+    if (r.type !== 'general') notes.push('우대형·비수도권 우대는 중소기업 재직(계약기간 중 29개월 이상, 이직 2회까지)·소득·가구소득 요건을 충족해야 합니다. 요건은 2026년 모집 기준이며 2027년 3차 공고에서 다시 확인하세요.');
+    if (r.birthYear) notes.push('가입 대상이어도 최근 3개 과세기간 중 1회 이상 금융소득종합과세 대상자였던 사람은 일반형 가입이 제한됩니다.');
+    notes.push('3차 모집은 2027년 1분기 예정이고 신청 날짜·금리는 아직 공고 전입니다. 이자율을 7%로 바꿔 보면 금융위원회 예시(일반형 약 2,100만 원대)와 비슷한 결과를 확인할 수 있습니다.');
+    $('rNote').innerHTML = notes.map(function(t){ return '• ' + t; }).join('<br>');
+  }
+  ['monthly','type','rate','birthYear','mil'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  document.querySelectorAll('.seg button[data-monthly]').forEach(function(b){
+    b.addEventListener('click', function(){ $('monthly').value = b.getAttribute('data-monthly'); render(); });
+  });
+  $('copyResult').addEventListener('click', function(){
+    var r = window.__computeYouthSavings(read());
+    var text = '청년미래적금 3년 만기 예상 수령액: ' + fmt(r.maturity) + '\n원금 ' + fmt(r.principal) + ' / 정부기여금 ' + fmt(r.govTotal) + ' / 예상 이자 ' + fmt(r.interest) + ' (비과세 절감 ' + fmt(r.taxSave) + ')\n유형 ' + typeLabel(r.type) + ' · 연 이율 ' + r.ratePct + '% · 월 납입 ' + fmt(r.monthly);
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ $('copyResult').textContent = '복사됨 ✓'; setTimeout(function(){ $('copyResult').textContent = '결과 복사'; }, 1600); });
+    } else {
+      window.prompt('결과를 복사하세요', text);
+    }
+  });
+  render();
+})();
+</script>
+</body>
+</html>

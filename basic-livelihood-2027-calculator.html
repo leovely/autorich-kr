@@ -1,0 +1,1193 @@
+<!--meta
+{
+  "site": "autorich.kr",
+  "type": "calculator",
+  "status": "published",
+  "title": "2027년 기초생활보장 생계·의료·주거·교육급여 선정기준 계산기",
+  "slug": "basic-livelihood-2027-calculator",
+  "category": "복지·저소득 > 기초생활보장 4대 급여 계산기",
+  "summary": "가구원 수와 소득·재산을 넣으면 2027년 기준 중위소득(6.70% 인상)으로 소득인정액을 계산해 기초생활보장 생계·의료·주거·교육급여 자격, 생계급여 예상액, 교육급여를 보여주는 자가진단 계산기.",
+  "tags": [
+    "기초생활수급자",
+    "생계급여",
+    "기준 중위소득",
+    "소득인정액",
+    "교육급여",
+    "주거급여",
+    "2027"
+  ],
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "author": "AutoRich 편집",
+  "canonical": "https://autorich.kr/basic-livelihood-2027-calculator",
+  "keywords": [
+    "기초생활수급자 2027",
+    "생계급여 2027",
+    "기준 중위소득 2027",
+    "소득인정액 계산기",
+    "교육급여 2027"
+  ]
+}
+-->
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027년 기초생활보장 생계·의료·주거·교육급여 선정기준 계산기 | AutoRich</title>
+<meta name="description" content="2027년 기준 중위소득(6.70% 인상·고시 제2026-157호)으로 소득인정액을 계산해 생계·의료·주거·교육급여 자격과 생계급여 예상액, 교육급여를 확인하는 자가진단 계산기. 재산 환산율·기본재산액·소득공제 기준 포함.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/basic-livelihood-2027-calculator">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="2027년 기초생활보장 생계·의료·주거·교육급여 선정기준 계산기 | AutoRich">
+<meta property="og:description" content="2027년 기준 중위소득(6.70% 인상·고시 제2026-157호)으로 소득인정액을 계산해 생계·의료·주거·교육급여 자격과 생계급여 예상액, 교육급여를 확인하는 자가진단 계산기. 재산 환산율·기본재산액·소득공제 기준 포함.">
+<meta property="og:url" content="https://autorich.kr/basic-livelihood-2027-calculator">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027년 기초생활보장 생계·의료·주거·교육급여 선정기준 계산기 | AutoRich">
+<meta name="twitter:description" content="2027년 기준 중위소득(6.70% 인상·고시 제2026-157호)으로 소득인정액을 계산해 생계·의료·주거·교육급여 자격과 생계급여 예상액, 교육급여를 확인하는 자가진단 계산기. 재산 환산율·기본재산액·소득공제 기준 포함.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<style>
+/* AutoRich (오토리치) — autorich.kr */
+:root {
+  --ink: #0e1726;
+  --ink-2: #263349;
+  --muted: #5d6b80;
+  --line: #e3e8ef;
+  --bg: #f6f8fa;
+  --card: #ffffff;
+  --brand: #0f766e;
+  --brand-dark: #0b5b55;
+  --brand-soft: #e6f4f1;
+  --accent: #f59e0b;
+  --accent-soft: #fff7e6;
+  --danger: #dc2626;
+  --ok: #15803d;
+  --radius: 16px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px rgba(16, 24, 40, .06);
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Malgun Gothic", "맑은 고딕", "Noto Sans KR", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.7;
+  font-size: 16px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3, h4 { line-height: 1.35; letter-spacing: -.02em; margin: 0 0 .6em; }
+h1 { font-size: clamp(1.6rem, 4.2vw, 2.35rem); }
+h2 { font-size: clamp(1.28rem, 3vw, 1.6rem); margin-top: 2.2em; }
+h3 { font-size: 1.12rem; margin-top: 1.8em; }
+p { margin: 0 0 1em; }
+ul, ol { padding-left: 1.25em; margin: 0 0 1em; }
+li { margin-bottom: .45em; }
+small { color: var(--muted); }
+code { background: #eef2f6; padding: .1em .4em; border-radius: 6px; font-size: .92em; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2.4em 0; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 780px; }
+
+/* header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, .92);
+  backdrop-filter: saturate(180%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px; gap: 16px;
+}
+.logo { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 1.12rem; color: var(--ink); letter-spacing: -.03em; }
+.logo:hover { text-decoration: none; }
+.logo-mark {
+  width: 28px; height: 28px; border-radius: 9px;
+  background: linear-gradient(135deg, var(--brand), #14b8a6);
+  display: grid; place-items: center; color: #fff; font-size: 15px; font-weight: 800;
+}
+.logo small { display: block; font-size: .62rem; font-weight: 600; color: var(--muted); letter-spacing: .06em; }
+.nav { display: flex; align-items: center; gap: 22px; }
+.nav a { color: var(--ink-2); font-size: .94rem; font-weight: 600; }
+.nav a:hover { color: var(--brand); text-decoration: none; }
+.nav-toggle {
+  display: none; border: 1px solid var(--line); background: #fff; border-radius: 10px;
+  width: 40px; height: 40px; font-size: 1.1rem; cursor: pointer; color: var(--ink);
+}
+@media (max-width: 760px) {
+  .nav { display: none; position: absolute; left: 0; right: 0; top: 64px; background: #fff;
+    border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start;
+    gap: 0; padding: 8px 20px 16px; box-shadow: var(--shadow); }
+  .nav.open { display: flex; }
+  .nav a { padding: 10px 0; width: 100%; border-bottom: 1px solid #f1f4f8; }
+  .nav-toggle { display: grid; place-items: center; }
+}
+
+/* hero */
+.hero { padding: 56px 0 32px; background:
+  radial-gradient(900px 320px at 12% -10%, #e6f4f1 0%, transparent 60%),
+  radial-gradient(700px 300px at 100% 0%, #fff4dd 0%, transparent 55%); }
+.hero h1 { margin-bottom: .35em; }
+.hero .lead { font-size: 1.06rem; color: var(--ink-2); max-width: 620px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--brand-soft); color: var(--brand-dark);
+  font-size: .8rem; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+  margin-bottom: 18px; letter-spacing: .01em;
+}
+.hero-stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.hero-stats span {
+  background: #fff; border: 1px solid var(--line); border-radius: 999px;
+  padding: 7px 14px; font-size: .86rem; color: var(--ink-2); box-shadow: var(--shadow);
+}
+.hero-stats b { color: var(--brand); }
+
+/* cards */
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.card h3 { margin-top: 0; }
+.tool-card { display: flex; flex-direction: column; transition: transform .15s ease, box-shadow .15s ease; }
+.tool-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(16, 24, 40, .10); text-decoration: none; }
+.tool-card .icon {
+  width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+  background: var(--brand-soft); color: var(--brand-dark); font-size: 21px; margin-bottom: 14px;
+}
+.tool-card h3 { color: var(--ink); font-size: 1.06rem; margin-bottom: .35em; }
+.tool-card p { color: var(--muted); font-size: .92rem; margin-bottom: 1em; }
+.tool-card .go { margin-top: auto; font-size: .88rem; font-weight: 700; color: var(--brand); }
+
+/* calculator */
+.calc {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 20px; align-items: start;
+  margin: 26px 0 10px;
+}
+@media (max-width: 860px) { .calc { grid-template-columns: 1fr; } }
+.panel {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.panel h2, .panel h3 { margin-top: 0; }
+.field { margin-bottom: 15px; }
+.field:last-child { margin-bottom: 0; }
+.field label, .field .label { display: block; font-size: .88rem; font-weight: 700; color: var(--ink-2); margin-bottom: 6px; }
+.field .hint { font-size: .78rem; color: var(--muted); font-weight: 500; margin-top: 4px; display: block; }
+.input-row { display: flex; gap: 8px; align-items: stretch; }
+input[type="number"], input[type="text"], select, textarea {
+  width: 100%; font: inherit; font-size: .95rem; color: var(--ink);
+  background: #fff; border: 1px solid #cfd8e3; border-radius: 10px; padding: 11px 12px;
+  outline: none; transition: border-color .12s, box-shadow .12s;
+}
+input[type="number"]:focus, input[type="text"]:focus, select:focus, textarea:focus {
+  border-color: var(--brand); box-shadow: 0 0 0 3px rgba(15, 118, 110, .12);
+}
+.input-row .unit {
+  display: grid; place-items: center; padding: 0 12px; background: #f1f5f9;
+  border: 1px solid #cfd8e3; border-left: 0; border-radius: 0 10px 10px 0; font-size: .85rem; color: var(--muted);
+}
+.input-row input { border-radius: 10px 0 0 10px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 520px) { .two-col { grid-template-columns: 1fr; } }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button {
+  font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer;
+  border: 1px solid #cfd8e3; background: #fff; color: var(--ink-2);
+  border-radius: 999px; padding: 6px 12px;
+}
+.seg button:hover { border-color: var(--brand); color: var(--brand-dark); }
+.seg button.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+/* results */
+.result-hero {
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; border-radius: 14px; padding: 20px; margin-bottom: 14px;
+}
+.result-hero .k { font-size: .82rem; opacity: .85; font-weight: 600; }
+.result-hero .v { font-size: clamp(1.7rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.2; }
+.result-hero .sub { font-size: .86rem; opacity: .9; margin-top: 4px; }
+.result-hero.bad { background: linear-gradient(135deg, #b91c1c, #991b1b); }
+.result-hero.warn { background: linear-gradient(135deg, #b45309, #92400e); }
+.rows { border-top: 1px solid var(--line); }
+.row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.row .k { color: var(--muted); }
+.row .v { font-weight: 700; font-variant-numeric: tabular-nums; }
+.row.total { font-size: 1rem; }
+.row.total .v { color: var(--brand-dark); }
+.row.neg .v { color: var(--danger); }
+.badge { display: inline-block; font-size: .74rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+.badge.ok { background: #dcfce7; color: var(--ok); }
+.badge.bad { background: #fee2e2; color: var(--danger); }
+.badge.warn { background: var(--accent-soft); color: #b45309; }
+.note { font-size: .82rem; color: var(--muted); background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px; padding: 12px 14px; }
+.note.warn { background: #fffaf0; border-color: #f5d9a8; color: #8a5a08; }
+.btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 6px; justify-content: center;
+  font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer;
+  border: 1px solid var(--brand); background: var(--brand); color: #fff;
+  border-radius: 10px; padding: 10px 16px;
+}
+.btn:hover { background: var(--brand-dark); text-decoration: none; }
+.btn.ghost { background: #fff; color: var(--brand-dark); }
+.btn.ghost:hover { background: var(--brand-soft); }
+.btn:disabled { opacity: .5; cursor: default; }
+
+/* gauge / meter */
+.meter { height: 10px; background: #e9eef4; border-radius: 999px; overflow: hidden; margin: 8px 0 6px; }
+.meter > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; transition: width .2s; }
+.meter.over > i { background: linear-gradient(90deg, #f59e0b, #dc2626); }
+
+/* prose */
+.prose { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 4vw, 40px); box-shadow: var(--shadow); }
+.prose h2 { margin-top: 2em; padding-top: .2em; }
+.prose h2:first-of-type { margin-top: 1.2em; }
+.prose h3 { color: var(--ink); }
+.prose table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 1em 0 1.4em; }
+.prose th, .prose td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+.prose th { background: #f3f7f6; font-weight: 700; }
+.prose blockquote { margin: 1.2em 0; padding: 12px 16px; background: var(--brand-soft); border-left: 3px solid var(--brand); border-radius: 0 10px 10px 0; }
+.prose blockquote p:last-child { margin-bottom: 0; }
+.prose .toc { background: #f8fafc; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; font-size: .9rem; }
+.prose .toc ol { margin: 0; }
+
+/* misc sections */
+.section { padding: 44px 0; }
+.section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.section-title h2 { margin: 0; }
+.section-title a { font-size: .88rem; font-weight: 700; }
+.faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details[open] summary { margin-bottom: 8px; }
+.faq p:last-child { margin-bottom: 0; }
+.breadcrumb { font-size: .84rem; color: var(--muted); padding: 18px 0 0; }
+.breadcrumb a { color: var(--muted); }
+.updated { font-size: .82rem; color: var(--muted); }
+
+/* footer */
+.site-footer { margin-top: 60px; background: #0e1726; color: #cbd5e1; padding: 44px 0 30px; font-size: .9rem; }
+.site-footer a { color: #e2e8f0; }
+.site-footer a:hover { color: #fff; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
+@media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 22px; } }
+.site-footer .logo { color: #fff; }
+.site-footer .logo small { color: #94a3b8; }
+.site-footer ul { list-style: none; padding: 0; margin: 0; }
+.site-footer li { margin-bottom: 8px; }
+.site-footer h4 { color: #fff; font-size: .9rem; letter-spacing: .02em; }
+.footer-bottom { border-top: 1px solid #1e293b; margin-top: 30px; padding-top: 18px; color: #94a3b8; font-size: .82rem; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* utilities */
+.mt-0 { margin-top: 0 !important; }
+.center { text-align: center; }
+.muted { color: var(--muted); }
+.small { font-size: .86rem; }
+.nowrap { white-space: nowrap; }
+.skip { position: absolute; left: -9999px; }
+@media print { .site-header, .site-footer, .btns { display: none; } body { background: #fff; } }
+
+/* 검수기 하이라이트 · 칩 */
+.preview {
+  background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px;
+  padding: 12px 14px; font-size: .95rem; line-height: 1.95; min-height: 52px; word-break: break-all;
+}
+.preview mark {
+  background: #fef3c7; color: #92400e; padding: 1px 2px; border-radius: 4px; font-weight: 700;
+}
+.preview mark.bad {
+  background: #fee2e2; color: #b91c1c; text-decoration: underline wavy #dc2626;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips .badge { font-size: .8rem; padding: 4px 10px; font-weight: 700; }
+.chips .badge small { font-weight: 600; }
+
+/* 숫자 입력 스피너 정리 */
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+/* 작은 화면 보정 */
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  .hero { padding: 36px 0 22px; }
+  .panel { padding: 18px; }
+  .result-hero { padding: 16px; }
+  .prose { padding: 18px; }
+  .site-header .wrap { height: 58px; }
+  .nav { top: 58px; }
+}
+
+/* 좁은 화면에서 표 가로 스크롤 */
+@media (max-width: 620px) {
+  .prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .prose th, .prose td { white-space: nowrap; }
+  .row { font-size: .88rem; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 0 auto; }
+  .btns .btn { flex: 1 1 auto; }
+}
+
+/* 자가진단 체크리스트 */
+.check-overview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .check-overview { grid-template-columns: 1fr; } }
+.check-stat {
+  font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+  background: #fff; border: 1px solid var(--line); border-radius: 14px;
+  padding: 15px 16px; box-shadow: var(--shadow);
+  transition: border-color .15s, transform .15s;
+}
+.check-stat:hover { border-color: var(--brand); transform: translateY(-2px); }
+.check-stat.on { border-color: var(--brand); box-shadow: 0 0 0 2px rgba(15, 118, 110, .16), var(--shadow); }
+.check-stat .t { display: flex; align-items: center; gap: 8px; font-size: .84rem; font-weight: 700; color: var(--ink-2); }
+.check-stat .t .n { margin-left: auto; font-size: .74rem; font-weight: 700; color: var(--brand-dark); background: var(--brand-soft); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.check-stat .score { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.check-stat .score b { font-size: 1.42rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+.check-stat .meter { display: block; margin: 10px 0 6px; }
+.check-stat .sub { display: block; font-size: .78rem; color: var(--muted); }
+
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 24px; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.tabs [role="tab"] {
+  font: inherit; font-size: .92rem; font-weight: 700; cursor: pointer;
+  color: var(--ink-2); background: #eef2f6; border: 1px solid var(--line); border-bottom: 0;
+  border-radius: 12px 12px 0 0; padding: 11px 16px;
+}
+.tabs [role="tab"]:hover { color: var(--brand-dark); }
+.tabs [role="tab"][aria-selected="true"] { background: #fff; color: var(--brand-dark); box-shadow: inset 0 3px 0 var(--brand); }
+.tabs [role="tab"] .cnt { margin-left: 6px; font-size: .76rem; color: var(--muted); }
+.tabs [role="tab"][aria-selected="true"] .cnt { color: var(--brand); }
+.tab-panel { display: none; }
+.tab-panel.on { display: block; }
+
+.checklist { list-style: none; padding: 0; margin: 14px 0 0; }
+.checklist li[data-key] { margin: 0; border-bottom: 1px solid var(--line); }
+.checklist li[data-key]:last-child { border-bottom: 0; }
+.check-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 2px; cursor: pointer; }
+.check-item input[type="checkbox"] { flex: 0 0 auto; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--brand); cursor: pointer; }
+.check-text { display: block; min-width: 0; }
+.check-text b { display: block; font-size: .94rem; font-weight: 700; line-height: 1.5; color: var(--ink); }
+.check-text small { display: block; margin-top: 3px; font-size: .8rem; line-height: 1.55; }
+.check-item input:checked + .check-text b { color: var(--brand-dark); }
+.check-item input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+.check-actions { list-style: none; padding: 0; margin: 8px 0 0; }
+.check-actions li { margin: 0 0 8px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: #f8fafc; }
+.check-actions .act-t { display: block; font-size: .88rem; font-weight: 700; color: var(--ink); line-height: 1.45; }
+.check-actions p { margin: 4px 0 8px; font-size: .83rem; color: var(--ink-2); line-height: 1.55; }
+.act-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.act-links a { font-size: .79rem; font-weight: 700; color: var(--brand-dark); border: 1px solid var(--brand); border-radius: 999px; padding: 4px 10px; background: #fff; }
+.act-links a:hover { background: var(--brand-soft); text-decoration: none; }
+.all-good { border: 1px dashed #9fd3cc; background: var(--brand-soft); color: var(--brand-dark); border-radius: 12px; padding: 12px 14px; font-size: .86rem; font-weight: 600; line-height: 1.55; }
+
+.rel-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.rel-links a {
+  display: inline-flex; align-items: center; font-size: .82rem; font-weight: 700;
+  color: var(--brand-dark); background: #fff; border: 1px solid var(--line);
+  border-radius: 10px; padding: 7px 11px; box-shadow: var(--shadow);
+}
+.rel-links a:hover { border-color: var(--brand); background: var(--brand-soft); text-decoration: none; }
+
+/* 체크리스트 유도 배너 */
+.cta-banner {
+  display: flex; align-items: center; gap: 14px; margin-top: 22px; padding: 18px 22px;
+  border-radius: var(--radius); background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; box-shadow: var(--shadow);
+}
+.cta-banner:hover { text-decoration: none; filter: brightness(1.06); }
+.cta-banner .ic { flex: 0 0 auto; font-size: 1.5rem; line-height: 1; }
+.cta-banner .body { flex: 1 1 auto; min-width: 0; }
+.cta-banner b { display: block; font-size: .98rem; line-height: 1.4; letter-spacing: -.01em; }
+.cta-banner small { display: block; margin-top: 2px; font-size: .82rem; line-height: 1.5; color: #d5efeb; }
+.cta-banner .go { flex: 0 0 auto; font-size: .84rem; font-weight: 800; color: var(--brand-dark); background: #fff; border-radius: 999px; padding: 8px 14px; white-space: nowrap; }
+@media (max-width: 620px) {
+  .cta-banner { flex-wrap: wrap; padding: 16px 18px; gap: 10px; }
+  .cta-banner .go { width: 100%; text-align: center; }
+  .tabs [role="tab"] { padding: 10px 12px; font-size: .86rem; }
+}
+
+/* 무료 사주·오늘의 운세 */
+.date-row { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 8px; }
+.saju-empty { text-align: center; padding: 26px 8px; color: var(--muted); }
+.saju-empty .ic { display: block; font-size: 2.2rem; line-height: 1.2; margin-bottom: 8px; }
+.saju-empty b { display: block; color: var(--ink); font-size: 1.02rem; margin-bottom: 6px; }
+.saju-empty p { margin: 0; font-size: .88rem; line-height: 1.6; }
+.result-hero.saju-hero .v { font-size: clamp(1.28rem, 4.2vw, 1.66rem); }
+.pillars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 4px 0; }
+.pillar { display: flex; flex-direction: column; align-items: center; gap: 1px; background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 4px; text-align: center; }
+.pillar .p-pos { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.pillar .p-gan, .pillar .p-ji { font-size: 1.5rem; font-weight: 800; line-height: 1.28; letter-spacing: 0; }
+.pillar .p-el { font-size: .72rem; color: var(--muted); }
+.pillar .p-hanja { font-size: .7rem; color: #94a3b8; letter-spacing: .02em; }
+.pillar.off .p-gan, .pillar.off .p-ji { color: #cbd5e1; }
+.el-wood { color: #15803d; }
+.el-fire { color: #dc2626; }
+.el-earth { color: #b45309; }
+.el-metal { color: #64748b; }
+.el-water { color: #1d4ed8; }
+.el-bars { display: flex; flex-direction: column; gap: 10px; }
+.el-row { display: grid; grid-template-columns: 122px minmax(0, 1fr) 92px; gap: 10px; align-items: center; }
+.el-name { display: flex; align-items: baseline; gap: 6px; font-size: .88rem; }
+.el-name b { font-size: 1.05rem; }
+.el-name small { font-size: .72rem; font-weight: 500; }
+.el-meter { display: block; height: 12px; background: #eef2f6; border-radius: 999px; overflow: hidden; }
+.el-meter > i { display: block; height: 100%; border-radius: 999px; transition: width .25s; }
+.el-cnt { text-align: right; font-size: .86rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.el-cnt small { font-weight: 500; }
+.el-row.zero .el-cnt { color: var(--danger); }
+.mini-card { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #f8fafc; }
+.mini-card b { display: block; font-size: .86rem; margin-bottom: 4px; color: var(--ink); }
+.mini-card p { margin: 0; font-size: .84rem; color: var(--ink-2); line-height: 1.62; }
+.mini-card.strong { border-left: 3px solid var(--brand); }
+.mini-card.weak { border-left: 3px solid var(--accent); }
+.talent-cards { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+.talent-card { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; background: #f8fafc; }
+.talent-card.top { border-color: var(--brand); background: #f0faf8; box-shadow: 0 0 0 2px rgba(15, 118, 110, .12); }
+.tc-head { display: flex; gap: 10px; align-items: flex-start; }
+.tc-icon { font-size: 1.3rem; line-height: 1.3; }
+.tc-head b { font-size: .98rem; margin-right: 6px; }
+.tc-pct { font-size: .78rem; color: var(--muted); margin-top: 2px; }
+.tc-pct b { color: var(--brand-dark); }
+.tc-bar { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin: 8px 0; }
+.tc-bar > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; }
+.talent-card p { font-size: .86rem; margin: 0 0 8px; line-height: 1.65; }
+.talent-card .tc-fit { font-size: .8rem; color: var(--ink-2); }
+.god-bars { display: flex; flex-direction: column; gap: 8px; }
+.god-row { display: grid; grid-template-columns: 156px minmax(0, 1fr) 46px; gap: 10px; align-items: center; }
+.god-name { font-size: .86rem; font-weight: 700; }
+.god-name small { font-weight: 500; font-size: .72rem; }
+.god-cnt { text-align: right; font-size: .84rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.today-box .meter { margin: 8px 0 0; }
+.today-score-row { display: flex; align-items: center; gap: 10px; }
+.today-score-row .big { font-size: clamp(1.8rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.15; color: var(--brand-dark); }
+.fstars { letter-spacing: 1px; font-size: .95rem; }
+.fstars span { color: #d7dee7; }
+.fstars span.on { color: #f59e0b; }
+.luck-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.luck-card { background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }
+.luck-card .luck-k { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.luck-card b { font-size: 1.02rem; }
+.luck-card small { font-size: .74rem; }
+.luck-swatch { width: 30px; height: 30px; border-radius: 999px; border: 1px solid rgba(0, 0, 0, .12); margin: 4px 0 2px; }
+.luck-num { display: inline-grid; place-items: center; min-width: 42px; height: 42px; padding: 0 8px; border-radius: 12px; background: var(--brand-soft); color: var(--brand-dark); font-size: 1.4rem; font-weight: 800; margin: 2px 0; }
+@media (max-width: 760px) {
+  .luck-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .el-row { grid-template-columns: 98px minmax(0, 1fr) 72px; }
+  .el-name small { display: none; }
+  .god-row { grid-template-columns: 118px minmax(0, 1fr) 40px; }
+  .pillars { gap: 6px; }
+  .pillar { padding: 10px 3px; }
+  .pillar .p-gan, .pillar .p-ji { font-size: 1.3rem; }
+  .row .v[style*="max-width"] { max-width: 62% !important; }
+}
+
+
+/* page-level helpers added for the 2026-12-22 calculator batch */
+.input-row .unit { flex: 0 0 auto; min-width: 44px; white-space: nowrap; }
+.chk { display: flex; align-items: flex-start; gap: 9px; font-size: .88rem; font-weight: 600; color: var(--ink-2); cursor: pointer; margin: 0 0 12px; line-height: 1.5; }
+.chk input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--brand); flex: 0 0 auto; }
+.sub-h { font-size: .82rem; font-weight: 800; color: var(--brand-dark); letter-spacing: .02em; margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.sub-h:first-child { margin-top: 0; }
+.table-wrap { overflow-x: auto; margin: 10px 0 16px; }
+.breakdown { width: 100%; border-collapse: collapse; font-size: .86rem; font-variant-numeric: tabular-nums; }
+.breakdown th, .breakdown td { border-bottom: 1px solid var(--line); padding: 7px 8px; text-align: right; white-space: nowrap; }
+.breakdown th { background: #f3f7f6; font-weight: 700; color: var(--ink-2); }
+.breakdown th:first-child, .breakdown td:first-child { text-align: left; }
+.reason-list { margin: 8px 0 0; padding-left: 1.15em; font-size: .86rem; color: var(--ink-2); }
+.reason-list li { margin-bottom: 4px; }
+.ok-text { color: var(--ok); font-weight: 700; }
+.bad-text { color: var(--danger); font-weight: 700; }
+.warn-text { color: #b45309; font-weight: 700; }
+.src-list { font-size: .84rem; color: var(--muted); line-height: 1.65; }
+.src-list li { margin-bottom: 6px; }
+.faq details { scroll-margin-top: 90px; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+.pill { display: inline-block; font-size: .8rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-dark); }
+.pill.warn { background: var(--accent-soft); color: #b45309; }
+.pill.bad { background: #fee2e2; color: var(--danger); }
+.result-hero .v small { font-size: .5em; font-weight: 700; opacity: .9; }
+.guide-lead { font-size: 1rem; color: var(--ink-2); }
+.toc { margin-bottom: 1.4em; }
+.small-list li { margin-bottom: .3em; }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; font-size: .88rem; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font-weight: 700; text-align: right; }
+@media (max-width: 620px) {
+  .row { flex-wrap: wrap; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 1 auto; max-width: 62%; text-align: right; white-space: normal; overflow-wrap: anywhere; }
+}
+@media (max-width: 560px) {
+  .breakdown { font-size: .8rem; }
+  .breakdown th, .breakdown td { padding: 6px 5px; }
+}
+
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "2027년 기초생활보장 생계·의료·주거·교육급여 선정기준 계산기", "url": "https://autorich.kr/basic-livelihood-2027-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "browserRequirements": "자바스크립트가 켜진 최신 웹 브라우저", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "inLanguage": "ko-KR", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/saju">사주·운세</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › <a href="/#tools">무료 계산기</a> › 기초생활보장 4대 급여 계산기</div>
+  <h1>2027년 기초생활보장 4대 급여 자가진단 계산기</h1>
+  <p class="lead muted" style="max-width:780px">가구원 수와 소득·재산을 넣으면 <b>2027년 기준 중위소득</b>(6.70% 인상, 보건복지부고시 제2026-157호)으로 <b>소득인정액</b>을 계산해 <b>생계·의료·주거·교육급여</b> 자격과 <b>생계급여 예상액</b>, <b>교육급여</b>를 보여줍니다. 2027년 1월 1일 시행 기준입니다.</p>
+
+  <div class="calc">
+    <div class="panel">
+      <h2 style="font-size:1.05rem">가구·소득·재산 입력</h2>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="hh">가구원 수</label>
+          <div class="input-row"><input type="number" id="hh" value="4" min="1" max="10" step="1" inputmode="numeric"><span class="unit">명</span></div>
+        </div>
+        <div class="field">
+          <label for="region">지역 (기본재산액)</label>
+          <select id="region">
+            <option value="seoul">서울 — 기본재산 9,900만 원</option>
+            <option value="gyeonggi">경기 — 8,000만 원</option>
+            <option value="metro">광역시·세종·창원 — 7,700만 원</option>
+            <option value="etc" selected>그 외 지역 — 5,300만 원</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="workIncome">월 근로·사업소득 <span class="hint">세전 · 근로소득 + 사업소득</span></label>
+          <div class="input-row"><input type="number" id="workIncome" value="0" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">근로·사업소득에만 30% 공제가 적용됩니다(아래 공제 유형 선택).</span>
+        </div>
+        <div class="field">
+          <label for="otherIncome">월 기타소득 <span class="hint">재산·공적이전·사적이전·부양비 등</span></label>
+          <div class="input-row"><input type="number" id="otherIncome" value="0" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">공제 없이 그대로 더합니다.</span>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="deductType">소득공제 유형</label>
+          <select id="deductType">
+            <option value="none" selected>기본 — 근로·사업소득의 30%만 공제</option>
+            <option value="youth">청년(34세 이하·대학생) — 60만 원 공제 후 30%</option>
+            <option value="senior">노인(65세 이상)·장애인 등 — 20만 원 공제 후 30%</option>
+            <option value="rehab">장애인 직업재활 등 — 20만 원 공제 후 50%</option>
+          </select>
+          <span class="hint">둘 이상 해당하면 가장 유리한 하나만 적용합니다.</span>
+        </div>
+        <div class="field">
+          <label for="expense">월 가구특성별 지출비용</label>
+          <div class="input-row"><input type="number" id="expense" value="0" min="0" step="10000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">장애인연금·장애수당, 한부모 아동양육비, 6개월 이상 의료비 등.</span>
+        </div>
+      </div>
+
+      <h2 style="font-size:1.05rem;margin-top:22px">재산 정보</h2>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="housingKind">주거용재산 구분</label>
+          <select id="housingKind">
+            <option value="own" selected>자가·기타 (입력값 그대로)</option>
+            <option value="rent">임차보증금 (전세·월세 보증금 × 0.95)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="housingAsset">주거용재산 가액</label>
+          <div class="input-row"><input type="number" id="housingAsset" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">한도액 초과분은 일반재산으로 보아 4.17%를 적용합니다.</span>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="generalAsset">일반재산 가액 <span class="hint">토지·건축물·상가·회원권 등</span></label>
+          <div class="input-row"><input type="number" id="generalAsset" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="financeAsset">금융재산 가액 <span class="hint">현금·예금·주식 등</span></label>
+          <div class="input-row"><input type="number" id="financeAsset" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">보험 해약환급금·주택청약저축은 제외. 생활준비금 500만 원 공제.</span>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="longSaving">장기금융저축 <span class="hint">3년 이상 · 연 500만·총 1,500만 한도</span></label>
+          <div class="input-row"><input type="number" id="longSaving" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="debt">부채</label>
+          <div class="input-row"><input type="number" id="debt" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">임대보증금·금융회사 대출 등. 기본재산액과 함께 차감합니다.</span>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="carType">자동차 구분</label>
+          <select id="carType">
+            <option value="none" selected>자동차 없음</option>
+            <option value="full">원칙 — 차량가액 100% 환산</option>
+            <option value="exception">별표2 예외 — 4.17% 환산 (2000cc 미만 노후차·전기차 등)</option>
+            <option value="exempt">재산가액 0원 — 장애인 본인 이동용·생업용 등</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="carValue">자동차 차량가액</label>
+          <div class="input-row"><input type="number" id="carValue" value="0" min="0" step="1000000" inputmode="numeric"><span class="unit">원</span></div>
+        </div>
+      </div>
+
+      <h2 style="font-size:1.05rem;margin-top:22px">교육급여용 학생 수</h2>
+      <div class="two-col">
+        <div class="field">
+          <label for="elem">초등학생 수</label>
+          <div class="input-row"><input type="number" id="elem" value="0" min="0" max="5" step="1" inputmode="numeric"><span class="unit">명</span></div>
+        </div>
+        <div class="field">
+          <label for="mid">중학생 수</label>
+          <div class="input-row"><input type="number" id="mid" value="0" min="0" max="5" step="1" inputmode="numeric"><span class="unit">명</span></div>
+        </div>
+      </div>
+      <div class="field">
+        <label for="high">고등학생 수</label>
+        <div class="input-row"><input type="number" id="high" value="0" min="0" max="5" step="1" inputmode="numeric"><span class="unit">명</span></div>
+        <span class="hint">2027 교육활동지원비: 초 513,000원 · 중 714,000원 · 고 945,000원 (연 1회, 2027년 3월 1일부터 적용).</span>
+      </div>
+    </div>
+
+    <div class="panel" id="resultPanel">
+      <div class="result-hero" id="rHero">
+        <div class="k">2027년 생계급여 예상액 (월) <span class="badge" id="rStatusBadge" style="background:rgba(255,255,255,.18);color:#fff">—</span></div>
+        <div class="v" id="rBenefit">—</div>
+        <div class="sub">소득인정액 <b id="rIncomeTop">—</b> · 생계급여 선정기준 <b id="rStd32Top">—</b></div>
+      </div>
+
+      <div class="rows">
+        <div class="row"><span class="k">2027 기준 중위소득 (<span id="rHhLabel">—</span>인 가구)</span><span class="v" id="rMedian">—</span></div>
+        <div class="row"><span class="k">소득평가액</span><span class="v" id="rIncomeEval">—</span></div>
+        <div class="row"><span class="k">재산의 소득환산액</span><span class="v" id="rAssetConv">—</span></div>
+        <div class="row total"><span class="k">소득인정액 (월)</span><span class="v" id="rIncomeTotal">—</span></div>
+        <div class="row"><span class="k">생계급여 기준 (중위 32%)</span><span class="v"><span id="rStd32">—</span> <span class="badge" id="rBadge32">—</span></span></div>
+        <div class="row"><span class="k">의료급여 기준 (중위 40%)</span><span class="v"><span id="rStd40">—</span> <span class="badge" id="rBadge40">—</span></span></div>
+        <div class="row"><span class="k">주거급여 기준 (중위 48%)</span><span class="v"><span id="rStd48">—</span> <span class="badge" id="rBadge48">—</span></span></div>
+        <div class="row"><span class="k">교육급여 기준 (중위 50%)</span><span class="v"><span id="rStd50">—</span> <span class="badge" id="rBadge50">—</span></span></div>
+        <div class="row"><span class="k">생계급여 예상 월액 (기준 − 소득인정액)</span><span class="v" id="rBenefit2">—</span></div>
+        <div class="row"><span class="k">교육급여 예상 교육활동지원비 (연)</span><span class="v" id="rEdu">—</span></div>
+        <div class="row"><span class="k">차상위계층 기준 (중위 50%)</span><span class="v" id="rCha">—</span></div>
+      </div>
+
+      <p class="note" id="rNote" style="margin-top:12px">값을 입력하면 계산 근거와 주의사항을 함께 보여줍니다.</p>
+      <div class="btns">
+        <button type="button" class="btn" id="copyResult">결과 복사</button>
+        <a class="btn ghost" href="#table2027">2027년 기준표</a>
+        <a class="btn ghost" href="#guide">가이드</a>
+      </div>
+      <p class="note" style="margin-top:14px">모든 금액은 <b>2027년 1월 1일 시행 기준의 참고용 추정치</b>입니다. 실제 수급 자격과 급여액은 읍·면·동 행정복지센터의 소득·재산 조사, 부양의무자 확인, 가구특성별 지출비용 심사로 확정됩니다.</p>
+    </div>
+  </div>
+
+  <section class="section" id="table2027" style="padding-left:0;padding-right:0;padding-bottom:10px">
+    <div class="section-title">
+      <h2>2027년 기준 중위소득·급여별 선정기준 (1~7인)</h2>
+      <a href="#main">맨 위로 ↑</a>
+    </div>
+    <div class="panel">
+      <div class="table-wrap">
+        <table class="breakdown" id="medianTable">
+          <thead><tr><th>가구원 수</th><th>기준 중위소득 (100%)</th><th>생계급여 32%</th><th>의료급여 40%</th><th>주거급여 48%</th><th>교육급여 50%</th></tr></thead>
+          <tbody>
+            <tr><td><b>1인</b></td><td>2,736,042</td><td>875,533</td><td>1,094,417</td><td>1,313,300</td><td>1,368,021</td></tr>
+            <tr><td><b>2인</b></td><td>4,480,645</td><td>1,433,806</td><td>1,792,258</td><td>2,150,710</td><td>2,240,323</td></tr>
+            <tr><td><b>3인</b></td><td>5,718,091</td><td>1,829,789</td><td>2,287,236</td><td>2,744,684</td><td>2,859,046</td></tr>
+            <tr><td><b>4인</b></td><td>6,929,885</td><td>2,217,563</td><td>2,771,954</td><td>3,326,345</td><td>3,464,943</td></tr>
+            <tr><td><b>5인</b></td><td>8,063,019</td><td>2,580,166</td><td>3,225,208</td><td>3,870,249</td><td>4,031,510</td></tr>
+            <tr><td><b>6인</b></td><td>9,129,201</td><td>2,921,344</td><td>3,651,680</td><td>4,382,016</td><td>4,564,601</td></tr>
+            <tr><td><b>7인</b></td><td>10,152,665</td><td>3,248,853</td><td>4,061,066</td><td>4,873,279</td><td>5,076,333</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">8인 이상 가구의 기준 중위소득은 7인 기준 중위소득(10,152,665원)에 1인 증가분 1,023,464원을 더해 계산합니다(7인 − 6인). 보건복지부고시 제2026-157호(2026.7.29, 2027.1.1 시행)·보건복지부 기준 중위소득 고시, 교육부고시 제2026-21호(교육급여 50%, 7인 5,076,333원)와 일치합니다.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-left:0;padding-right:0;padding-bottom:10px">
+    <div class="section-title">
+      <h2>내 재산 소득환산 내역</h2>
+      <a href="#main">맨 위로 ↑</a>
+    </div>
+    <div class="panel">
+      <div class="table-wrap">
+        <table class="breakdown" id="assetTable">
+          <thead><tr><th>재산 종류</th><th>환산율(월)</th><th>과세대상 금액</th><th>월 소득환산액</th></tr></thead>
+          <tbody id="assetTableBody"><tr><td colspan="4" class="muted">값을 입력하면 내역이 표시됩니다.</td></tr></tbody>
+        </table>
+      </div>
+      <p class="note">기본재산액과 부채는 주거용재산(한도 내) → 일반재산 → 금융재산 순으로 차감합니다. 금융재산은 생활준비금 500만 원과 장기금융저축(연 500만·총 1,500만 원 한도)을 먼저 뺀 뒤 환산합니다. 자동차는 기본재산액·부채를 차감하지 않습니다.</p>
+    </div>
+  </section>
+
+  <article class="prose" id="guide">
+    <h2>1. 2027년 기준 중위소득, 역대 최대 6.70% 인상</h2>
+    <p>2027년 기준 중위소득은 2026년 7월 28일 제80차 중앙생활보장위원회 의결로 6.70% 인상됐습니다. 2015년 기준 중위소득 제도가 시작된 뒤 가장 높은 인상률입니다. 4인 가구 기준으로 2026년 6,494,738원에서 43만 5,147원 오른 <b>6,929,885원</b>이고, 1인 가구는 2,564,238원에서 17만 1,804원 오른 <b>2,736,042원</b>입니다. 급여별 선정기준 비율은 2026년과 같은 생계급여 32%·의료급여 40%·주거급여 48%·교육급여 50%가 유지됐습니다.</p>
+    <ul>
+      <li><b>생계급여 최대 지급액(선정기준 = 최저보장수준):</b> 1인 875,533원, 4인 2,217,563원. 2026년(1인 820,556원·4인 2,078,316원)보다 각각 약 5만 5천 원, 약 14만 원 올랐습니다.</li>
+      <li><b>의료급여:</b> 1인 1,094,417원·4인 2,771,954원 이하.</li>
+      <li><b>주거급여:</b> 1인 1,313,300원·4인 3,326,345원 이하. 임차가구 기준임대료는 2026년 대비 급지·가구원 수별 1만 2천 원~5만 원 인상됩니다.</li>
+      <li><b>교육급여:</b> 1인 1,368,021원·4인 3,464,943원 이하. 교육활동지원비는 평균 4.7% 인상돼 초등 513,000원·중학 714,000원·고등 945,000원(2027년 3월 1일부터).</li>
+    </ul>
+    <p class="muted small">근거: 보건복지부 보도자료 「내년 기준 중위소득 역대 최대 6.7% 인상」(2026.7.28), 보건복지부고시 제2026-157호 「기준 중위소득, 생계급여ㆍ의료급여의 수급자 선정기준 및 최저보장수준」(2026.7.29, 2027.1.1 시행), 교육부고시 제2026-21호 「2027년 교육급여의 선정기준 및 최저보장수준」(2026.9.18), 국토교통부고시 제2026-455호(주거급여 선정기준).</p>
+
+    <h2>2. 4대 급여 — 무엇이 달라지고, 어떻게 받나</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>급여</th><th>선정기준</th><th>지원 내용</th><th>2027년 달라지는 점</th></tr></thead>
+        <tbody>
+          <tr><td><b>생계급여</b></td><td>기준 중위소득 32% 이하</td><td>생계급여액 = 선정기준 − 소득인정액 (매월 현금 지급)</td><td>최대 지급액 1인 875,533원(+54,977원)·4인 2,217,563원(+139,247원)</td></tr>
+          <tr><td><b>의료급여</b></td><td>40% 이하</td><td>1종·2종으로 구분, 입원·외래 본인부담 면제 또는 경감</td><td>선정기준 1인 1,094,417원·4인 2,771,954원</td></tr>
+          <tr><td><b>주거급여</b></td><td>48% 이하</td><td>임차급여(지역·가구원 수별 기준임대료) · 수선유지급여(자가)</td><td>기준임대료 급지·가구원 수별 1만 2천~5만 원 인상</td></tr>
+          <tr><td><b>교육급여</b></td><td>50% 이하</td><td>교육활동지원비(초·중·고), 고교 학비·교과서</td><td>초 513,000원·중 714,000원·고 945,000원 (평균 4.7% 인상, 2027.3.1 시행)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>교육급여는 수급자로 <b>선정된 뒤 교육활동지원비 바우처를 따로 신청</b>해야 받을 수 있습니다. 교육급여는 부양의무자 기준을 적용하지 않습니다. 고등학생은 교육활동지원비 외에 입학금·수업료·교과서비를 추가로 지원받습니다.</p>
+
+    <h2>3. 소득인정액 계산 — 소득은 30% 공제, 재산은 환산율</h2>
+    <p>기초생활보장 수급 여부는 통장에 들어온 월급이 아니라 <b>소득인정액</b>으로 판정합니다. 소득인정액은 소득평가액과 재산의 소득환산액을 더한 값입니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>구분</th><th>계산식</th><th>비고</th></tr></thead>
+        <tbody>
+          <tr><td>소득인정액</td><td>소득평가액 + 재산의 소득환산액</td><td>음수는 0으로 처리</td></tr>
+          <tr><td>소득평가액</td><td>실제소득 − 가구특성별 지출비용 − 근로·사업소득 공제</td><td>근로·사업소득에만 30% 공제. 재산소득·공적이전·사적이전은 공제 없음</td></tr>
+          <tr><td>청년 추가 공제</td><td>34세 이하(19~34세)·대학생: 60만 원 먼저 공제 후 나머지의 30%</td><td>2026년부터 40만 → 60만 원으로 상향</td></tr>
+          <tr><td>노인·장애인 등</td><td>65세 이상·등록장애인 등: 20만 원 공제 후 30%</td><td>장애인 직업재활 소득은 20만 원 공제 후 50%</td></tr>
+          <tr><td>재산의 소득환산액</td><td>(재산 − 기본재산액 − 부채) × 소득환산율</td><td>종류별로 차감 순서가 다름</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>재산 종류별 소득환산율</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>재산 종류</th><th>월 소득환산율</th><th>비고</th></tr></thead>
+        <tbody>
+          <tr><td>주거용재산 (사는 집·전세보증금)</td><td>1.04%</td><td>지역별 한도액 초과분은 일반재산(4.17%)으로 환산</td></tr>
+          <tr><td>일반재산 (토지·건축물·상가 등)</td><td>4.17%</td><td>—</td></tr>
+          <tr><td>금융재산 (현금·예금·주식 등)</td><td>6.26%</td><td>생활준비금 500만 원 + 장기금융저축(연 500만·총 1,500만 한도) 공제 후. 보험 해약환급금·주택청약저축은 제외</td></tr>
+          <tr><td>자동차 (원칙)</td><td>100%</td><td>차량가액 전액이 월 소득. 기본재산액·부채 차감 없음</td></tr>
+          <tr><td>자동차 (별표2 예외)</td><td>4.17%</td><td>2,000cc 미만 + (차령 10년 이상 또는 차량가액 500만 원 미만), 전기·수소차(중형 이하) 등</td></tr>
+          <tr><td>자동차 (재산가액 0원)</td><td>0%</td><td>장애인 본인 이동용 2,000cc 미만 1대, 생업용 자동차 1대 등</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>기본재산액·주거용재산 한도액 (지역별)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>구분</th><th>서울</th><th>경기</th><th>광역시·세종·창원</th><th>그 외 지역</th></tr></thead>
+        <tbody>
+          <tr><td>기본재산액 (공제)</td><td>9,900만 원</td><td>8,000만 원</td><td>7,700만 원</td><td>5,300만 원</td></tr>
+          <tr><td>주거용재산 인정 한도액</td><td>1억 7,200만 원</td><td>1억 5,100만 원</td><td>1억 4,600만 원</td><td>1억 1,200만 원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">재산 환산율·기본재산액·주거용재산 한도액은 2026년 고시(보건복지부고시 제2025-204호) 기준입니다. 2027년 개정 고시는 2026년 12월 25일 기준 확인되지 않아 같은 값을 적용했습니다(확인 필요). 주택 전월세보증금은 계약서 보증금 × 0.95(원 미만 버림)를 재산가액으로 봅니다.</p>
+
+    <h2>4. 계산 예시 두 가지</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>사례</th><th>계산</th><th>판정</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><b>A. 서울 1인, 월 근로소득 150만 원, 전세보증금 1억 원</b></td>
+            <td>소득평가액 150만 × 70% = 105만 원. 전세보증금 1억 × 0.95 = 9,500만 원 → 한도(1억 7,200만) 이내, 기본재산액 9,900만 원으로 전액 차감 → 환산액 0. 소득인정액 1,050,000원.</td>
+            <td>생계 기준(875,533원) 초과, 의료 기준(1,094,417원) 이하 → <b>의료·주거·교육급여 대상 가능</b></td>
+          </tr>
+          <tr>
+            <td><b>B. 서울 4인, 월 근로소득 200만 원, 일반재산 1억 원, 금융재산 1,000만 원</b></td>
+            <td>소득평가액 200만 × 70% = 140만 원. 일반재산 1억 − 기본재산액 9,900만 = 100만 × 4.17% = 41,700원. 금융재산 1,000만 − 생활준비금 500만 = 500만 × 6.26% = 31만 3천 원. 소득인정액 1,400,000 + 41,700 + 313,000 = 1,754,700원.</td>
+            <td>생계 기준 2,217,563원 이하 → <b>생계급여 예상 월 462,863원</b> (2,217,563 − 1,754,700)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">계산을 이해하기 위한 가정 예시입니다. 실제 판정은 가구특성별 지출비용, 자동차·부채·재산 종류, 주거급여 급지, 상세한 소득·재산 조사에 따라 달라집니다.</p>
+
+    <h2>5. 신청 방법과 부양의무자 기준</h2>
+    <ul>
+      <li><b>신청처:</b> 주민등록 주소지 읍·면·동 행정복지센터 방문 또는 복지로(bokjiro.go.kr) 온라인 신청. 연중 수시 신청하며, 통합급여(생계·의료·주거·교육)로 신청하면 선정기준에 맞는 급여를 함께 받을 수 있습니다.</li>
+      <li><b>문의:</b> 보건복지상담센터 129, 각 시·군·구 복지담당 부서.</li>
+      <li><b>부양의무자 기준:</b> 생계급여는 2021년 10월 1일 이후 부양의무자 기준이 폐지됐습니다. 다만 부양의무자의 연소득이 1억 3,000만 원을 초과하거나 일반재산이 12억 원을 초과하면 생계급여 대상에서 제외됩니다. 주거급여·교육급여는 부양의무자 기준을 적용하지 않고, 의료급여는 부양의무자 기준이 남아 있습니다.</li>
+      <li><b>차상위계층:</b> 기준 중위소득 50% 이하이면서 소득·재산 조건을 충족하면 차상위계층으로 각종 감면·지원을 받을 수 있습니다. 교육급여 선정기준과 50%로 금액은 같지만, 소득·재산 산정 방식은 별도 고시에 따라 다소 다릅니다.</li>
+    </ul>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details><summary>월급이 200만 원인데 4인 가구 생계급여를 받을 수 있나요?</summary><p>월급만 보지 않습니다. 근로소득 30% 공제와 가구특성별 지출비용을 뺀 소득평가액에 재산의 소득환산액을 더해 소득인정액을 구하고, 2027년 4인 기준 2,217,563원 이하이면 대상입니다. 재산이 많으면 환산액 때문에 기준을 넘을 수 있습니다. 위 계산기에 소득과 재산을 직접 넣어 확인해 보세요.</p></details>
+      <details><summary>전세보증금도 재산에 들어가나요?</summary><p>네. 전월세 보증금은 계약서 보증금 × 0.95를 재산가액으로 봅니다. 다만 주거용재산은 지역별 한도액까지 1.04%의 낮은 환산율을 적용하고, 기본재산액(서울 9,900만 원 등)으로 먼저 차감하므로 보증금 대부분이 기본재산액 안에 들어가는 경우가 많습니다.</p></details>
+      <details><summary>2027년에는 기준이 얼마나 올랐나요?</summary><p>기준 중위소득이 6.70% 인상됐습니다. 4인 가구 생계급여 선정기준은 2026년 2,078,316원에서 2027년 2,217,563원으로 14만 원 가까이 올랐고, 생계급여 최대 지급액도 같은 금액입니다.</p></details>
+      <details><summary>교육급여는 어떻게 신청하나요?</summary><p>읍·면·동 행정복지센터에서 기초생활보장(교육급여)을 신청합니다. 수급자로 선정된 뒤에는 교육활동지원비를 받기 위해 온라인으로 바우처를 따로 신청해야 합니다. 2027년 금액은 초 513,000원·중 714,000원·고 945,000원이고, 학년도가 시작되는 2027년 3월 1일부터 적용됩니다.</p></details>
+      <details><summary>부모가 재산이 있으면 생계급여를 못 받나요?</summary><p>생계급여는 부양의무자 기준이 폐지돼 원칙적으로 부모의 재산 때문에 탈락하지 않습니다. 다만 부양의무자의 연소득이 1억 3,000만 원을 넘거나 일반재산이 12억 원을 넘으면 제외됩니다. 의료급여는 부양의무자 기준이 적용되고, 주거·교육급여는 적용하지 않습니다.</p></details>
+      <details><summary>이 계산 결과로 바로 수급자가 되나요?</summary><p>아니요. 이 페이지는 공개된 2027년 기준으로 계산하는 참고용 자가진단 도구입니다. 실제 수급 자격과 급여액은 읍·면·동의 소득·재산 조사와 확인 절차를 거쳐 결정됩니다.</p></details>
+    </div>
+
+    <h2>기준 시점과 공식 출처</h2>
+    <ul class="src-list">
+      <li>보건복지부, 「내년 기준 중위소득 역대 최대 6.7% 인상…‘K자형 양극화’ 대응」(2026.7.28) — 제80차 중앙생활보장위원회 의결.</li>
+      <li>보건복지부고시 제2026-157호 「기준 중위소득, 생계급여ㆍ의료급여의 수급자 선정기준 및 최저보장수준」(2026.7.29, 2027.1.1 시행).</li>
+      <li>교육부고시 제2026-21호 「2027년 교육급여의 선정기준 및 최저보장수준」(2026.9.18) — 교육활동지원비 초 513,000원·중 714,000원·고 945,000원, 2027.3.1 시행.</li>
+      <li>국토교통부고시 제2026-455호(주거급여 선정기준·기준임대료 2027) 및 보건복지부 2027년 주거급여 관련 고시.</li>
+      <li>보건복지부고시 제2025-204호(2026년 기본재산액·소득환산율·주거용재산 한도액) — 2027년 개정 고시는 확인 필요.</li>
+      <li>국민기초생활 보장법 제5조·제6조·제12조, 같은 법 시행령 제5조(소득평가액)·제5조의4(재산의 소득환산액).</li>
+    </ul>
+    <p class="muted small">기준 시점: 2026년 12월 25일. 이 페이지의 계산 결과는 입력값을 공개된 기준에 대입한 참고용 추정치이며, 법적 효력이 있는 결정이 아닙니다. 실제 수급 여부와 급여액은 관할 읍·면·동 행정복지센터의 조사·심사로 확정됩니다.</p>
+
+    <h2>함께 보면 좋은 계산기·가이드</h2>
+    <div class="rel-links">
+      <a href="/guide/housing-benefit-2026">주거급여 총정리</a>
+      <a href="/guide/government-subsidy-checklist-2027">2027년 지원금 신청 체크리스트</a>
+      <a href="/single-parent-support-calculator">한부모·조손 지원금 계산기</a>
+      <a href="/basic-pension-calculator">기초연금·국민연금 계산기</a>
+      <a href="/youth-future-savings-calculator">청년미래적금 만기 계산기</a>
+      <a href="/national-employment-support-2027-calculator">국민취업지원제도 계산기</a>
+    </div>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서, 그리고 살림을 챙기는 가정을 위한 무료 생활·수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="/contact">사이트 문의 페이지</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+          <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+          <li><a href="/consignment-margin">위탁 마진·MOQ 역산기</a></li>
+          <li><a href="/seller-vat-calculator">셀러 부가세 예상 계산기</a></li>
+          <li><a href="/settlement-cashflow-calculator">정산금·운전자본 계산기</a></li>
+          <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+          <li><a href="/product-name-checker">상품명 금칙어 검수기</a></li>
+          <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+          <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+          <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+          <li><a href="/saju">무료 사주·오늘의 운세</a></li>
+          <li><a href="/unemployment-benefit-calculator">실업급여·조기재취업수당 계산기</a></li>
+          <li><a href="/childcare-benefit-calculator">육아휴직·부모급여·아동수당 계산기</a></li>
+          <li><a href="/childcare-leave-calculator">육아휴직 급여 계산기(6+6)</a></li>
+          <li><a href="/single-parent-support-calculator">한부모·조손 지원금 계산기</a></li>
+          <li><a href="/basic-pension-calculator">기초연금·국민연금·피부양자 체크</a></li>
+          <li><a href="/working-parent-tax-calculator">워킹맘 연말정산 시뮬레이터</a></li>
+          <li><a href="/year-end-tax-calculator">연말정산 환급액 계산기</a></li>
+          <li><a href="/severance-pay-calculator">퇴직금·퇴직소득세 실수령 계산기</a></li>
+          <li><a href="/mortgage-dsr-calculator">주담대 월 상환액·DSR 한도 계산기</a></li>
+          <li><a href="/youth-future-savings-calculator">청년미래적금 만기 계산기</a></li>
+          <li><a href="/basic-livelihood-2027-calculator">기초생활보장 4대 급여 계산기</a></li>
+          <li><a href="/national-employment-support-2027-calculator">국민취업지원제도 계산기</a></li>
+          <li><a href="/idolbom-2027-calculator">아이돌봄 본인부담 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+          <li><a href="/guide/">실무 가이드</a></li>
+          <li><a href="/checklist">자가진단 체크리스트 (30문항)</a></li>
+          <li><a href="/about">사이트 소개</a></li>
+          <li><a href="/contact">문의하기</a></li>
+          <li><a href="/terms">이용약관</a></li>
+          <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수급·세금은 계약과 정책, 시점에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var t=document.querySelector('.nav-toggle');
+  var n=document.querySelector('.nav');
+  if(t&&n){t.addEventListener('click',function(){n.classList.toggle('open');t.setAttribute('aria-expanded',n.classList.contains('open')?'true':'false');});}
+})();
+</script>
+<script id="calc-core">
+var BL_CONST = {
+  MEDIAN: [0, 2736042, 4480645, 5718091, 6929885, 8063019, 9129201, 10152665],
+  STEP8: 1023464,
+  STD_RATE: { dagye: 0.32, medical: 0.40, housing: 0.48, edu: 0.50 },
+  BASE_ASSET: { seoul: 99000000, gyeonggi: 80000000, metro: 77000000, etc: 53000000 },
+  HOUSING_LIMIT: { seoul: 172000000, gyeonggi: 151000000, metro: 146000000, etc: 112000000 },
+  RATE_HOUSING: 0.0104,
+  RATE_GENERAL: 0.0417,
+  RATE_FINANCE: 0.0626,
+  LIVING_RESERVE: 5000000,
+  LONG_SAVING_CAP: 15000000,
+  EDU: { elem: 513000, mid: 714000, high: 945000 }
+};
+
+function blMedian(hh) {
+  var n = Math.round(Number(hh) || 1);
+  if (n < 1) n = 1;
+  if (n > 10) n = 10;
+  if (n <= 7) return BL_CONST.MEDIAN[n];
+  return BL_CONST.MEDIAN[7] + BL_CONST.STEP8 * (n - 7);
+}
+
+function computeBasicLivelihood(inp) {
+  inp = inp || {};
+  var hh = Math.round(Number(inp.hh) || 1);
+  if (hh < 1) hh = 1;
+  if (hh > 10) hh = 10;
+  var median = blMedian(hh);
+  var region = BL_CONST.BASE_ASSET[inp.region] != null ? inp.region : 'etc';
+  var baseAsset = BL_CONST.BASE_ASSET[region];
+  var housingLimit = BL_CONST.HOUSING_LIMIT[region];
+
+  var work = Math.max(0, Number(inp.workIncome) || 0);
+  var other = Math.max(0, Number(inp.otherIncome) || 0);
+  var expense = Math.max(0, Number(inp.expense) || 0);
+
+  var addDeduct = 0, deductRate = 0.30, deductType = inp.deductType || 'none';
+  if (deductType === 'youth') { addDeduct = 600000; deductRate = 0.30; }
+  else if (deductType === 'senior') { addDeduct = 200000; deductRate = 0.30; }
+  else if (deductType === 'rehab') { addDeduct = 200000; deductRate = 0.50; }
+  else { deductType = 'none'; }
+
+  var workAfter = Math.max(0, work - addDeduct);
+  var workDeduct = work - workAfter * (1 - deductRate);
+  var incomeEval = Math.max(0, workAfter * (1 - deductRate) + other - expense);
+
+  var housingInput = Math.max(0, Number(inp.housingAsset) || 0);
+  var housingAsset = inp.housingKind === 'rent' ? Math.floor(housingInput * 0.95) : housingInput;
+  var general = Math.max(0, Number(inp.generalAsset) || 0);
+  var finance = Math.max(0, Number(inp.financeAsset) || 0);
+  var longSaving = Math.min(Math.max(0, Number(inp.longSaving) || 0), BL_CONST.LONG_SAVING_CAP);
+  var debt = Math.max(0, Number(inp.debt) || 0);
+  var carValue = Math.max(0, Number(inp.carValue) || 0);
+  var carType = inp.carType || 'none';
+
+  var housingIn = Math.min(housingAsset, housingLimit);
+  var housingOver = housingAsset - housingIn;
+  var generalEquiv = general + housingOver;
+  var financeAfterBase = Math.max(0, finance - BL_CONST.LIVING_RESERVE - longSaving);
+  var capacity = baseAsset + debt;
+
+  var dHousing = Math.min(housingIn, capacity);
+  var remaining = capacity - dHousing;
+  var housingTaxable = housingIn - dHousing;
+
+  var dGeneral = Math.min(generalEquiv, remaining);
+  remaining -= dGeneral;
+  var generalTaxable = generalEquiv - dGeneral;
+
+  var dFinance = Math.min(financeAfterBase, remaining);
+  remaining -= dFinance;
+  var financeTaxable = financeAfterBase - dFinance;
+
+  var carRate = 0;
+  if (carType === 'full') carRate = 1;
+  else if (carType === 'exception') carRate = BL_CONST.RATE_GENERAL;
+  else if (carType === 'exempt') carRate = 0;
+
+  var convHousing = Math.round(housingTaxable * BL_CONST.RATE_HOUSING);
+  var convGeneral = Math.round(generalTaxable * BL_CONST.RATE_GENERAL);
+  var convFinance = Math.round(financeTaxable * BL_CONST.RATE_FINANCE);
+  var convCar = Math.round(carValue * carRate);
+  var assetConv = convHousing + convGeneral + convFinance + convCar;
+
+  var incomeTotal = incomeEval + assetConv;
+
+  var std = {
+    dagye: Math.round(median * BL_CONST.STD_RATE.dagye),
+    medical: Math.round(median * BL_CONST.STD_RATE.medical),
+    housing: Math.round(median * BL_CONST.STD_RATE.housing),
+    edu: Math.round(median * BL_CONST.STD_RATE.edu)
+  };
+  var eligible = {
+    dagye: incomeTotal <= std.dagye,
+    medical: incomeTotal <= std.medical,
+    housing: incomeTotal <= std.housing,
+    edu: incomeTotal <= std.edu
+  };
+  var benefit = Math.max(0, std.dagye - incomeTotal);
+
+  var elem = Math.max(0, Math.min(5, Math.round(Number(inp.elem) || 0)));
+  var mid = Math.max(0, Math.min(5, Math.round(Number(inp.mid) || 0)));
+  var high = Math.max(0, Math.min(5, Math.round(Number(inp.high) || 0)));
+  var eduStudents = elem + mid + high;
+  var eduAmount = eligible.edu ? (elem * BL_CONST.EDU.elem + mid * BL_CONST.EDU.mid + high * BL_CONST.EDU.high) : 0;
+
+  return {
+    hh: hh,
+    median: median,
+    region: region,
+    baseAsset: baseAsset,
+    housingLimit: housingLimit,
+    work: work,
+    other: other,
+    expense: expense,
+    deductType: deductType,
+    addDeduct: addDeduct,
+    deductRate: deductRate,
+    workDeduct: workDeduct,
+    incomeEval: incomeEval,
+    housingAsset: housingAsset,
+    housingIn: housingIn,
+    housingOver: housingOver,
+    generalEquiv: generalEquiv,
+    financeAfterBase: financeAfterBase,
+    capacity: capacity,
+    dHousing: dHousing,
+    dGeneral: dGeneral,
+    dFinance: dFinance,
+    housingTaxable: housingTaxable,
+    generalTaxable: generalTaxable,
+    financeTaxable: financeTaxable,
+    carValue: carValue,
+    carType: carType,
+    carRate: carRate,
+    convHousing: convHousing,
+    convGeneral: convGeneral,
+    convFinance: convFinance,
+    convCar: convCar,
+    assetConv: assetConv,
+    incomeTotal: incomeTotal,
+    std: std,
+    eligible: eligible,
+    benefit: benefit,
+    elem: elem,
+    mid: mid,
+    high: high,
+    eduStudents: eduStudents,
+    eduAmount: eduAmount
+  };
+}
+
+if (typeof module !== 'undefined' && module.exports) { module.exports = { computeBasicLivelihood: computeBasicLivelihood, BL_CONST: BL_CONST, blMedian: blMedian }; }
+if (typeof window !== 'undefined') { window.__computeBasicLivelihood = computeBasicLivelihood; window.BL_CONST = BL_CONST; }
+</script>
+<script id="calc-ui">
+(function(){
+  function $(id){ return document.getElementById(id); }
+  function fmt(n){ return Math.round(Number(n)||0).toLocaleString('ko-KR') + '원'; }
+  var IDS = ['hh','region','workIncome','otherIncome','deductType','expense','housingKind','housingAsset','generalAsset','financeAsset','longSaving','debt','carType','carValue','elem','mid','high'];
+  function read(){
+    var o = {};
+    IDS.forEach(function(id){ o[id] = $(id).value; });
+    return o;
+  }
+  function setBadge(el, ok){
+    el.textContent = ok ? '대상' : '초과';
+    el.className = 'badge ' + (ok ? 'ok' : 'bad');
+  }
+  function render(){
+    var inp = read();
+    var r = window.__computeBasicLivelihood(inp);
+    $('rBenefit').textContent = fmt(r.benefit);
+    $('rIncomeTop').textContent = fmt(r.incomeTotal);
+    $('rStd32Top').textContent = fmt(r.std.dagye);
+    $('rHhLabel').textContent = r.hh;
+    $('rMedian').textContent = fmt(r.median);
+    $('rIncomeEval').textContent = fmt(r.incomeEval);
+    $('rAssetConv').textContent = fmt(r.assetConv);
+    $('rIncomeTotal').textContent = fmt(r.incomeTotal);
+    $('rStd32').textContent = fmt(r.std.dagye);
+    $('rStd40').textContent = fmt(r.std.medical);
+    $('rStd48').textContent = fmt(r.std.housing);
+    $('rStd50').textContent = fmt(r.std.edu);
+    setBadge($('rBadge32'), r.eligible.dagye);
+    setBadge($('rBadge40'), r.eligible.medical);
+    setBadge($('rBadge48'), r.eligible.housing);
+    setBadge($('rBadge50'), r.eligible.edu);
+    $('rBenefit2').textContent = fmt(r.benefit);
+    $('rEdu').textContent = r.eligible.edu ? (r.eduStudents > 0 ? fmt(r.eduAmount) : '학생 수를 입력하세요') : '교육급여 대상 아님';
+    $('rCha').textContent = fmt(Math.round(r.median * 0.5));
+
+    var anyEligible = r.eligible.dagye || r.eligible.medical || r.eligible.housing || r.eligible.edu;
+    var statusBadge = $('rStatusBadge');
+    if (r.eligible.dagye) statusBadge.textContent = '생계급여 대상 가능';
+    else if (anyEligible) statusBadge.textContent = '생계급여 초과 · 다른 급여 확인';
+    else statusBadge.textContent = '4대 급여 선정기준 초과';
+
+    var tb = $('assetTableBody');
+    var rows = [
+      ['주거용재산 (한도 내)', '1.04%', r.housingTaxable, r.convHousing],
+      ['일반재산' + (r.housingOver > 0 ? ' (+주거용 초과분)' : ''), '4.17%', r.generalTaxable, r.convGeneral],
+      ['금융재산 (생활준비금·장기저축 공제 후)', '6.26%', r.financeTaxable, r.convFinance],
+      ['자동차', r.carType === 'full' ? '100%' : (r.carType === 'exception' ? '4.17%' : '0%'), r.carType === 'full' ? r.carValue : (r.carType === 'none' ? 0 : r.carValue), r.convCar]
+    ];
+    var html = '';
+    rows.forEach(function(row){
+      html += '<tr><td>' + row[0] + '</td><td>' + row[1] + '</td><td>' + fmt(row[2]) + '</td><td><b>' + fmt(row[3]) + '</b></td></tr>';
+    });
+    html += '<tr><td><b>합계</b></td><td>—</td><td>—</td><td><b>' + fmt(r.assetConv) + '</b></td></tr>';
+    tb.innerHTML = html;
+
+    var notes = [];
+    notes.push('2027년 ' + r.hh + '인 가구 기준 중위소득 ' + fmt(r.median) + ' · 생계 32% ' + fmt(r.std.dagye) + ' · 의료 40% ' + fmt(r.std.medical) + ' · 주거 48% ' + fmt(r.std.housing) + ' · 교육 50% ' + fmt(r.std.edu) + '을 적용했습니다.');
+    notes.push('기본재산액 ' + fmt(r.baseAsset) + '과 부채를 주거용재산(한도 ' + fmt(r.housingLimit) + ') → 일반재산 → 금융재산 순으로 차감했습니다.');
+    if (r.eligible.dagye) notes.push('소득인정액이 생계급여 선정기준 이하입니다. 생계급여 예상 월액은 선정기준 − 소득인정액 = ' + fmt(r.benefit) + '입니다(실제 지급액은 심사로 확정).');
+    else if (anyEligible) notes.push('생계급여 기준은 넘지만 다른 급여 선정기준 이하입니다. 해당 급여(의료·주거·교육)를 신청해 보세요.');
+    else notes.push('4대 급여 선정기준을 모두 넘습니다. 차상위계층 기준(' + fmt(Math.round(r.median * 0.5)) + ') 이하인지도 확인해 보세요.');
+    if (r.eligible.edu && r.eduStudents > 0) notes.push('교육급여 대상이며, 입력한 학생 수 기준 교육활동지원비는 연 ' + fmt(r.eduAmount) + '입니다(2027.3.1 시행 금액, 선정 후 바우처 별도 신청).');
+    if (inp.housingKind === 'rent' && Number(inp.housingAsset) > 0) notes.push('임차보증금은 계약서 보증금의 95%(' + fmt(r.housingAsset) + ')를 재산가액으로 반영했습니다.');
+    notes.push('재산 환산율·기본재산액은 2026년 고시 기준이며 2027년 개정 고시는 확인 전입니다. 실제 판정은 읍·면·동 소득·재산 조사와 가구특성별 지출비용 심사로 확정됩니다.');
+    $('rNote').innerHTML = notes.map(function(t){ return '• ' + t; }).join('<br>');
+  }
+  IDS.forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  $('copyResult').addEventListener('click', function(){
+    var r = window.__computeBasicLivelihood(read());
+    var text = '2027년 기초생활보장 자가진단 (' + r.hh + '인 가구)\n소득인정액: ' + fmt(r.incomeTotal) + ' (소득평가액 ' + fmt(r.incomeEval) + ' + 재산 ' + fmt(r.assetConv) + ')\n생계급여 기준 ' + fmt(r.std.dagye) + ' → ' + (r.eligible.dagye ? '대상 가능, 예상 월 ' + fmt(r.benefit) : '초과') + '\n의료 ' + (r.eligible.medical ? '대상' : '초과') + ' / 주거 ' + (r.eligible.housing ? '대상' : '초과') + ' / 교육 ' + (r.eligible.edu ? '대상' : '초과');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ $('copyResult').textContent = '복사됨 ✓'; setTimeout(function(){ $('copyResult').textContent = '결과 복사'; }, 1600); });
+    } else {
+      window.prompt('결과를 복사하세요', text);
+    }
+  });
+  render();
+})();
+</script>
+</body>
+</html>
