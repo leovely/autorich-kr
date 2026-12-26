@@ -1,0 +1,665 @@
+<!--meta
+slug: jeonse-wolse-conversion-brokerage-fee-2027-guide
+type: guide
+title: 2027년 전월세 전환율·중개수수료 계산기 — 법정 상한 5.25%, 월세 상한과 복비 상한 한 번에 | AutoRich
+description: 2026년 11월 26일 기준금리 3.25%로 전월세 전환율 법정 상한은 연 5.25%입니다. 보증금 1억 원을 월세로 바꾸면 월 43만 7,500원이 상한이고, 주택 중개보수 상한요율은 매매 0.4~0.7%·임대차 0.3~0.6%입니다. 두 계산기를 한 페이지에 정리했습니다.
+date: 2026-12-27
+updated: 2026-12-27
+keywords: 2027 전월세 전환율, 전월세 전환율 계산기, 법정 전환율 5.25%, 기준금리 3.25%, 월세 상한, 전세 월세 전환, 중개수수료 계산기, 부동산 복비, 중개보수 요율표, 주택 중개보수 상한요율, 월세 거래금액 계산
+canonical: https://autorich.kr/guide/jeonse-wolse-conversion-brokerage-fee-2027-guide
+og_image: https://autorich.kr/og.png
+-->
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027년 전월세 전환율·중개수수료 계산기 — 법정 상한 5.25%, 월세 상한과 복비 상한 한 번에 | AutoRich</title>
+<meta name="description" content="2026년 11월 26일 기준금리 3.25%로 전월세 전환율 법정 상한은 연 5.25%입니다. 보증금 1억 원을 월세로 바꾸면 월 43만 7,500원이 상한이고, 주택 중개보수 상한요율은 매매 0.4~0.7%·임대차 0.3~0.6%입니다. 두 계산기를 한 페이지에 정리했습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/guide/jeonse-wolse-conversion-brokerage-fee-2027-guide">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="2027년 전월세 전환율·중개수수료 계산기 — 법정 상한 5.25%, 월세 상한과 복비 상한 한 번에 | AutoRich">
+<meta property="og:description" content="2026년 11월 26일 기준금리 3.25%로 전월세 전환율 법정 상한은 연 5.25%입니다. 보증금 1억 원을 월세로 바꾸면 월 43만 7,500원이 상한이고, 주택 중개보수 상한요율은 매매 0.4~0.7%·임대차 0.3~0.6%입니다. 두 계산기를 한 페이지에 정리했습니다.">
+<meta property="og:url" content="https://autorich.kr/guide/jeonse-wolse-conversion-brokerage-fee-2027-guide">
+<meta property="og:image" content="https://autorich.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027년 전월세 전환율·중개수수료 계산기 — 법정 상한 5.25%, 월세 상한과 복비 상한 한 번에 | AutoRich">
+<meta name="twitter:description" content="2026년 11월 26일 기준금리 3.25%로 전월세 전환율 법정 상한은 연 5.25%입니다. 보증금 1억 원을 월세로 바꾸면 월 43만 7,500원이 상한이고, 주택 중개보수 상한요율은 매매 0.4~0.7%·임대차 0.3~0.6%입니다. 두 계산기를 한 페이지에 정리했습니다.">
+<meta name="twitter:image" content="https://autorich.kr/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/style.css?v=20261219b">
+<style>.field label.check-item{display:flex;align-items:flex-start;gap:12px;margin-bottom:0;font-size:inherit;font-weight:inherit;color:inherit}.input-row .unit{white-space:nowrap}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "2027년 전월세 전환율·중개수수료 계산기 — 법정 상한 5.25%, 월세 상한과 복비 상한 한 번에", "description": "2026년 11월 26일 기준금리 3.25%로 전월세 전환율 법정 상한은 연 5.25%입니다. 보증금 1억 원을 월세로 바꾸면 월 43만 7,500원이 상한이고, 주택 중개보수 상한요율은 매매 0.4~0.7%·임대차 0.3~0.6%입니다. 두 계산기를 한 페이지에 정리했습니다.", "url": "https://autorich.kr/guide/jeonse-wolse-conversion-brokerage-fee-2027-guide", "inLanguage": "ko-KR", "author": {"@type": "Organization", "name": "AutoRich 오토리치", "url": "https://autorich.kr/about"}, "publisher": {"@type": "Organization", "name": "AutoRich 오토리치", "url": "https://autorich.kr/"}, "datePublished": "2026-12-27", "dateModified": "2026-12-27"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "2027년 1월 전월세 전환율 상한은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 11월 26일 기준금리 3.25%에 연 2%를 더한 연 5.25%입니다. 연 10%와 비교해 낮은 비율을 적용합니다. 2027년 1월 14일 금통위에서 기준금리가 바뀌면 상한도 함께 바뀝니다."}}, {"@type": "Question", "name": "보증금 1억 원을 월세로 바꾸면 월세 상한은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "1억 원 × 5.25% ÷ 12 = 43만 7,500원입니다. 2억 원이면 87만 5,000원, 5,000만 원이면 21만 8,750원입니다. 전환 대상은 전세보증금에서 바꿀 보증금을 뺀 금액입니다."}}, {"@type": "Question", "name": "전월세 전환율은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "월세 × 12 ÷ (전세보증금 − 월세보증금) × 100으로 계산합니다. 예를 들어 전세 3억 원을 보증금 1억 원·월세 90만 원으로 바꾸면 1,080만 원 ÷ 2억 원 = 5.4%입니다. 이 값이 법정 상한 5.25%를 넘으면 상한 초과입니다."}}, {"@type": "Question", "name": "새로 계약하는 집에도 5.25% 상한이 적용되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 상한은 이미 맺은 임대차에서 보증금을 월세로 전환하는 경우에 적용합니다. 새 세입자와 처음 맺는 계약은 당사자가 정하므로 상한 규제 대상이 아니고, 시세를 가늠하는 참고 숫자로 쓰면 됩니다."}}, {"@type": "Question", "name": "임대인이 전환율 10%를 제시하면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "기준금리가 연 8%를 넘지 않는 한 10%는 법정 상한이 아닙니다. 상한을 넘는 부분은 임차인에게 불리한 약정이라 효력이 없고, 이미 낸 초과분은 반환을 청구할 수 있습니다."}}, {"@type": "Question", "name": "이사 갈 집의 중개수수료 상한은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "보증금 1억 원·월세 50만 원이면 거래금액이 1억 5,000만 원이라 0.3%인 45만 원이 상한입니다. 전세 3억 원이면 0.3%인 90만 원, 매매 6억 원이면 0.4%인 240만 원이 상한이고 부가가치세는 별도입니다."}}, {"@type": "Question", "name": "월세 계약의 거래금액은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "보증금 + 월세 × 100으로 계산하고, 그 금액이 5천만 원 미만이면 보증금 + 월세 × 70으로 다시 계산합니다. 보증금 500만 원·월세 30만 원이면 거래금액은 2,600만 원입니다."}}, {"@type": "Question", "name": "부가가치세와 실비도 내야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "중개보수에는 부가가치세 10%가 별도로 붙고, 권리관계 확인·계약금 반환채무 이행 보장 실비도 영수증 첨부 시 별도로 청구됩니다. 상한요율을 넘는 중개보수나 정해진 것 외의 금품 요구는 불법입니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://autorich.kr/"}, {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://autorich.kr/guide/"}, {"@type": "ListItem", "position": 3, "name": "2027 전월세 전환율·중개수수료 계산기", "item": "https://autorich.kr/guide/jeonse-wolse-conversion-brokerage-fee-2027-guide"}]}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8318156262832179" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/#tools">무료 계산기</a>
+      <a href="/saju">사주·운세</a>
+      <a href="/guide/">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › <a href="/guide/">가이드</a> › 2027 전월세 전환율·중개수수료 계산기</div>
+  <div class="prose" style="margin-top:18px">
+
+    <h1>2027년 전월세 전환율·중개수수료 계산기 — 법정 상한 5.25%, 월세 상한과 복비 상한 한 번에</h1>
+    <p class="updated">2026년 12월 27일 기준 · AutoRich 편집</p>
+
+
+    <p>2027년 1월 이사 철을 앞두고 가장 많이 비교하는 숫자는 전월세 전환율과 중개수수료입니다. 2026년 11월 26일 한국은행 기준금리가 3.25%로 올라 전월세 전환율 법정 상한도 연 5.25%가 됐습니다.</p>
+    <p>보증금 1억 원을 월세로 바꾸면 월 43만 7,500원이 법이 허용하는 상한입니다. 주택 중개보수는 2021년 10월 개정된 구간별 상한요율(매매 0.4~0.7%, 임대차 0.3~0.6%) 안에서 협의합니다.</p>
+    <p>아래 두 계산기에서 월세 상한과 중개보수 상한을 먼저 계산한 뒤 실제 계약 조건과 비교해 보세요. 첫 번째는 보증금을 월세로 바꿀 때의 월세 상한, 두 번째는 매매·임대차 중개보수의 상한을 계산합니다.</p>
+
+    <div class="toc">
+      <b>이 글에서 다루는 순서</b>
+      <ol>
+        <li><a href="#two">2027년 전월세, 먼저 확인할 두 숫자</a></li>
+        <li><a href="#cap">법정 전월세 전환율 5.25% — 기준금리 3.25% + 2%</a></li>
+        <li><a href="#calc1">전월세 전환 계산기</a></li>
+        <li><a href="#formula">전월세 전환 공식 3가지</a></li>
+        <li><a href="#when">전환율이 적용되는 경우와 안 되는 경우</a></li>
+        <li><a href="#remedy">상한을 넘는 월세, 돌려받을 수 있나</a></li>
+        <li><a href="#fee">주택 중개보수 상한요율표</a></li>
+        <li><a href="#calc2">중개수수료 계산기</a></li>
+        <li><a href="#deal">월세 계약의 거래금액 계산법</a></li>
+        <li><a href="#cases">사례로 보는 중개수수료 8가지</a></li>
+        <li><a href="#caution">중개보수 분쟁과 주의사항</a></li>
+        <li><a href="#checklist">이사·계약 전 체크리스트</a></li>
+        <li><a href="#contract">전월세 계약서에 꼭 적어야 할 것</a></li>
+        <li><a href="#faq">자주 묻는 질문</a></li>
+      </ol>
+    </div>
+
+    <h2 id="two">1. 2027년 전월세, 먼저 확인할 두 숫자</h2>
+    <p>전월세 전환율 상한은 기준금리에 따라 움직이고, 중개보수 요율은 법령이 정한 상한 안에서 협의하는 구조입니다. 두 숫자는 서로 다른 법에서 나오므로 따로 확인해야 합니다.</p>
+    <table>
+      <tr><th>항목</th><th>2026년 12월 기준</th><th>바뀌는 때</th></tr>
+      <tr><td>전월세 전환율 법정 상한</td><td><b>연 5.25%</b> (기준금리 3.25% + 2%)</td><td>기준금리 변동 시(다음 금통위 2027년 1월 14일)</td></tr>
+      <tr><td>임대료 증액 상한</td><td>기존 계약 대비 5% 이내</td><td>—</td></tr>
+      <tr><td>주택 중개보수 상한요율</td><td>매매 0.4~0.7%, 임대차 0.3~0.6%</td><td>2021년 10월 19일 이후 계약</td></tr>
+      <tr><td>중개보수 부가가치세</td><td>중개보수와 별도 10%</td><td>—</td></tr>
+    </table>
+    <blockquote>
+      <p><b>이 글에서 놓치기 쉬운 한 가지</b> — 전월세 전환율 상한은 보증금을 월세로 바꾸는 금액에만 적용됩니다. 보증금은 그대로 두고 월세만 올리는 증액에는 5% 상한이 따로 적용됩니다.</p>
+    </blockquote>
+
+    <h2 id="cap">2. 법정 전월세 전환율 5.25% — 기준금리 3.25% + 2%</h2>
+    <p>주택임대차보호법 제7조의2와 같은 법 시행령 제9조는 보증금을 월세로 바꿀 때 두 비율 중 낮은 비율을 넘지 못하게 합니다. 두 비율은 연 10%와 한국은행 기준금리 + 연 2%입니다.</p>
+    <p>기준금리가 연 8%를 넘지 않는 한 기준금리 + 2%가 더 낮으므로 실제 상한은 기준금리에 따라 움직입니다. 2026년 11월 26일 기준금리가 3.25%가 되면서 상한은 연 5.25%입니다.</p>
+    <table>
+      <tr><th>기준금리 적용일</th><th>기준금리</th><th>법정 상한 전환율</th></tr>
+      <tr><td>2025년 5월 29일</td><td>2.50%</td><td>4.50%</td></tr>
+      <tr><td>2026년 7월 16일</td><td>2.75%</td><td>4.75%</td></tr>
+      <tr><td>2026년 8월 27일</td><td>3.00%</td><td>5.00%</td></tr>
+      <tr><td>2026년 11월 26일</td><td><b>3.25%</b></td><td><b>5.25%</b></td></tr>
+    </table>
+    <p>다음 통화정책방향 결정회의는 2027년 1월 14일(목)로 예정되어 있습니다. 기준금리가 바뀌면 상한도 함께 바뀌므로 계약일의 기준금리를 확인하세요.</p>
+    <p>5.25% 기준 월세 상한은 5,000만 원을 바꾸면 21만 8,750원, 1억 원이면 43만 7,500원, 2억 원이면 87만 5,000원입니다.</p>
+    <p>한국부동산원이 발표하는 전월세전환율 통계는 실제 시장에서 형성된 전환율입니다. 법정 상한과는 다른 숫자이므로 시장 통계를 상한으로 착각하지 않도록 주의하세요.</p>
+
+    <h2 id="calc1">3. 전월세 전환 계산기</h2>
+    <p>전세보증금과 바꿀 보증금을 넣으면 월세로 바꾸는 금액과 법정 월세 상한을 계산합니다. 임대인이 제시한 월세를 함께 넣으면 실제 전환율과 상한 초과 여부를 판단합니다.</p>
+    <div class="calc" id="rentCalc">
+      <div class="panel">
+        <h3>전월세 전환 조건 입력</h3>
+        <div class="field">
+          <label for="rcJeonse">기존 전세보증금</label>
+          <div class="input-row"><input type="number" id="rcJeonse" value="30000" min="0" step="100" inputmode="numeric"><span class="unit">만원</span></div>
+          <span class="hint">예: 전세 3억 원 = 30000</span>
+        </div>
+        <div class="field">
+          <label for="rcDeposit">바꿀 보증금</label>
+          <div class="input-row"><input type="number" id="rcDeposit" value="10000" min="0" step="100" inputmode="numeric"><span class="unit">만원</span></div>
+          <span class="hint">보증금을 낮추고 나머지를 월세로 돌립니다. 예: 1억 원 = 10000</span>
+        </div>
+        <div class="two-col">
+          <div class="field">
+            <label for="rcBase">계약일 한국은행 기준금리</label>
+            <div class="input-row"><input type="number" id="rcBase" value="3.25" min="0" max="10" step="0.25" inputmode="decimal"><span class="unit">%</span></div>
+            <span class="hint">2026년 11월 26일부터 3.25%</span>
+          </div>
+          <div class="field">
+            <label for="rcMonthly">임대인이 제시한 월세 (선택)</label>
+            <div class="input-row"><input type="number" id="rcMonthly" value="0" min="0" step="1" inputmode="numeric"><span class="unit">만원</span></div>
+            <span class="hint">넣으면 실제 전환율과 상한 초과 여부를 판단</span>
+          </div>
+        </div>
+        <div class="btns">
+          <button class="btn ghost" type="button" id="rcReset">초기화</button>
+        </div>
+      </div>
+      <div class="panel" aria-live="polite">
+        <div class="result-hero" id="rcHero">
+          <div class="k">법정 월세 상한 (월)</div>
+          <div class="v" id="rcCap">—</div>
+          <div class="sub" id="rcSub">값을 입력하면 바로 계산됩니다.</div>
+        </div>
+        <div class="rows">
+          <div class="row"><span class="k">월세로 바꾸는 보증금</span><span class="v" id="rConvert">—</span></div>
+          <div class="row"><span class="k">법정 상한 전환율</span><span class="v" id="rRate">—</span></div>
+          <div class="row"><span class="k">월세 상한</span><span class="v" id="rCap">—</span></div>
+          <div class="row"><span class="k">제시 월세의 실제 전환율</span><span class="v" id="rActual">—</span></div>
+          <div class="row"><span class="k">상한 판정</span><span class="v" id="rJudge">—</span></div>
+          <div class="row total"><span class="k">상한 초과 월세</span><span class="v" id="rOver">—</span></div>
+        </div>
+        <p class="note" id="rcNote" style="margin-top:12px">법정 상한은 주택임대차보호법 제7조의2·시행령 제9조 기준입니다.</p>
+      </div>
+    </div>
+    <p class="small muted">계산기는 기준금리를 직접 입력하는 방식이라 2027년 1월 14일 금통위 결과도 반영할 수 있습니다. 오피스텔·상가 등 비주거용 임대차는 별도 기준을 확인하세요.</p>
+
+    <h2 id="formula">4. 전월세 전환 공식 3가지</h2>
+    <p>전월세 전환 계산에 쓰는 공식은 세 가지뿐입니다. 순서만 맞추면 직접 계산할 수 있습니다.</p>
+    <ul>
+      <li><b>월세 상한</b> = 월세로 바꾸는 보증금 × 법정 상한 전환율 ÷ 12</li>
+      <li><b>실제 전환율</b> = 월세 × 12 ÷ (전세보증금 − 월세보증금) × 100</li>
+      <li><b>전세 환산액</b> = 보증금 + 월세 × 12 ÷ 전환율</li>
+    </ul>
+    <p>예를 들어 전세 3억 원을 보증금 1억 원, 월세 90만 원으로 바꾸면 전환 대상 2억 원에 대한 실제 전환율은 90만 원 × 12 ÷ 2억 원 = 5.4%입니다.</p>
+    <p>법정 상한 5.25%를 넘으므로 상한 월세는 87만 5,000원이고, 초과분은 월 2만 5,000원입니다.</p>
+    <p>검색에서 흔히 보이는 “10% 전환율”은 기준금리가 연 8%일 때만 적용되는 비율입니다. 지금 기준금리 3.25%에서는 5.25%가 상한이라고 보면 됩니다.</p>
+    <table>
+      <tr><th>전세 3억 원 → 바꿀 보증금</th><th>월세로 바꾸는 금액</th><th>월세 상한 (5.25%)</th></tr>
+      <tr><td>5,000만 원</td><td>2억 5,000만 원</td><td>109만 3,750원</td></tr>
+      <tr><td>1억 원</td><td>2억 원</td><td>87만 5,000원</td></tr>
+      <tr><td>1억 5,000만 원</td><td>1억 5,000만 원</td><td>65만 6,250원</td></tr>
+      <tr><td>2억 원</td><td>1억 원</td><td>43만 7,500원</td></tr>
+    </table>
+    <p>계산할 때 자주 틀리는 부분은 네 가지입니다.</p>
+    <ul>
+      <li>전세보증금 전체에 전환율을 곱하는 경우: 월세로 바꾸는 금액에만 곱합니다.</li>
+      <li>실제 전환율을 보증금 차액이 아닌 전세보증금으로 나누는 경우: 분모는 전세보증금 − 바뀐 보증금입니다.</li>
+      <li>10%를 법정 상한으로 보는 경우: 기준금리 + 2%와 비교해 낮은 쪽을 씁니다.</li>
+      <li>기준금리 변경일과 계약일을 맞춰 보지 않는 경우: 계약 체결일의 기준금리를 적용합니다.</li>
+    </ul>
+
+    <h2 id="when">5. 전환율이 적용되는 경우와 안 되는 경우</h2>
+    <p>전월세 전환율 상한은 이미 맺은 임대차에서 보증금의 전부 또는 일부를 월세로 바꾸는 경우에 적용합니다. 계약기간 중 집주인이 보증금 일부를 돌려주고 월세를 받기로 하거나, 갱신계약으로 전세를 반전세로 바꾸는 경우입니다.</p>
+    <p>갱신할 때는 세입자 동의 없이 전세를 월세로 바꾸기 어렵고, 동의해서 바꾸더라도 이 상한이 적용됩니다. 반대로 계약이 끝나고 새 세입자와 처음 맺는 계약은 당사자가 정하는 것이어서 상한 적용 대상이 아닙니다.</p>
+    <p>적용 시점은 계약을 체결한 날의 기준금리를 기준으로 봅니다. 금리 결정일 전후로 계약한다면 결정 시각과 계약일을 함께 대조하세요.</p>
+    <p>보증금은 그대로 두고 월세만 올리는 증액에는 주택임대차보호법 제7조의 5% 상한이 따로 적용됩니다. 전환율 상한과 5% 상한은 서로 다른 규정입니다.</p>
+    <p>보증금이나 월세의 증액 청구는 약정한 차임이나 보증금의 20분의 1(5%)을 초과할 수 없습니다. 임차인은 계약갱신요구권으로 한 번 더 2년 갱신을 요구할 수 있고, 집주인이 갱신을 거절할 수 있는 사유는 법에 정해져 있습니다.</p>
+    <p>보증금을 월세로 바꾸는 방향은 규제 대상이지만, 반대로 월세를 줄이고 보증금을 올리는 전환에는 전환율 상한이 적용되지 않습니다. 다만 세입자에게 유리한 조건인지 따로 비교하는 것이 좋습니다.</p>
+
+    <h2 id="remedy">6. 상한을 넘는 월세, 돌려받을 수 있나</h2>
+    <p>법정 상한을 넘는 전환 약정은 임차인에게 불리한 부분에 한해 효력이 없습니다. 상한을 넘겨 월세를 이미 냈다면 초과 부분을 돌려달라고 청구할 수 있습니다.</p>
+    <p>분쟁이 생기면 주택임대차분쟁조정위원회(한국부동산원·LH)나 지자체 상담 창구를 이용할 수 있습니다. 계약서·이체 내역·대화 기록을 모아 두면 조정에 도움이 됩니다.</p>
+    <p>조정은 임대인·임차인 중 어느 한쪽이 신청할 수 있고, 조정안을 받아들이지 않으면 소송으로 갈 수 있습니다. 금액이 큰 다툼이라면 계약 전에 전문가 상담을 받는 편이 안전합니다.</p>
+    <table>
+      <tr><th>상황</th><th>적용 기준</th><th>대응</th></tr>
+      <tr><td>계약 중 보증금 일부를 월세로 전환</td><td>법정 전환율 상한(5.25%)</td><td>초과 약정 무효, 초과분 반환 청구</td></tr>
+      <tr><td>갱신하며 전세를 월세로 전환</td><td>세입자 동의 + 법정 상한</td><td>동의 없이 전환 곤란</td></tr>
+      <tr><td>보증금 그대로 월세만 인상</td><td>5% 상한</td><td>초과분 반환 청구</td></tr>
+      <tr><td>새 세입자와 신규 계약</td><td>당사자 자유</td><td>시세와 주변 매물 비교</td></tr>
+    </table>
+
+    <h2 id="fee">7. 주택 중개보수 상한요율표</h2>
+    <p>주택 중개보수는 중개의뢰인 쌍방으로부터 각각 받되, 한 상한은 공인중개사법 시행규칙 별표1의 상한요율과 한도액을 넘을 수 없습니다. 실제 금액은 그 안에서 개업공인중개사와 협의해 정합니다.</p>
+    <table>
+      <tr><th>거래 구분</th><th>거래금액</th><th>상한요율</th><th>한도액</th></tr>
+      <tr><td>매매·교환</td><td>5천만 원 미만</td><td>0.6%</td><td>25만 원</td></tr>
+      <tr><td>매매·교환</td><td>5천만~2억 원 미만</td><td>0.5%</td><td>80만 원</td></tr>
+      <tr><td>매매·교환</td><td>2억~9억 원 미만</td><td>0.4%</td><td>없음</td></tr>
+      <tr><td>매매·교환</td><td>9억~12억 원 미만</td><td>0.5%</td><td>없음</td></tr>
+      <tr><td>매매·교환</td><td>12억~15억 원 미만</td><td>0.6%</td><td>없음</td></tr>
+      <tr><td>매매·교환</td><td>15억 원 이상</td><td>0.7%</td><td>없음</td></tr>
+      <tr><td>임대차 등</td><td>5천만 원 미만</td><td>0.5%</td><td>20만 원</td></tr>
+      <tr><td>임대차 등</td><td>5천만~1억 원 미만</td><td>0.4%</td><td>30만 원</td></tr>
+      <tr><td>임대차 등</td><td>1억~6억 원 미만</td><td>0.3%</td><td>없음</td></tr>
+      <tr><td>임대차 등</td><td>6억~12억 원 미만</td><td>0.4%</td><td>없음</td></tr>
+      <tr><td>임대차 등</td><td>12억~15억 원 미만</td><td>0.5%</td><td>없음</td></tr>
+      <tr><td>임대차 등</td><td>15억 원 이상</td><td>0.6%</td><td>없음</td></tr>
+    </table>
+    <p>상한요율은 2021년 10월 19일 이후 계약을 체결한 경우부터 적용합니다. 부가가치세는 중개보수와 별도이고, 시·도 조례의 요율 한도 안에서 정해진 상한요율 이내로 협의합니다.</p>
+    <p>상한요율은 법이 정한 최대치이므로 그보다 낮게 정하는 것은 자유입니다. 실제로는 주변 시세와 중개 난도에 따라 상한보다 낮게 협의되는 경우가 많습니다.</p>
+    <p>전용면적 85㎡ 이하이면서 일정 설비를 갖춘 오피스텔은 매매 0.5%·임대차 0.4% 이내입니다. 그 밖의 상가·토지 등 주택 외 중개대상물은 거래금액의 0.9% 이내에서 협의합니다.</p>
+    <p>한도액이 정해진 구간은 매매 5천만 원 미만·2억 원 미만과 임대차 5천만 원 미만·1억 원 미만입니다. 그 밖의 구간은 상한요율만 적용하므로 거래금액이 커질수록 중개보수도 함께 커집니다.</p>
+
+    <h2 id="calc2">8. 중개수수료 계산기</h2>
+    <p>거래 유형과 금액을 넣으면 거래금액 구간에 맞는 상한요율과 한도액을 적용해 상한 중개보수를 계산합니다. 임대차는 보증금과 월세를 함께 넣으세요.</p>
+    <div class="calc" id="brokerCalc">
+      <div class="panel">
+        <h3>중개 거래 조건 입력</h3>
+        <div class="field">
+          <label for="bcType">거래 유형</label>
+          <select id="bcType">
+            <option value="lease" selected>주택 임대차 (전세·월세)</option>
+            <option value="buy">주택 매매·교환</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="bcAmount" id="bcAmountLabel">임대차 보증금 (전세는 보증금)</label>
+          <div class="input-row"><input type="number" id="bcAmount" value="30000" min="0" step="100" inputmode="numeric"><span class="unit">만원</span></div>
+          <span class="hint">예: 보증금 3억 원 = 30000</span>
+        </div>
+        <div class="field" id="bcMonthlyWrap">
+          <label for="bcMonthly">월세 (전세면 0)</label>
+          <div class="input-row"><input type="number" id="bcMonthly" value="0" min="0" step="1" inputmode="numeric"><span class="unit">만원</span></div>
+          <span class="hint">거래금액 = 보증금 + 월세 × 100 (합산 5천만 원 미만이면 × 70)</span>
+        </div>
+        <div class="btns">
+          <button class="btn ghost" type="button" id="bcReset">초기화</button>
+        </div>
+      </div>
+      <div class="panel" aria-live="polite">
+        <div class="result-hero" id="bcHero">
+          <div class="k">상한 중개보수 (부가가치세 별도)</div>
+          <div class="v" id="bcFee">—</div>
+          <div class="sub" id="bcSub">값을 입력하면 바로 계산됩니다.</div>
+        </div>
+        <div class="rows">
+          <div class="row"><span class="k">거래금액</span><span class="v" id="rDeal">—</span></div>
+          <div class="row"><span class="k">거래금액 구간</span><span class="v" id="rBand">—</span></div>
+          <div class="row"><span class="k">상한요율</span><span class="v" id="rFeeRate">—</span></div>
+          <div class="row"><span class="k">한도액</span><span class="v" id="rLimit">—</span></div>
+          <div class="row"><span class="k">상한 중개보수 (부가세 별도)</span><span class="v" id="rFee">—</span></div>
+          <div class="row"><span class="k">+ 부가가치세 (10%)</span><span class="v" id="rVat">—</span></div>
+          <div class="row total"><span class="k">부가세 포함 금액</span><span class="v" id="rTotal">—</span></div>
+        </div>
+        <p class="note" id="bcNote" style="margin-top:12px">중개보수는 중개의뢰인 쌍방이 각각 부담합니다. 상한요율 이내에서 협의해 정합니다.</p>
+      </div>
+    </div>
+    <p class="small muted">계산기는 주택(부속토지 포함) 기준이며 오피스텔·상가·토지는 포함하지 않습니다. 부가가치세 별도 금액과 부가세 포함 금액을 함께 보여줍니다.</p>
+    <p>전세는 보증금만 넣으면 되고, 월세가 있으면 거래금액이 보증금 + 월세 × 100으로 커져 구간과 요율이 달라질 수 있습니다. 월세를 넣었는데 거래금액이 5천만 원 미만이면 월세 × 70을 적용한 금액으로 다시 계산합니다.</p>
+
+    <h2 id="deal">9. 월세 계약의 거래금액 계산법</h2>
+    <p>중개보수 요율을 정하는 거래금액은 거래 유형마다 계산법이 다릅니다.</p>
+    <table>
+      <tr><th>유형</th><th>거래금액</th></tr>
+      <tr><td>매매·교환</td><td>매매가격 (교환은 양쪽 중 큰 가액)</td></tr>
+      <tr><td>전세</td><td>보증금</td></tr>
+      <tr><td>월세</td><td>보증금 + (월세 × 100)</td></tr>
+      <tr><td>월세 (합산액 5천만 원 미만)</td><td>보증금 + (월세 × 70)</td></tr>
+      <tr><td>분양권</td><td>입금한 금액(융자 포함) + 프리미엄</td></tr>
+    </table>
+    <p>월세 계약은 보증금 + 월세 × 100으로 계산한 금액이 5천만 원 미만일 때만 월세 × 70을 다시 적용합니다. 예를 들어 보증금 500만 원·월세 30만 원이면 3,500만 원이 5천만 원 미만이라 보증금 + 월세 × 70 = 2,600만 원이 거래금액입니다.</p>
+    <p>보증금 1억 원·월세 50만 원이면 거래금액은 1억 5,000만 원이고, 1억~6억 구간 0.3%를 적용한 상한 중개보수는 45만 원입니다. 여기에 부가가치세 4만 5,000원이 별도로 붙습니다.</p>
+    <p>상가·토지·오피스텔 등 주택 외 중개대상물은 주택 요율표를 쓰지 않습니다. 전용면적 85㎡ 이하 오피스텔은 별도 요율(매매 0.5%·임대차 0.4%)을 적용하고, 그 밖의 주택 외 대상은 0.9% 이내에서 협의합니다.</p>
+
+    <h2 id="cases">10. 사례로 보는 중개수수료 8가지</h2>
+    <p>아래 금액은 모두 부가가치세 별도 기준입니다.</p>
+    <table>
+      <tr><th>거래</th><th>거래금액</th><th>상한요율</th><th>한도액</th><th>상한 중개보수</th></tr>
+      <tr><td>매매 6억 원</td><td>6억 원</td><td>0.4%</td><td>없음</td><td><b>240만 원</b></td></tr>
+      <tr><td>매매 12억 원</td><td>12억 원</td><td>0.5%</td><td>없음</td><td><b>600만 원</b></td></tr>
+      <tr><td>매매 16억 원</td><td>16억 원</td><td>0.7%</td><td>없음</td><td><b>1,120만 원</b></td></tr>
+      <tr><td>전세 3억 원</td><td>3억 원</td><td>0.3%</td><td>없음</td><td><b>90만 원</b></td></tr>
+      <tr><td>매매 4,500만 원</td><td>4,500만 원</td><td>0.6%</td><td>25만 원</td><td><b>25만 원</b></td></tr>
+      <tr><td>임대차 보증금 1억·월세 50만</td><td>1억 5,000만 원</td><td>0.3%</td><td>없음</td><td><b>45만 원</b></td></tr>
+      <tr><td>임대차 보증금 5,000만·월세 40만</td><td>9,000만 원</td><td>0.4%</td><td>30만 원</td><td><b>30만 원</b></td></tr>
+      <tr><td>임대차 보증금 500만·월세 30만</td><td>2,600만 원</td><td>0.5%</td><td>20만 원</td><td><b>13만 원</b></td></tr>
+    </table>
+    <p>매매 4,500만 원처럼 요율을 곱한 금액이 한도액을 넘으면 한도액이 상한이 됩니다. 0.6%를 곱하면 27만 원이지만 한도액 25만 원을 넘을 수 없습니다.</p>
+
+    <h2 id="caution">11. 중개보수 분쟁과 주의사항</h2>
+    <ul>
+      <li>중개보수와 실비 외에 어떤 명목으로도 금품을 요구할 수 없습니다(공인중개사법 제33조). 상한을 넘겨 받으면 불법입니다.</li>
+      <li>권리관계 확인이나 계약금 반환채무 이행 보장에 드는 실비는 영수증을 첨부해 따로 청구할 수 있습니다.</li>
+      <li>중개보수는 계약 전에 요율과 금액을 문자로라도 남겨 두고, 결제 후에는 영수증을 받으세요.</li>
+      <li>중개사의 고의·과실로 거래가 취소·해제되면 중개보수를 지급하지 않습니다.</li>
+      <li>부가가치세 별도 여부를 먼저 확인하고, 부가세 포함 금액으로 비교하세요.</li>
+      <li>계약 기간 중 전세를 월세로 바꾸는 전환은 임차인 동의가 필요합니다.</li>
+    </ul>
+    <p>전세대출과 보증금 반환보증 조건은 계약 전에 함께 확인하는 것이 좋습니다. 자세한 순서는 <a href="/guide/jeonse-loan-deposit-guarantee">전세대출과 전세보증금 반환보증 가이드</a>에서 볼 수 있습니다.</p>
+    <p>중개보수는 계약 전에 요율과 금액을 확인하고 문자·청구서·영수증으로 남겨 두어야 합니다. 나중에 금액이 달라졌다고 주장하면 다툼이 생기기 쉽습니다.</p>
+
+    <h2 id="checklist">12. 이사·계약 전 체크리스트</h2>
+    <ul>
+      <li>계약 체결일의 한국은행 기준금리와 법정 전환율 상한을 확인했나요?</li>
+      <li>보증금을 월세로 바꿀 때 상한 월세 이내인지 계산했나요?</li>
+      <li>갱신 계약에서 전월세 전환이라면 세입자 동의를 받았나요?</li>
+      <li>월세 증액이라면 5% 상한(별도 규정)을 확인했나요?</li>
+      <li>임대차 거래금액(보증금 + 월세 × 100 또는 × 70)을 계산했나요?</li>
+      <li>중개보수 상한요율·한도액·부가가치세 별도 여부를 확인했나요?</li>
+      <li>실비 청구 시 영수증을 요구했나요?</li>
+      <li>계약서·중개보수 영수증·대화 기록을 보관했나요?</li>
+    </ul>
+    <p>청년이라면 <a href="/guide/youth-rent-support-2027">2027년 청년월세 지원사업</a>과 <a href="/guide/housing-benefit-2026">주거급여</a>도 함께 확인해 보세요.</p>
+    <p>보증금 6,000만 원을 넘거나 월세 30만 원을 넘는 주택 임대차 계약은 계약 체결일부터 30일 안에 임대인과 임차인이 공동으로 임대차 신고를 해야 합니다. 계약서를 첨부해 신고하면 확정일자도 함께 부여됩니다.</p>
+    <p>확정일자는 주민센터·등기소·공증인 등에서 받을 수 있고, 전입신고와 함께 갖추면 우선변제권이 생깁니다. 신고를 빠뜨리면 30만 원 이하의 과태료가 부과될 수 있습니다.</p>
+
+    <h2 id="contract">13. 전월세 계약서에 꼭 적어야 할 것</h2>
+    <p>계약서에는 보증금·월세·계약기간·잔금일과 함께, 보증금을 월세로 전환하는 경우 적용 전환율과 변경 후 월세를 적어 두는 것이 좋습니다. 나중에 다툼이 생겼을 때 기준이 됩니다.</p>
+    <ul>
+      <li>보증금과 월세, 납부일·납부 방법</li>
+      <li>계약기간과 갱신·해지 조건</li>
+      <li>관리비·수선비 부담 주체</li>
+      <li>전세대출·반환보증 가입에 필요한 특약(근저당·질권 제한)</li>
+      <li>전월세 전환 시 적용 전환율과 변경 후 월세</li>
+    </ul>
+    <p>계약서에 상한을 넘는 전환율을 적었더라도 그 부분은 효력이 없습니다. 그래도 서명 전에 법정 상한과 비교해 확인하는 것이 분쟁을 줄이는 길입니다.</p>
+    <p>계약 후에는 30일 안에 주택임대차 신고를 마치고, 계약서 원본과 영수증을 보관하세요.</p>
+
+    <h2 id="faq">14. 자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>2027년 1월 전월세 전환율 상한은 얼마인가요?</summary>
+        <p>2026년 11월 26일 기준금리 3.25%에 연 2%를 더한 연 5.25%입니다. 연 10%와 비교해 낮은 비율을 적용합니다. 2027년 1월 14일 금통위에서 기준금리가 바뀌면 상한도 함께 바뀝니다.</p>
+      </details>
+      <details>
+        <summary>보증금 1억 원을 월세로 바꾸면 월세 상한은 얼마인가요?</summary>
+        <p>1억 원 × 5.25% ÷ 12 = 43만 7,500원입니다. 2억 원이면 87만 5,000원, 5,000만 원이면 21만 8,750원입니다. 전환 대상은 전세보증금에서 바꿀 보증금을 뺀 금액입니다.</p>
+      </details>
+      <details>
+        <summary>전월세 전환율은 어떻게 계산하나요?</summary>
+        <p>월세 × 12 ÷ (전세보증금 − 월세보증금) × 100으로 계산합니다. 예를 들어 전세 3억 원을 보증금 1억 원·월세 90만 원으로 바꾸면 1,080만 원 ÷ 2억 원 = 5.4%입니다. 이 값이 법정 상한 5.25%를 넘으면 상한 초과입니다.</p>
+      </details>
+      <details>
+        <summary>새로 계약하는 집에도 5.25% 상한이 적용되나요?</summary>
+        <p>아니요. 상한은 이미 맺은 임대차에서 보증금을 월세로 전환하는 경우에 적용합니다. 새 세입자와 처음 맺는 계약은 당사자가 정하므로 상한 규제 대상이 아니고, 시세를 가늠하는 참고 숫자로 쓰면 됩니다.</p>
+      </details>
+      <details>
+        <summary>임대인이 전환율 10%를 제시하면 어떻게 하나요?</summary>
+        <p>기준금리가 연 8%를 넘지 않는 한 10%는 법정 상한이 아닙니다. 상한을 넘는 부분은 임차인에게 불리한 약정이라 효력이 없고, 이미 낸 초과분은 반환을 청구할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>이사 갈 집의 중개수수료 상한은 얼마인가요?</summary>
+        <p>보증금 1억 원·월세 50만 원이면 거래금액이 1억 5,000만 원이라 0.3%인 45만 원이 상한입니다. 전세 3억 원이면 0.3%인 90만 원, 매매 6억 원이면 0.4%인 240만 원이 상한이고 부가가치세는 별도입니다.</p>
+      </details>
+      <details>
+        <summary>월세 계약의 거래금액은 어떻게 계산하나요?</summary>
+        <p>보증금 + 월세 × 100으로 계산하고, 그 금액이 5천만 원 미만이면 보증금 + 월세 × 70으로 다시 계산합니다. 보증금 500만 원·월세 30만 원이면 거래금액은 2,600만 원입니다.</p>
+      </details>
+      <details>
+        <summary>부가가치세와 실비도 내야 하나요?</summary>
+        <p>중개보수에는 부가가치세 10%가 별도로 붙고, 권리관계 확인·계약금 반환채무 이행 보장 실비도 영수증 첨부 시 별도로 청구됩니다. 상한요율을 넘는 중개보수나 정해진 것 외의 금품 요구는 불법입니다.</p>
+      </details>
+    </div>
+
+    <p class="small muted">이 글은 2026년 12월 27일 기준 주택임대차보호법 제7조·제7조의2와 같은 법 시행령 제9조, 공인중개사법 시행규칙 별표1(2021.10.19. 신설), 한국은행 기준금리 공시(2026.11.26.)를 바탕으로 정리한 참고 자료입니다. 개별 계약은 분쟁조정위원회나 전문가 확인을 거치세요.</p>
+
+    <div class="btns" style="margin-top:24px">
+      <a class="btn ghost" href="/guide/jeonse-loan-deposit-guarantee">전세대출·보증금 반환보증</a>
+      <a class="btn ghost" href="/guide/youth-rent-support-2027">2027 청년월세 지원사업</a>
+      <a class="btn ghost" href="/guide/housing-benefit-2026">주거급여 선정기준</a>
+      <a class="btn ghost" href="/guide/housing-subscription-guide">주택청약 1순위·가점</a>
+    </div>
+
+    <p><b>2027년 1월 입주·갱신 계약을 앞두고 있다면</b>, 아래 계산기에 보증금과 기준금리를 넣어 법정 월세 상한을 먼저 확인해 보세요.<br>월세로 바꾸기 전에 전세대출과 보증금 반환보증 조건은 아래 가이드에서 이어서 확인할 수 있습니다.</p>
+
+
+  </div>
+
+  <a class="cta-banner" href="/guide/jeonse-loan-deposit-guarantee">
+    <span class="ic" aria-hidden="true">🏠</span>
+    <span class="body">
+      <b>전세대출·보증금 반환보증, 계약 전에 확인할 순서</b>
+      <small>주택도시기금 전세대출 한도·금리와 HUG·HF·SGI 반환보증 조건을 한 번에 정리했습니다. 월세 전환 전에 대출·보증금 반환 조건부터 점검해 보세요.</small>
+    </span>
+    <span class="go">가이드 보기 →</span>
+  </a>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+        <p>1인 셀러·크리에이터·프리랜서를 위한 무료 수익 계산기 허브입니다. 모든 계산은 방문자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.</p>
+        <p>문의: <a href="/contact">문의하기</a></p>
+      </div>
+      <div>
+        <h4>무료 계산기</h4>
+        <ul>
+        <li><a href="/margin-calculator">마진·수수료 계산기</a></li>
+        <li><a href="/consignment-margin">위탁 마진·MOQ 역산기</a></li>
+        <li><a href="/seller-vat-calculator">셀러 부가세 예상 계산기</a></li>
+        <li><a href="/settlement-cashflow-calculator">정산금·운전자본 계산기</a></li>
+        <li><a href="/seo-byte-checker">100바이트 상품명 검사기</a></li>
+        <li><a href="/product-name-checker">상품명 금칙어 검수기</a></li>
+        <li><a href="/youtube-revenue-calculator">숏폼 수익 시뮬레이터</a></li>
+        <li><a href="/global-payout-calculator">해외 플랫폼 실수령 계산기</a></li>
+        <li><a href="/freelancer-tax-calculator">3.3%·부가세 실수령 계산기</a></li>
+        <li><a href="/saju">무료 사주·오늘의 운세</a></li>
+        <li><a href="/unemployment-benefit-calculator">실업급여·조기재취업수당 계산기</a></li>
+        <li><a href="/childcare-benefit-calculator">육아휴직·부모급여·아동수당 계산기</a></li>
+        <li><a href="/childcare-leave-calculator">육아휴직 급여 계산기(6+6)</a></li>
+        <li><a href="/single-parent-support-calculator">한부모·조손 지원금 계산기</a></li>
+        <li><a href="/basic-pension-calculator">기초연금·국민연금·피부양자 체크</a></li>
+        <li><a href="/working-parent-tax-calculator">워킹맘 연말정산 시뮬레이터</a></li>
+        <li><a href="/year-end-tax-calculator">연말정산 환급액 계산기</a></li>
+        <li><a href="/severance-pay-calculator">퇴직금·퇴직소득세 실수령 계산기</a></li>
+        <li><a href="/mortgage-dsr-calculator">주담대 월 상환액·DSR 한도 계산기</a></li>
+        <li><a href="/youth-future-savings-calculator">청년미래적금 만기 계산기</a></li>
+        <li><a href="/basic-livelihood-2027-calculator">기초생활보장 4대 급여 계산기</a></li>
+        <li><a href="/national-employment-support-2027-calculator">국민취업지원제도 계산기</a></li>
+        <li><a href="/idolbom-2027-calculator">아이돌봄 본인부담 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>가이드 · 안내</h4>
+        <ul>
+        <li><a href="/checklist">자가진단 체크리스트 (30문항)</a></li>
+        <li><a href="/guide/dbdbdeep-cpa-guide">디비디비딥 CPA 실전 수익화 가이드</a></li>
+        <li><a href="/guide/margin-basics">마진 계산 5단계: 수수료·배송비·광고비까지 넣는 법</a></li>
+        <li><a href="/guide/product-name-100byte">100바이트 상품명 작성법: 노출과 클릭을 동시에</a></li>
+        <li><a href="/guide/shortform-income">숏폼 수익 구조: RPM·CPM·협찬 단가 이해하기</a></li>
+        <li><a href="/about">사이트 소개</a></li>
+        <li><a href="/contact">문의하기</a></li>
+        <li><a href="/terms">이용약관</a></li>
+        <li><a href="/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 수익·세금은 정책에 따라 달라집니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/common.js?v=20261219a"></script>
+<script>
+
+(function () {
+  'use strict';
+  function el(id) { return document.getElementById(id); }
+  function num(id) {
+    var v = parseFloat(String(el(id).value).replace(/,/g, ''));
+    return isFinite(v) ? v : 0;
+  }
+  function won(n) { return Math.round(n).toLocaleString('ko-KR') + '원'; }
+  function krw(man) { return won(man * 10000); }
+  function pct(x) {
+    var s = (Math.round(x * 100) / 100).toFixed(2);
+    s = s.replace(/\.00$/, '').replace(/(\.\d)0$/, '$1');
+    return s + '%';
+  }
+  function set(id, text) { var e = el(id); if (e) e.textContent = text; }
+
+  var RC_IDS = ['rcJeonse','rcDeposit','rcBase','rcMonthly'];
+  function renderRent() {
+    var jeonse = Math.max(0, num('rcJeonse'));
+    var deposit = Math.max(0, num('rcDeposit'));
+    var base = Math.max(0, num('rcBase'));
+    var monthly = Math.max(0, num('rcMonthly'));
+    var convert = Math.max(0, jeonse - deposit);
+    var rawCap = base + 2;
+    var capPct = Math.min(10, rawCap);
+    var capRate = capPct / 100;
+    var capMonthly = convert * capRate / 12;
+
+    var actual = null;
+    if (monthly > 0 && convert > 0) actual = monthly * 12 / convert * 100;
+    var over = 0;
+    if (monthly > 0 && capMonthly >= 0) over = Math.max(0, monthly - capMonthly);
+
+    el('rcCap').textContent = krw(capMonthly);
+    var sub;
+    if (convert <= 0) {
+      sub = '바꿀 보증금이 전세보증금과 같거나 커서 월세로 전환할 금액이 없습니다.';
+    } else {
+      sub = '전환 대상 ' + krw(convert) + ' × 상한 ' + pct(capPct) + ' ÷ 12';
+    }
+    el('rcSub').textContent = sub;
+    set('rConvert', krw(convert));
+    set('rRate', pct(capPct) + (rawCap > 10 ? ' (연 10% 한도 적용)' : ''));
+    set('rCap', krw(capMonthly));
+
+    var judge;
+    if (convert <= 0) {
+      judge = '전환 금액 없음';
+      set('rActual', '—');
+      set('rOver', '0원');
+    } else if (monthly <= 0) {
+      judge = '제시 월세를 입력해 주세요';
+      set('rActual', '—');
+      set('rOver', '0원');
+    } else {
+      set('rActual', pct(actual));
+      if (over > 0.0001) {
+        judge = '상한 초과';
+        set('rOver', krw(over));
+      } else {
+        judge = '상한 이내';
+        set('rOver', '0원');
+      }
+    }
+    set('rJudge', judge);
+
+    var hero = el('rcHero');
+    hero.classList.remove('warn', 'bad');
+    if (over > 0.0001) hero.classList.add('bad');
+    else if (monthly > 0 && convert > 0) hero.classList.add('warn');
+
+    var note = el('rcNote');
+    note.className = 'note';
+    var msg;
+    if (convert <= 0) {
+      msg = '전세보증금보다 바꿀 보증금이 작아야 월세로 전환할 금액이 생깁니다.';
+    } else if (monthly <= 0) {
+      msg = '법정 상한은 계약일 기준금리에 +2%를 더한 비율(최대 10%)입니다. 임대인이 제시한 월세를 넣으면 실제 전환율과 상한 초과 여부를 판단합니다.';
+    } else if (over > 0.0001) {
+      msg = '실제 전환율 ' + pct(actual) + '이 법정 상한 ' + pct(capPct) + '을 넘습니다. 상한을 넘는 월 ' + krw(over) + '은 임차인에게 불리한 약정이라 효력이 없고 반환을 청구할 수 있습니다.';
+      note.className = 'note warn';
+    } else {
+      msg = '실제 전환율 ' + pct(actual) + '이 법정 상한 ' + pct(capPct) + ' 이내입니다. 상한까지는 월 ' + krw(capMonthly - monthly) + '의 여지가 있습니다.';
+    }
+    note.textContent = msg;
+  }
+
+  RC_IDS.forEach(function (id) {
+    var e = el(id);
+    if (!e) return;
+    e.addEventListener('input', renderRent);
+    e.addEventListener('change', renderRent);
+  });
+  el('rcReset').addEventListener('click', function () {
+    el('rcJeonse').value = 30000;
+    el('rcDeposit').value = 10000;
+    el('rcBase').value = 3.25;
+    el('rcMonthly').value = 0;
+    renderRent();
+  });
+
+  var BUY = [
+    [5000, 0.006, 250000, '5천만 원 미만'],
+    [20000, 0.005, 800000, '5천만 원 이상 ~ 2억 원 미만'],
+    [90000, 0.004, 0, '2억 원 이상 ~ 9억 원 미만'],
+    [120000, 0.005, 0, '9억 원 이상 ~ 12억 원 미만'],
+    [150000, 0.006, 0, '12억 원 이상 ~ 15억 원 미만'],
+    [Infinity, 0.007, 0, '15억 원 이상']
+  ];
+  var LEASE = [
+    [5000, 0.005, 200000, '5천만 원 미만'],
+    [10000, 0.004, 300000, '5천만 원 이상 ~ 1억 원 미만'],
+    [60000, 0.003, 0, '1억 원 이상 ~ 6억 원 미만'],
+    [120000, 0.004, 0, '6억 원 이상 ~ 12억 원 미만'],
+    [150000, 0.005, 0, '12억 원 이상 ~ 15억 원 미만'],
+    [Infinity, 0.006, 0, '15억 원 이상']
+  ];
+  var BC_IDS = ['bcType','bcAmount','bcMonthly'];
+
+  function renderBroker() {
+    var type = el('bcType').value;
+    var amount = Math.max(0, num('bcAmount'));
+    var monthly = Math.max(0, num('bcMonthly'));
+    var isLease = (type === 'lease');
+    el('bcMonthlyWrap').hidden = !isLease;
+    el('bcAmountLabel').textContent = isLease ? '임대차 보증금 (전세는 보증금)' : '매매가 (교환은 큰 가액)';
+
+    var deal = amount;
+    var dealNote = '';
+    if (isLease && monthly > 0) {
+      var g1 = amount + monthly * 100;
+      if (g1 < 5000) {
+        deal = amount + monthly * 70;
+        dealNote = '보증금 + 월세 × 70 (' + krw(amount) + ' + ' + krw(monthly) + ' × 70)';
+      } else {
+        deal = g1;
+        dealNote = '보증금 + 월세 × 100 (' + krw(amount) + ' + ' + krw(monthly) + ' × 100)';
+      }
+    }
+
+    var table = isLease ? LEASE : BUY;
+    var band = table[table.length - 1];
+    for (var i = 0; i < table.length; i++) {
+      if (deal < table[i][0]) { band = table[i]; break; }
+    }
+    var rate = band[1];
+    var limit = band[2];
+    var feeWon = deal * 10000 * rate;
+    var capped = false;
+    if (limit > 0 && feeWon > limit) { feeWon = limit; capped = true; }
+    feeWon = Math.round(feeWon);
+    var vat = Math.round(feeWon * 0.1);
+    var total = feeWon + vat;
+
+    el('bcFee').textContent = won(feeWon);
+    el('bcSub').textContent = '거래금액 ' + krw(deal) + ' · 상한요율 ' + pct(rate * 100) + (capped ? ' · 한도액 적용' : '');
+    set('rDeal', krw(deal) + (dealNote ? ' — ' + dealNote : ''));
+    set('rBand', band[3]);
+    set('rFeeRate', pct(rate * 100));
+    set('rLimit', limit > 0 ? won(limit) : '없음');
+    set('rFee', won(feeWon));
+    set('rVat', '+' + won(vat));
+    set('rTotal', won(total));
+
+    var note = el('bcNote');
+    note.className = 'note';
+    var msg;
+    if (deal <= 0) {
+      msg = '거래금액을 입력하면 상한요율과 한도액을 적용해 상한 중개보수를 계산합니다.';
+    } else if (capped) {
+      msg = '요율을 곱한 금액 ' + won(Math.round(deal * 10000 * rate)) + '이 한도액 ' + won(limit) + '을 넘어 한도액을 상한으로 적용했습니다.';
+    } else {
+      msg = '상한요율 ' + pct(rate * 100) + ' 이내에서 중개의뢰인과 개업공인중개사가 협의해 정합니다. 부가가치세는 별도입니다.';
+    }
+    note.textContent = msg;
+  }
+
+  BC_IDS.forEach(function (id) {
+    var e = el(id);
+    if (!e) return;
+    e.addEventListener('input', renderBroker);
+    e.addEventListener('change', renderBroker);
+  });
+  el('bcReset').addEventListener('click', function () {
+    el('bcType').value = 'lease';
+    el('bcAmount').value = 30000;
+    el('bcMonthly').value = 0;
+    renderBroker();
+  });
+
+  renderRent();
+  renderBroker();
+})();
+
+</script>
+</body>
+</html>
