@@ -603,7 +603,10 @@ input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; marg
   /* AutoRich GA4 cta_click: 외부 수익·제휴 링크 클릭만 전송 */
   document.addEventListener('click', function(e){
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
-    if (!a || !/^https?:\/\/([^\/]+\.)?(3ha\.in|gumroad\.com|etsy\.com|amazon\.com|creatrip\.com|naver\.me|dbdbdeep\.com|tnr\.kr)\//i.test(a.href)) return;
+    if (!a) return;
+    var oc = a.getAttribute('onclick') || ''; /* 자체 gtag 인라인 핸들러가 있으면 중복 전송 방지 */
+    if (oc.indexOf('cta_click') > -1) return;
+    if (!/^https?:\/\/([^\/]+\.)?(3ha\.in|gumroad\.com|etsy\.com|amazon\.com|creatrip\.com|naver\.me|dbdbdeep\.com|tnr\.kr)\//i.test(a.href)) return;
     gtag('event', 'cta_click', {link_url: a.href, link_text: (a.textContent||'').replace(/\s+/g,' ').trim().slice(0,100), link_domain: a.hostname, page_path: location.pathname});
   }, true);
 </script>
