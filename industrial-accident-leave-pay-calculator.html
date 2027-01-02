@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 산재 휴업급여 계산기 — 평균임금 70%·저소득 90%·61세 감액 | AutoRich</title>
+<meta name="description" content="2027년 최고 보상기준 1일 274,575원·최저 85,600원, 최저임금 10,700원 기준. 1일 평균임금과 휴업일수를 넣으면 산재 휴업급여(평균임금 70%), 저소득 90%·최저임금액 85,600원, 61세 이상 감액(별표 1)까지 계산합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://autorich.kr/industrial-accident-leave-pay-calculator">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRich 오토리치">
+<meta property="og:title" content="2027 산재 휴업급여 계산기 — 평균임금 70%·저소득 90%·61세 감액 | AutoRich">
+<meta property="og:description" content="2027년 보상기준과 최저임금 10,700원으로 산재 휴업급여 1일 금액과 총액을 계산합니다.">
+<meta property="og:url" content="https://autorich.kr/industrial-accident-leave-pay-calculator">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 산재 휴업급여 계산기 — 평균임금 70%·저소득 90%·61세 감액 | AutoRich">
+<meta name="twitter:description" content="평균임금 70%, 저소득 90%·최저임금액, 61세 감액을 반영한 2027년 산재 휴업급여 계산기.">
+<style>
+/* AutoRich (오토리치) — autorich.kr */
+:root {
+  --ink: #0e1726;
+  --ink-2: #263349;
+  --muted: #5d6b80;
+  --line: #e3e8ef;
+  --bg: #f6f8fa;
+  --card: #ffffff;
+  --brand: #0f766e;
+  --brand-dark: #0b5b55;
+  --brand-soft: #e6f4f1;
+  --accent: #f59e0b;
+  --accent-soft: #fff7e6;
+  --danger: #dc2626;
+  --ok: #15803d;
+  --radius: 16px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px rgba(16, 24, 40, .06);
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Malgun Gothic", "맑은 고딕", "Noto Sans KR", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.7;
+  font-size: 16px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3, h4 { line-height: 1.35; letter-spacing: -.02em; margin: 0 0 .6em; }
+h1 { font-size: clamp(1.6rem, 4.2vw, 2.35rem); }
+h2 { font-size: clamp(1.28rem, 3vw, 1.6rem); margin-top: 2.2em; }
+h3 { font-size: 1.12rem; margin-top: 1.8em; }
+p { margin: 0 0 1em; }
+ul, ol { padding-left: 1.25em; margin: 0 0 1em; }
+li { margin-bottom: .45em; }
+small { color: var(--muted); }
+code { background: #eef2f6; padding: .1em .4em; border-radius: 6px; font-size: .92em; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2.4em 0; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 780px; }
+
+/* header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, .92);
+  backdrop-filter: saturate(180%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px; gap: 16px;
+}
+.logo { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 1.12rem; color: var(--ink); letter-spacing: -.03em; }
+.logo:hover { text-decoration: none; }
+.logo-mark {
+  width: 28px; height: 28px; border-radius: 9px;
+  background: linear-gradient(135deg, var(--brand), #14b8a6);
+  display: grid; place-items: center; color: #fff; font-size: 15px; font-weight: 800;
+}
+.logo small { display: block; font-size: .62rem; font-weight: 600; color: var(--muted); letter-spacing: .06em; }
+.nav { display: flex; align-items: center; gap: 22px; }
+.nav a { color: var(--ink-2); font-size: .94rem; font-weight: 600; }
+.nav a:hover { color: var(--brand); text-decoration: none; }
+.nav-toggle {
+  display: none; border: 1px solid var(--line); background: #fff; border-radius: 10px;
+  width: 40px; height: 40px; font-size: 1.1rem; cursor: pointer; color: var(--ink);
+}
+@media (max-width: 760px) {
+  .nav { display: none; position: absolute; left: 0; right: 0; top: 64px; background: #fff;
+    border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start;
+    gap: 0; padding: 8px 20px 16px; box-shadow: var(--shadow); }
+  .nav.open { display: flex; }
+  .nav a { padding: 10px 0; width: 100%; border-bottom: 1px solid #f1f4f8; }
+  .nav-toggle { display: grid; place-items: center; }
+}
+
+/* hero */
+.hero { padding: 56px 0 32px; background:
+  radial-gradient(900px 320px at 12% -10%, #e6f4f1 0%, transparent 60%),
+  radial-gradient(700px 300px at 100% 0%, #fff4dd 0%, transparent 55%); }
+.hero h1 { margin-bottom: .35em; }
+.hero .lead { font-size: 1.06rem; color: var(--ink-2); max-width: 620px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--brand-soft); color: var(--brand-dark);
+  font-size: .8rem; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+  margin-bottom: 18px; letter-spacing: .01em;
+}
+.hero-stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.hero-stats span {
+  background: #fff; border: 1px solid var(--line); border-radius: 999px;
+  padding: 7px 14px; font-size: .86rem; color: var(--ink-2); box-shadow: var(--shadow);
+}
+.hero-stats b { color: var(--brand); }
+
+/* cards */
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.card h3 { margin-top: 0; }
+.tool-card { display: flex; flex-direction: column; transition: transform .15s ease, box-shadow .15s ease; }
+.tool-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(16, 24, 40, .10); text-decoration: none; }
+.tool-card .icon {
+  width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+  background: var(--brand-soft); color: var(--brand-dark); font-size: 21px; margin-bottom: 14px;
+}
+.tool-card h3 { color: var(--ink); font-size: 1.06rem; margin-bottom: .35em; }
+.tool-card p { color: var(--muted); font-size: .92rem; margin-bottom: 1em; }
+.tool-card .go { margin-top: auto; font-size: .88rem; font-weight: 700; color: var(--brand); }
+
+/* calculator */
+.calc {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 20px; align-items: start;
+  margin: 26px 0 10px;
+}
+@media (max-width: 860px) { .calc { grid-template-columns: 1fr; } }
+.panel {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.panel h2, .panel h3 { margin-top: 0; }
+.field { margin-bottom: 15px; }
+.field:last-child { margin-bottom: 0; }
+.field label, .field .label { display: block; font-size: .88rem; font-weight: 700; color: var(--ink-2); margin-bottom: 6px; }
+.field .hint { font-size: .78rem; color: var(--muted); font-weight: 500; margin-top: 4px; display: block; }
+.input-row { display: flex; gap: 8px; align-items: stretch; }
+input[type="number"], input[type="text"], select, textarea {
+  width: 100%; font: inherit; font-size: .95rem; color: var(--ink);
+  background: #fff; border: 1px solid #cfd8e3; border-radius: 10px; padding: 11px 12px;
+  outline: none; transition: border-color .12s, box-shadow .12s;
+}
+input[type="number"]:focus, input[type="text"]:focus, select:focus, textarea:focus {
+  border-color: var(--brand); box-shadow: 0 0 0 3px rgba(15, 118, 110, .12);
+}
+.input-row .unit {
+  display: grid; place-items: center; padding: 0 12px; background: #f1f5f9;
+  border: 1px solid #cfd8e3; border-left: 0; border-radius: 0 10px 10px 0; font-size: .85rem; color: var(--muted);
+}
+.input-row input { border-radius: 10px 0 0 10px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 520px) { .two-col { grid-template-columns: 1fr; } }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button {
+  font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer;
+  border: 1px solid #cfd8e3; background: #fff; color: var(--ink-2);
+  border-radius: 999px; padding: 6px 12px;
+}
+.seg button:hover { border-color: var(--brand); color: var(--brand-dark); }
+.seg button.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+/* results */
+.result-hero {
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; border-radius: 14px; padding: 20px; margin-bottom: 14px;
+}
+.result-hero .k { font-size: .82rem; opacity: .85; font-weight: 600; }
+.result-hero .v { font-size: clamp(1.7rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.2; }
+.result-hero .sub { font-size: .86rem; opacity: .9; margin-top: 4px; }
+.result-hero.bad { background: linear-gradient(135deg, #b91c1c, #991b1b); }
+.result-hero.warn { background: linear-gradient(135deg, #b45309, #92400e); }
+.rows { border-top: 1px solid var(--line); }
+.row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.row .k { color: var(--muted); }
+.row .v { font-weight: 700; font-variant-numeric: tabular-nums; }
+.row.total { font-size: 1rem; }
+.row.total .v { color: var(--brand-dark); }
+.row.neg .v { color: var(--danger); }
+.badge { display: inline-block; font-size: .74rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+.badge.ok { background: #dcfce7; color: var(--ok); }
+.badge.bad { background: #fee2e2; color: var(--danger); }
+.badge.warn { background: var(--accent-soft); color: #b45309; }
+.note { font-size: .82rem; color: var(--muted); background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px; padding: 12px 14px; }
+.note.warn { background: #fffaf0; border-color: #f5d9a8; color: #8a5a08; }
+.btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 6px; justify-content: center;
+  font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer;
+  border: 1px solid var(--brand); background: var(--brand); color: #fff;
+  border-radius: 10px; padding: 10px 16px;
+}
+.btn:hover { background: var(--brand-dark); text-decoration: none; }
+.btn.ghost { background: #fff; color: var(--brand-dark); }
+.btn.ghost:hover { background: var(--brand-soft); }
+.btn:disabled { opacity: .5; cursor: default; }
+
+/* gauge / meter */
+.meter { height: 10px; background: #e9eef4; border-radius: 999px; overflow: hidden; margin: 8px 0 6px; }
+.meter > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; transition: width .2s; }
+.meter.over > i { background: linear-gradient(90deg, #f59e0b, #dc2626); }
+
+/* prose */
+.prose { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 4vw, 40px); box-shadow: var(--shadow); }
+.prose h2 { margin-top: 2em; padding-top: .2em; }
+.prose h2:first-of-type { margin-top: 1.2em; }
+.prose h3 { color: var(--ink); }
+.prose table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 1em 0 1.4em; }
+.prose th, .prose td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+.prose th { background: #f3f7f6; font-weight: 700; }
+.prose blockquote { margin: 1.2em 0; padding: 12px 16px; background: var(--brand-soft); border-left: 3px solid var(--brand); border-radius: 0 10px 10px 0; }
+.prose blockquote p:last-child { margin-bottom: 0; }
+.prose .toc { background: #f8fafc; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; font-size: .9rem; }
+.prose .toc ol { margin: 0; }
+
+/* misc sections */
+.section { padding: 44px 0; }
+.section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.section-title h2 { margin: 0; }
+.section-title a { font-size: .88rem; font-weight: 700; }
+.faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details[open] summary { margin-bottom: 8px; }
+.faq p:last-child { margin-bottom: 0; }
+.breadcrumb { font-size: .84rem; color: var(--muted); padding: 18px 0 0; }
+.breadcrumb a { color: var(--muted); }
+.updated { font-size: .82rem; color: var(--muted); }
+
+/* footer */
+.site-footer { margin-top: 60px; background: #0e1726; color: #cbd5e1; padding: 44px 0 30px; font-size: .9rem; }
+.site-footer a { color: #e2e8f0; }
+.site-footer a:hover { color: #fff; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
+@media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 22px; } }
+.site-footer .logo { color: #fff; }
+.site-footer .logo small { color: #94a3b8; }
+.site-footer ul { list-style: none; padding: 0; margin: 0; }
+.site-footer li { margin-bottom: 8px; }
+.site-footer h4 { color: #fff; font-size: .9rem; letter-spacing: .02em; }
+.footer-bottom { border-top: 1px solid #1e293b; margin-top: 30px; padding-top: 18px; color: #94a3b8; font-size: .82rem; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* utilities */
+.mt-0 { margin-top: 0 !important; }
+.center { text-align: center; }
+.muted { color: var(--muted); }
+.small { font-size: .86rem; }
+.nowrap { white-space: nowrap; }
+.skip { position: absolute; left: -9999px; }
+@media print { .site-header, .site-footer, .btns { display: none; } body { background: #fff; } }
+
+/* 검수기 하이라이트 · 칩 */
+.preview {
+  background: #f8fafc; border: 1px dashed #d8e0ea; border-radius: 10px;
+  padding: 12px 14px; font-size: .95rem; line-height: 1.95; min-height: 52px; word-break: break-all;
+}
+.preview mark {
+  background: #fef3c7; color: #92400e; padding: 1px 2px; border-radius: 4px; font-weight: 700;
+}
+.preview mark.bad {
+  background: #fee2e2; color: #b91c1c; text-decoration: underline wavy #dc2626;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips .badge { font-size: .8rem; padding: 4px 10px; font-weight: 700; }
+.chips .badge small { font-weight: 600; }
+
+/* 숫자 입력 스피너 정리 */
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+/* 작은 화면 보정 */
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  .hero { padding: 36px 0 22px; }
+  .panel { padding: 18px; }
+  .result-hero { padding: 16px; }
+  .prose { padding: 18px; }
+  .site-header .wrap { height: 58px; }
+  .nav { top: 58px; }
+}
+
+/* 좁은 화면에서 표 가로 스크롤 */
+@media (max-width: 620px) {
+  .prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .prose th, .prose td { white-space: nowrap; }
+  .row { font-size: .88rem; }
+  .row .k { flex: 1 1 auto; min-width: 0; }
+  .row .v { flex: 0 0 auto; }
+  .btns .btn { flex: 1 1 auto; }
+}
+
+/* 자가진단 체크리스트 */
+.check-overview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .check-overview { grid-template-columns: 1fr; } }
+.check-stat {
+  font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+  background: #fff; border: 1px solid var(--line); border-radius: 14px;
+  padding: 15px 16px; box-shadow: var(--shadow);
+  transition: border-color .15s, transform .15s;
+}
+.check-stat:hover { border-color: var(--brand); transform: translateY(-2px); }
+.check-stat.on { border-color: var(--brand); box-shadow: 0 0 0 2px rgba(15, 118, 110, .16), var(--shadow); }
+.check-stat .t { display: flex; align-items: center; gap: 8px; font-size: .84rem; font-weight: 700; color: var(--ink-2); }
+.check-stat .t .n { margin-left: auto; font-size: .74rem; font-weight: 700; color: var(--brand-dark); background: var(--brand-soft); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.check-stat .score { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.check-stat .score b { font-size: 1.42rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+.check-stat .meter { display: block; margin: 10px 0 6px; }
+.check-stat .sub { display: block; font-size: .78rem; color: var(--muted); }
+
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 24px; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.tabs [role="tab"] {
+  font: inherit; font-size: .92rem; font-weight: 700; cursor: pointer;
+  color: var(--ink-2); background: #eef2f6; border: 1px solid var(--line); border-bottom: 0;
+  border-radius: 12px 12px 0 0; padding: 11px 16px;
+}
+.tabs [role="tab"]:hover { color: var(--brand-dark); }
+.tabs [role="tab"][aria-selected="true"] { background: #fff; color: var(--brand-dark); box-shadow: inset 0 3px 0 var(--brand); }
+.tabs [role="tab"] .cnt { margin-left: 6px; font-size: .76rem; color: var(--muted); }
+.tabs [role="tab"][aria-selected="true"] .cnt { color: var(--brand); }
+.tab-panel { display: none; }
+.tab-panel.on { display: block; }
+
+.checklist { list-style: none; padding: 0; margin: 14px 0 0; }
+.checklist li[data-key] { margin: 0; border-bottom: 1px solid var(--line); }
+.checklist li[data-key]:last-child { border-bottom: 0; }
+.check-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 2px; cursor: pointer; }
+.check-item input[type="checkbox"] { flex: 0 0 auto; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--brand); cursor: pointer; }
+.check-text { display: block; min-width: 0; }
+.check-text b { display: block; font-size: .94rem; font-weight: 700; line-height: 1.5; color: var(--ink); }
+.check-text small { display: block; margin-top: 3px; font-size: .8rem; line-height: 1.55; }
+.check-item input:checked + .check-text b { color: var(--brand-dark); }
+.check-item input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+.check-actions { list-style: none; padding: 0; margin: 8px 0 0; }
+.check-actions li { margin: 0 0 8px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: #f8fafc; }
+.check-actions .act-t { display: block; font-size: .88rem; font-weight: 700; color: var(--ink); line-height: 1.45; }
+.check-actions p { margin: 4px 0 8px; font-size: .83rem; color: var(--ink-2); line-height: 1.55; }
+.act-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.act-links a { font-size: .79rem; font-weight: 700; color: var(--brand-dark); border: 1px solid var(--brand); border-radius: 999px; padding: 4px 10px; background: #fff; }
+.act-links a:hover { background: var(--brand-soft); text-decoration: none; }
+.all-good { border: 1px dashed #9fd3cc; background: var(--brand-soft); color: var(--brand-dark); border-radius: 12px; padding: 12px 14px; font-size: .86rem; font-weight: 600; line-height: 1.55; }
+
+.rel-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.rel-links a {
+  display: inline-flex; align-items: center; font-size: .82rem; font-weight: 700;
+  color: var(--brand-dark); background: #fff; border: 1px solid var(--line);
+  border-radius: 10px; padding: 7px 11px; box-shadow: var(--shadow);
+}
+.rel-links a:hover { border-color: var(--brand); background: var(--brand-soft); text-decoration: none; }
+
+/* 체크리스트 유도 배너 */
+.cta-banner {
+  display: flex; align-items: center; gap: 14px; margin-top: 22px; padding: 18px 22px;
+  border-radius: var(--radius); background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff; box-shadow: var(--shadow);
+}
+.cta-banner:hover { text-decoration: none; filter: brightness(1.06); }
+.cta-banner .ic { flex: 0 0 auto; font-size: 1.5rem; line-height: 1; }
+.cta-banner .body { flex: 1 1 auto; min-width: 0; }
+.cta-banner b { display: block; font-size: .98rem; line-height: 1.4; letter-spacing: -.01em; }
+.cta-banner small { display: block; margin-top: 2px; font-size: .82rem; line-height: 1.5; color: #d5efeb; }
+.cta-banner .go { flex: 0 0 auto; font-size: .84rem; font-weight: 800; color: var(--brand-dark); background: #fff; border-radius: 999px; padding: 8px 14px; white-space: nowrap; }
+@media (max-width: 620px) {
+  .cta-banner { flex-wrap: wrap; padding: 16px 18px; gap: 10px; }
+  .cta-banner .go { width: 100%; text-align: center; }
+  .tabs [role="tab"] { padding: 10px 12px; font-size: .86rem; }
+}
+
+/* 무료 사주·오늘의 운세 */
+.date-row { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 8px; }
+.saju-empty { text-align: center; padding: 26px 8px; color: var(--muted); }
+.saju-empty .ic { display: block; font-size: 2.2rem; line-height: 1.2; margin-bottom: 8px; }
+.saju-empty b { display: block; color: var(--ink); font-size: 1.02rem; margin-bottom: 6px; }
+.saju-empty p { margin: 0; font-size: .88rem; line-height: 1.6; }
+.result-hero.saju-hero .v { font-size: clamp(1.28rem, 4.2vw, 1.66rem); }
+.pillars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 4px 0; }
+.pillar { display: flex; flex-direction: column; align-items: center; gap: 1px; background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 4px; text-align: center; }
+.pillar .p-pos { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.pillar .p-gan, .pillar .p-ji { font-size: 1.5rem; font-weight: 800; line-height: 1.28; letter-spacing: 0; }
+.pillar .p-el { font-size: .72rem; color: var(--muted); }
+.pillar .p-hanja { font-size: .7rem; color: #94a3b8; letter-spacing: .02em; }
+.pillar.off .p-gan, .pillar.off .p-ji { color: #cbd5e1; }
+.el-wood { color: #15803d; }
+.el-fire { color: #dc2626; }
+.el-earth { color: #b45309; }
+.el-metal { color: #64748b; }
+.el-water { color: #1d4ed8; }
+.el-bars { display: flex; flex-direction: column; gap: 10px; }
+.el-row { display: grid; grid-template-columns: 122px minmax(0, 1fr) 92px; gap: 10px; align-items: center; }
+.el-name { display: flex; align-items: baseline; gap: 6px; font-size: .88rem; }
+.el-name b { font-size: 1.05rem; }
+.el-name small { font-size: .72rem; font-weight: 500; }
+.el-meter { display: block; height: 12px; background: #eef2f6; border-radius: 999px; overflow: hidden; }
+.el-meter > i { display: block; height: 100%; border-radius: 999px; transition: width .25s; }
+.el-cnt { text-align: right; font-size: .86rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.el-cnt small { font-weight: 500; }
+.el-row.zero .el-cnt { color: var(--danger); }
+.mini-card { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #f8fafc; }
+.mini-card b { display: block; font-size: .86rem; margin-bottom: 4px; color: var(--ink); }
+.mini-card p { margin: 0; font-size: .84rem; color: var(--ink-2); line-height: 1.62; }
+.mini-card.strong { border-left: 3px solid var(--brand); }
+.mini-card.weak { border-left: 3px solid var(--accent); }
+.talent-cards { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+.talent-card { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; background: #f8fafc; }
+.talent-card.top { border-color: var(--brand); background: #f0faf8; box-shadow: 0 0 0 2px rgba(15, 118, 110, .12); }
+.tc-head { display: flex; gap: 10px; align-items: flex-start; }
+.tc-icon { font-size: 1.3rem; line-height: 1.3; }
+.tc-head b { font-size: .98rem; margin-right: 6px; }
+.tc-pct { font-size: .78rem; color: var(--muted); margin-top: 2px; }
+.tc-pct b { color: var(--brand-dark); }
+.tc-bar { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin: 8px 0; }
+.tc-bar > i { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; }
+.talent-card p { font-size: .86rem; margin: 0 0 8px; line-height: 1.65; }
+.talent-card .tc-fit { font-size: .8rem; color: var(--ink-2); }
+.god-bars { display: flex; flex-direction: column; gap: 8px; }
+.god-row { display: grid; grid-template-columns: 156px minmax(0, 1fr) 46px; gap: 10px; align-items: center; }
+.god-name { font-size: .86rem; font-weight: 700; }
+.god-name small { font-weight: 500; font-size: .72rem; }
+.god-cnt { text-align: right; font-size: .84rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.today-box .meter { margin: 8px 0 0; }
+.today-score-row { display: flex; align-items: center; gap: 10px; }
+.today-score-row .big { font-size: clamp(1.8rem, 6vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.15; color: var(--brand-dark); }
+.fstars { letter-spacing: 1px; font-size: .95rem; }
+.fstars span { color: #d7dee7; }
+.fstars span.on { color: #f59e0b; }
+.luck-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.luck-card { background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }
+.luck-card .luck-k { font-size: .76rem; font-weight: 700; color: var(--muted); }
+.luck-card b { font-size: 1.02rem; }
+.luck-card small { font-size: .74rem; }
+.luck-swatch { width: 30px; height: 30px; border-radius: 999px; border: 1px solid rgba(0, 0, 0, .12); margin: 4px 0 2px; }
+.luck-num { display: inline-grid; place-items: center; min-width: 42px; height: 42px; padding: 0 8px; border-radius: 12px; background: var(--brand-soft); color: var(--brand-dark); font-size: 1.4rem; font-weight: 800; margin: 2px 0; }
+@media (max-width: 760px) {
+  .luck-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .el-row { grid-template-columns: 98px minmax(0, 1fr) 72px; }
+  .el-name small { display: none; }
+  .god-row { grid-template-columns: 118px minmax(0, 1fr) 40px; }
+  .pillars { gap: 6px; }
+  .pillar { padding: 10px 3px; }
+  .pillar .p-gan, .pillar .p-ji { font-size: 1.3rem; }
+  .row .v[style*="max-width"] { max-width: 62% !important; }
+}
+
+/* ==== AutoRich draft additions (wave3: lawsuit cost / industrial accident leave pay / registration license tax) ==== */
+input[type="date"]{width:100%;font:inherit;font-size:.95rem;color:var(--ink);background:#fff;border:1px solid #cfd8e3;border-radius:10px;padding:10px 12px;outline:none;min-height:44px}
+input[type="date"]:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,118,110,.12)}
+.soft{font-weight:500;color:var(--muted);font-size:.8rem}
+.panel-title{font-size:1.05rem;margin:0 0 14px;color:var(--brand-dark)}
+.ad-slot{margin:20px 0;padding:12px;border:1px dashed #cfd8e3;border-radius:12px;text-align:center;color:#94a3b8;font-size:.78rem;background:#fff}
+.row .v{max-width:66%;text-align:right;overflow-wrap:anywhere}
+.check-line{display:flex;align-items:flex-start;gap:8px;font-size:.88rem;font-weight:700;color:var(--ink-2);cursor:pointer;margin-bottom:6px}
+.check-line input[type="checkbox"]{width:18px;height:18px;margin:2px 0 0;accent-color:var(--brand);flex:0 0 auto}
+.ar-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1em 0 1.4em}
+.ar-table-wrap table{margin:0;min-width:540px}
+.ar-table-wrap caption{color:var(--ink-2)}
+.sub-h{font-size:.98rem;margin:20px 0 12px;color:var(--brand-dark);border-top:1px solid var(--line);padding-top:16px}
+.sub-h:first-child{border-top:0;padding-top:0;margin-top:0}
+.count-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.count-grid .cbox label{display:block;font-size:.76rem;font-weight:700;color:var(--ink-2);margin-bottom:3px;text-align:center}
+.count-grid .cbox input{width:100%;text-align:center;padding:8px 4px;border-radius:10px}
+.fine{font-size:.8rem;color:var(--muted);line-height:1.6}
+
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"산재보험 휴업급여 계산기 (2027년)","url":"https://autorich.kr/industrial-accident-leave-pay-calculator","applicationCategory":"FinanceApplication","operatingSystem":"All","browserRequirements":"자바스크립트가 켜진 최신 웹 브라우저","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"inLanguage":"ko-KR","isAccessibleForFree":true,"datePublished":"2027-01-02","dateModified":"2027-01-02","description":"1일 평균임금과 휴업일수로 2027년 산재보험 휴업급여(평균임금 70%, 저소득 90%, 61세 이상 감액)를 계산하는 무료 계산기입니다."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://autorich.kr/"},{"@type":"ListItem","position":2,"name":"계산기 허브","item":"https://autorich.kr/calculator"},{"@type":"ListItem","position":3,"name":"산재보험 휴업급여 계산기","item":"https://autorich.kr/industrial-accident-leave-pay-calculator"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"산재 휴업급여는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"업무상 사유로 부상당하거나 질병에 걸린 근로자가 요양으로 취업하지 못한 기간에 대해 1일당 평균임금의 70%를 지급합니다(산업재해보상보험법 제52조). 취업하지 못한 기간이 3일 이내이면 지급하지 않고, 4일 이상이면 첫 3일을 빼지 않고 전체 기간으로 계산합니다."}},{"@type":"Question","name":"2027년 최고·최저 보상기준은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"2027년 최고 보상기준 금액은 1일 274,575원, 최저 보상기준 금액은 1일 85,600원입니다(고용노동부고시 제2026-113호, 2027년 1월 1일부터 시행). 평균임금이 274,575원을 넘으면 그 금액으로 계산하므로 1일 휴업급여는 최대 192,202원입니다. 최저 보상기준은 휴업급여에서 평균임금을 끌어올리는 데 쓰지 않습니다(같은 법 제36조 제7항 단서)."}},{"@type":"Question","name":"임금이 낮으면 휴업급여가 오르나요?","acceptedAnswer":{"@type":"Answer","text":"평균임금의 70%가 최저 보상기준의 80%(2027년 68,480원) 이하이면 평균임금의 90%로 다시 계산합니다(제54조 제1항 본문). 90%가 68,480원을 넘으면 68,480원으로 제한하고(같은 항 단서), 68,480원 이하이면 최저임금액인 85,600원을 받습니다(제54조 제2항). 2027년에는 평균임금이 약 76,089원 이하이면 85,600원입니다."}},{"@type":"Question","name":"61세가 넘으면 휴업급여가 줄어드나요?","acceptedAnswer":{"@type":"Answer","text":"61세가 되면 별표 1에 따라 61세는 66/70, 62세는 62/70, 63세는 58/70, 64세는 54/70, 65세 이후는 50/70로 줄어듭니다(제55조). 다만 61세 이후에 취업 중 업무상 재해로 요양하거나, 61세 전에 업무상 질병으로 장해급여를 받은 사람이 그 질병으로 처음 요양하면 요양을 시작한 날부터 2년 동안 감액하지 않습니다(시행령 제51조)."}},{"@type":"Question","name":"평균임금은 어떻게 구하나요?","acceptedAnswer":{"@type":"Answer","text":"평균임금은 사고가 난 날(질병은 진단으로 발생이 확정된 날) 이전 3개월 동안 지급된 임금 총액을 그 기간의 총일수로 나눈 금액입니다(근로기준법 제2조). 상여금과 연차휴가 미사용수당은 직전 1년간 받은 금액의 3/12을 더해 산입하고, 계산한 평균임금이 통상임금보다 적으면 통상임금을 평균임금으로 봅니다. 이 계산기의 3개월 임금 입력은 상여금을 빼지 않은 단순 나눗셈이므로 지급결정서의 평균임금으로 확인하세요."}}]}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8318156262832179" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KJ8MCXF10N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KJ8MCXF10N');
+</script>
+<script>
+  /* AutoRich GA4 cta_click: 외부 수익·제휴 링크 클릭만 전송 */
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var oc = a.getAttribute('onclick') || ''; /* 자체 gtag 인라인 핸들러가 있으면 중복 전송 방지 */
+    if (oc.indexOf('cta_click') > -1) return;
+    if (!/^https?:\/\/([^\/]+\.)?(3ha\.in|gumroad\.com|etsy\.com|amazon\.com|creatrip\.com|naver\.me|dbdbdeep\.com|tnr\.kr)\//i.test(a.href)) return;
+    gtag('event', 'cta_click', {link_url: a.href, link_text: (a.textContent||'').replace(/\s+/g,' ').trim().slice(0,100), link_domain: a.hostname, page_path: location.pathname});
+  }, true);
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">A</span><span>AutoRich<small>오토리치</small></span></a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/calculator">계산기 허브</a>
+      <a href="/guide">가이드</a>
+      <a href="/about">소개</a>
+      <a href="/contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="breadcrumb"><a href="/">홈</a> › <a href="/calculator">계산기 허브</a> › 산재보험 휴업급여 계산기</div>
+  <h1>산재보험 휴업급여 계산기 (2027년 보상기준)</h1>
+  <p class="lead muted" style="max-width:840px">업무상 재해로 요양하느라 일하지 못한 날에 받는 <b>산재 휴업급여</b>를 계산합니다. 원칙은 <b>1일 평균임금의 70%</b>(산재보험법 제52조)이고, 임금이 낮으면 <b>90% 또는 최저임금액 85,600원</b>(제54조), 61세가 넘으면 <b>별표 1 감액</b>(제55조)을 적용합니다. 2027년 <b>최고 보상기준 1일 274,575원·최저 보상기준 1일 85,600원</b>(고용노동부고시 제2026-113호) 기준입니다.</p>
+  <p class="updated">기준일 2027-01-02 · 계산은 브라우저 안에서만 실행되며 입력값은 전송되지 않습니다.</p>
+
+  <!-- AdSense Slot: CALC02_TOP_RESPONSIVE -->
+
+  <div class="calc">
+    <section class="panel" aria-labelledby="inputHeading">
+      <h2 id="inputHeading" class="panel-title">1. 평균임금과 휴업 기간</h2>
+      <div class="field">
+        <label for="avgMode">평균임금 입력 방법</label>
+        <select id="avgMode">
+          <option value="direct">1일 평균임금을 직접 입력</option>
+          <option value="earn">최근 3개월 임금 총액으로 계산</option>
+        </select>
+        <span class="hint">평균임금은 사고 전 3개월 임금 총액 ÷ 그 기간의 총일수입니다(근로기준법 제2조).</span>
+      </div>
+      <div id="avgWageWrap">
+        <div class="field">
+          <label for="avgWage">1일 평균임금</label>
+          <div class="input-row"><input type="number" id="avgWage" value="150000" min="0" step="1000" inputmode="numeric"><span class="unit">원</span></div>
+          <span class="hint">274,575원을 넘으면 최고 보상기준으로 깎아서 계산합니다.</span>
+        </div>
+      </div>
+      <div id="earnWrap" hidden>
+        <div class="two-col">
+          <div class="field">
+            <label for="wage3m">최근 3개월 임금 총액</label>
+            <div class="input-row"><input type="number" id="wage3m" value="9000000" min="0" step="100000" inputmode="numeric"><span class="unit">원</span></div>
+            <span class="hint">기본급·수당·상여금(3/12) 등 지급된 임금 합계</span>
+          </div>
+          <div class="field">
+            <label for="days3m">그 기간의 총일수</label>
+            <div class="input-row"><input type="number" id="days3m" value="90" min="1" max="366" step="1" inputmode="numeric"><span class="unit">일</span></div>
+            <span class="hint">보통 89~92일(역월)</span>
+          </div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="days">요양으로 취업하지 못한 날 (휴업일수)</label>
+          <div class="input-row"><input type="number" id="days" value="30" min="0" max="3660" step="1" inputmode="numeric"><span class="unit">일</span></div>
+          <span class="hint">3일 이내면 지급 대상이 아닙니다(4일 이상이면 전체 일수)</span>
+        </div>
+        <div class="field">
+          <label for="ageBand">휴업급여를 받는 당시 연령</label>
+          <select id="ageBand">
+            <option value="under60">60세 이하 (감액 없음)</option>
+            <option value="61">61세</option>
+            <option value="62">62세</option>
+            <option value="63">63세</option>
+            <option value="64">64세</option>
+            <option value="65">65세 이후</option>
+          </select>
+          <span class="hint">61세부터 별표 1에 따라 감액</span>
+        </div>
+      </div>
+
+      <label class="check-line" id="deferredWrap"><input type="checkbox" id="deferred"> 61세 이후 취업 중 재해 또는 61세 전 업무상 질병 장해 후 최초 요양 — 2년간 감액 유예</label>
+
+      <div class="seg" id="presets" aria-label="자주 쓰는 예시">
+        <button type="button" data-mode="direct" data-avg="150000" data-days="30" data-age="under60" data-def="0">평균임금 15만 원·30일</button>
+        <button type="button" data-mode="direct" data-avg="300000" data-days="30" data-age="under60" data-def="0">평균임금 30만 원 (상한)</button>
+        <button type="button" data-mode="direct" data-avg="70000" data-days="30" data-age="under60" data-def="0">저소득 7만 원 (최저임금액)</button>
+        <button type="button" data-mode="earn" data-wage="9000000" data-d3="90" data-days="30" data-age="under60" data-def="0">3개월 900만 원·30일</button>
+        <button type="button" data-mode="direct" data-avg="150000" data-days="30" data-age="61" data-def="0">61세·평균임금 15만 원</button>
+      </div>
+
+      <div class="btns">
+        <button type="button" class="btn ghost" id="resetBtn">예시값으로 초기화</button>
+        <button type="button" class="btn" id="copyBtn">결과 복사</button>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="resultHeading">
+      <h2 id="resultHeading" class="panel-title">2. 계산 결과</h2>
+      <div class="result-hero" id="hero">
+        <div class="k">예상 휴업급여</div>
+        <div class="v" id="benefitValue">—</div>
+        <div class="sub" id="heroSub">—</div>
+      </div>
+      <div><span class="badge ok" id="verdictBadge">—</span></div>
+      <div class="rows" style="margin-top:10px">
+        <div class="row"><span class="k">1일 평균임금 (입력·산정)</span><span class="v" id="rowAvgRaw">—</span></div>
+        <div class="row"><span class="k">최고 보상기준 적용 후 평균임금</span><span class="v" id="rowAvgApplied">—</span></div>
+        <div class="row"><span class="k">1일 지급액 산정 기준</span><span class="v" id="rowBranch">—</span></div>
+        <div class="row"><span class="k">61세 이상 감액 (별표 1)</span><span class="v" id="rowAge">—</span></div>
+        <div class="row total"><span class="k">1일 휴업급여</span><span class="v" id="rowDaily">—</span></div>
+        <div class="row"><span class="k">지급일수</span><span class="v" id="rowDays">—</span></div>
+        <div class="row total"><span class="k">예상 휴업급여 총액</span><span class="v" id="rowTotal">—</span></div>
+        <div class="row"><span class="k">2027년 최고·최저 보상기준</span><span class="v" id="rowStd">1일 274,575원 · 85,600원</span></div>
+      </div>
+      <div class="note" id="verdictNote" style="margin-top:12px">—</div>
+    </section>
+  </div>
+
+  <!-- AdSense Slot: CALC02_MID_RESPONSIVE -->
+
+  <article class="prose">
+    <h2>2027년 휴업급여 기준 — 최고 274,575원, 최저 85,600원</h2>
+    <p>산재보험 급여는 평균임금을 바탕으로 계산하고, 평균임금이 너무 높거나 낮으면 <b>최고·최저 보상기준</b>을 적용합니다(산재보험법 제36조 제7항). 2026년 12월 31일 고용노동부고시 제2026-113호로 2027년 금액이 확정되었습니다.</p>
+    <div class="ar-table-wrap">
+      <table>
+        <caption style="text-align:left;font-weight:700;padding:6px 0">2027년 산재보험 보상기준 (2027. 1. 1. ~ 12. 31.)</caption>
+        <thead>
+          <tr><th>구분</th><th>2027년</th><th>2026년</th><th>휴업급여에서의 쓰임</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>최고 보상기준</td><td>1일 274,575원</td><td>1일 268,299원</td><td>평균임금 상한 — 70%로 최대 192,202원</td></tr>
+          <tr><td>최저 보상기준</td><td>1일 85,600원</td><td>1일 82,560원</td><td>저소득 특례의 80% 기준(68,480원)으로 사용. 평균임금 하한으로는 쓰지 않음</td></tr>
+          <tr><td>최저임금액 (시간급 10,700원 × 8시간)</td><td>1일 85,600원</td><td>1일 82,560원</td><td>제54조 제2항의 1일 지급액 하한</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>최저 보상기준은 전체 근로자 임금 평균액의 절반으로 정하되 최저임금액보다 적으면 최저임금액으로 합니다. 2027년에는 최저임금이 시간급 10,700원(고용노동부 고시 제2026-60호)으로 올라 최저 보상기준과 최저임금액이 모두 1일 85,600원입니다. 다만 <b>휴업급여와 상병보상연금에는 최저 보상기준을 평균임금으로 끌어올리는 규정이 적용되지 않습니다</b>(제36조 제7항 단서). 대신 아래 저소득 특례가 따로 있습니다.</p>
+
+    <h2>원칙은 평균임금의 70% — 3일 이내는 지급 없음</h2>
+    <p>휴업급여는 업무상 사유로 부상당하거나 질병에 걸린 근로자가 요양으로 취업하지 못한 기간에 대해 1일당 평균임금의 70%를 지급합니다(제52조 본문). 취업하지 못한 기간이 <b>3일 이내</b>이면 지급하지 않고(같은 조 단서), <b>4일 이상</b>이면 첫 3일을 빼지 않고 전체 기간으로 계산합니다. 예를 들어 1일 평균임금 15만 원이면 하루 10만 5,000원, 30일이면 315만 원입니다.</p>
+    <p>평균임금은 사고가 난 날(질병은 진단으로 발생이 확정된 날) 이전 3개월 동안 지급된 임금 총액을 그 기간의 총일수로 나눈 금액입니다(근로기준법 제2조). 기본급뿐 아니라 연장·야간·휴일근로수당, 정기 상여금이 들어가고, 상여금과 연차휴가 미사용수당은 직전 1년간 받은 금액의 3/12을 더하는 방식으로 산입합니다. 계산한 평균임금이 통상임금보다 적으면 통상임금을 평균임금으로 봅니다.</p>
+
+    <h2>저소득 특례 — 70%가 68,480원 이하면 90% 또는 85,600원</h2>
+    <p>제54조는 임금이 낮은 근로자를 두 단계로 보정합니다. 2027년 기준으로 정리하면 다음과 같습니다.</p>
+    <div class="ar-table-wrap">
+      <table>
+        <caption style="text-align:left;font-weight:700;padding:6px 0">2027년 저소득 휴업급여 (최저 보상기준 85,600원의 80% = 68,480원)</caption>
+        <thead>
+          <tr><th>1일 평균임금</th><th>계산</th><th>1일 휴업급여</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>약 97,829원 초과</td><td>평균임금 × 70% (70%가 68,480원 초과)</td><td>평균임금 × 70%</td></tr>
+          <tr><td>약 76,089원 초과 ~ 97,828원 이하</td><td>70%가 68,480원 이하 → 90%로 재계산하지만 90%가 68,480원 초과 → 상한 적용</td><td>68,480원</td></tr>
+          <tr><td>약 76,089원 이하</td><td>70%가 68,480원 이하 → 90%도 68,480원 이하 → 최저임금액</td><td>85,600원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>제54조 제1항 본문은 "70%가 최저 보상기준의 80%보다 적거나 같으면 평균임금의 90%를 지급액으로 한다"고 하고, 단서는 "그 90%가 80%보다 많으면 80%를 지급액으로 한다"고 합니다. 제2항은 "제1항 본문에 따라 산정한 금액이 최저임금액보다 적으면 최저임금액을 지급액으로 한다"고 정합니다. 그래서 평균임금 70,000원인 사람은 85,600원을 받지만, 80,000원인 사람은 90%(72,000원)가 상한을 넘어 68,480원이 되는 구간이 생깁니다.</p>
+
+    <h2>61세 이상 감액 — 66/70부터 50/70까지</h2>
+    <p>휴업급여를 받는 근로자가 61세가 되면 그 이후의 휴업급여는 별표 1에 따라 줄어듭니다(제55조 본문). 70% 기준으로 받는 사람은 61세 66/70, 62세 62/70, 63세 58/70, 64세 54/70, 65세 이후 50/70입니다. 저소득 특례로 90%나 최저임금액을 받는 사람은 61세 86/90부터 65세 이후 70/90까지의 비율을 씁니다. 70% 기준 금액을 61세 66/70로 줄인 금액이 같은 나이의 80% 상한 감액액(68,480원 × 86/90 등)보다 적으면 후자를 적용합니다(별표 1 제1호 단서).</p>
+    <p>예외가 있습니다. 61세 이후에 취업 중인 사람이 업무상 재해로 요양하거나, 61세 전에 업무상 질병으로 장해급여를 받은 사람이 61세 이후 그 질병으로 최초로 요양하면 <b>요양을 시작한 날부터 2년 동안</b> 감액하지 않습니다(제55조 단서, 시행령 제51조).</p>
+
+    <h2>계산식 자세히 보기</h2>
+    <details>
+      <summary>휴업급여 계산 순서 열기</summary>
+      <p><b>① 평균임금</b> = 직접 입력하거나 최근 3개월 임금 총액 ÷ 총일수(원 미만 버림).</p>
+      <p><b>② 상한</b> = min(평균임금, 274,575원).</p>
+      <p><b>③ 기본 지급액</b> = 평균임금 × 70%. 이 값이 68,480원 이하이면 90%로 재계산하고, 90%가 68,480원을 넘으면 68,480원, 넘지 않으면 최저임금액 85,600원.</p>
+      <p><b>④ 고령 감액</b>(61세 이상, 감액 유예 아님): 70% 기준은 66/70·62/70·58/70·54/70·50/70, 90%·최저임금액 기준은 86/90·82/90·78/90·74/90·70/90. 70% 기준 금액이 80% 상한 감액액보다 적으면 80% 상한 감액액을 적용.</p>
+      <p><b>⑤ 1일 휴업급여</b> = ③·④의 결과를 원 미만 버림.</p>
+      <p><b>⑥ 총액</b> = 1일 휴업급여 × 휴업일수(3일 이내면 0원).</p>
+    </details>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>산재 휴업급여는 얼마인가요?</summary>
+        <p>업무상 사유로 부상당하거나 질병에 걸린 근로자가 요양으로 취업하지 못한 기간에 대해 1일당 평균임금의 70%를 지급합니다(산업재해보상보험법 제52조). 취업하지 못한 기간이 3일 이내이면 지급하지 않고, 4일 이상이면 첫 3일을 빼지 않고 전체 기간으로 계산합니다.</p>
+      </details>
+      <details>
+        <summary>2027년 최고·최저 보상기준은 얼마인가요?</summary>
+        <p>2027년 최고 보상기준 금액은 1일 274,575원, 최저 보상기준 금액은 1일 85,600원입니다(고용노동부고시 제2026-113호, 2027년 1월 1일부터 시행). 평균임금이 274,575원을 넘으면 그 금액으로 계산하므로 1일 휴업급여는 최대 192,202원입니다. 최저 보상기준은 휴업급여에서 평균임금을 끌어올리는 데 쓰지 않습니다(같은 법 제36조 제7항 단서).</p>
+      </details>
+      <details>
+        <summary>임금이 낮으면 휴업급여가 오르나요?</summary>
+        <p>평균임금의 70%가 최저 보상기준의 80%(2027년 68,480원) 이하이면 평균임금의 90%로 다시 계산합니다(제54조 제1항 본문). 90%가 68,480원을 넘으면 68,480원으로 제한하고(같은 항 단서), 68,480원 이하이면 최저임금액인 85,600원을 받습니다(제54조 제2항). 2027년에는 평균임금이 약 76,089원 이하이면 85,600원입니다.</p>
+      </details>
+      <details>
+        <summary>61세가 넘으면 휴업급여가 줄어드나요?</summary>
+        <p>61세가 되면 별표 1에 따라 61세는 66/70, 62세는 62/70, 63세는 58/70, 64세는 54/70, 65세 이후는 50/70로 줄어듭니다(제55조). 다만 61세 이후에 취업 중 업무상 재해로 요양하거나, 61세 전에 업무상 질병으로 장해급여를 받은 사람이 그 질병으로 처음 요양하면 요양을 시작한 날부터 2년 동안 감액하지 않습니다(시행령 제51조).</p>
+      </details>
+      <details>
+        <summary>평균임금은 어떻게 구하나요?</summary>
+        <p>평균임금은 사고가 난 날(질병은 진단으로 발생이 확정된 날) 이전 3개월 동안 지급된 임금 총액을 그 기간의 총일수로 나눈 금액입니다(근로기준법 제2조). 상여금과 연차휴가 미사용수당은 직전 1년간 받은 금액의 3/12을 더해 산입하고, 계산한 평균임금이 통상임금보다 적으면 통상임금을 평균임금으로 봅니다. 이 계산기의 3개월 임금 입력은 상여금을 빼지 않은 단순 나눗셈이므로 지급결정서의 평균임금으로 확인하세요.</p>
+      </details>
+    </div>
+
+    <h2>근거 자료와 기준일</h2>
+    <ul class="small">
+      <li>산업재해보상보험법 [시행 2026. 7. 1.] [법률 제21375호] 제36조(보험급여의 기준)·제52조(휴업급여)·제54조(저소득 근로자의 휴업급여)·제55조(고령자의 휴업급여)·별표 1 — <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%B0%EC%97%85%EC%9E%AC%ED%95%B4%EB%B3%B4%EC%83%81%EB%B3%B4%ED%97%98%EB%B2%95" target="_blank" rel="noopener noreferrer">국가법령정보센터</a></li>
+      <li>산업재해보상보험법 시행령 [시행 2027. 1. 1.] [대통령령 제37056호] 제26조·제51조(고령자 휴업급여의 감액지급 유예기간) — <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%B0%EC%97%85%EC%9E%AC%ED%95%B4%EB%B3%B4%EC%83%81%EB%B3%B4%ED%97%98%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9" target="_blank" rel="noopener noreferrer">국가법령정보센터</a></li>
+      <li>고용노동부고시 제2026-113호 「최고·최저 보상기준 금액」(2026. 12. 31., 최고 1일 274,575원·최저 1일 85,600원, 2027. 1. 1. 시행) — <a href="https://www.moel.go.kr/info/lawinfo/instruction/view.do?bbs_seq=20261201884" target="_blank" rel="noopener noreferrer">고용노동부</a></li>
+      <li>법제처 찾기 쉬운 생활법령정보 「산업재해보상보험Ⅱ(보험급여)」 저소득·고령자 휴업급여 예시(2026. 11. 15. 기준) — <a href="https://www.easylaw.go.kr/CSP/FileDownload.do?csmfldSeq=575&amp;flType=pdf&amp;onhunqnaYn=N" target="_blank" rel="noopener noreferrer">법제처</a></li>
+      <li>기준일: 2027년 1월 2일. 계산 결과는 참고용이며 실제 지급액과 일수는 근로복지공단의 결정에 따라 달라질 수 있습니다.</li>
+    </ul>
+
+    <h2>함께 보면 좋은 가이드</h2>
+    <div class="rel-links">
+      <a href="/guide/2027-minimum-wage-guide">2027 최저임금 10,700원 가이드</a>
+      <a href="/guide/four-insurance-net-salary-2027-guide">2027 4대보험 요율·실수령액</a>
+      <a href="/severance-pay-calculator">퇴직금·퇴직소득세 계산기</a>
+      <a href="/unemployment-benefit-calculator">실업급여(구직급여) 계산기</a>
+      <a href="/guide/unemployment-benefit-guide">실업급여 수급 조건 가이드</a>
+      <a href="/guide/retirement-pay-2027-guide">2027 퇴직금·퇴직연금 가이드</a>
+      <a href="/guide/durunuri-insurance-support-2027-guide">두루누리 사회보험료 지원</a>
+      <a href="/guide/job-change-exit-checklist-2027">이직·퇴사 체크리스트</a>
+      <a href="/calculator">계산기 허브 전체 보기</a>
+    </div>
+
+    <a class="cta-banner" href="/calculator">
+      <span class="ic" aria-hidden="true">🧮</span>
+      <span class="body"><b>다른 계산기도 한 화면에서</b><small>연말정산·급여·대출·복지까지 계산기를 카테고리별로 찾아보세요.</small></span>
+      <span class="go">허브 열기 →</span>
+    </a>
+  </article>
+
+  <!-- AdSense Slot: CALC02_BOTTOM_RESPONSIVE -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0">
+      <span>© 2027 AutoRich. All rights reserved.</span>
+      <span>계산 결과는 참고용이며 실제 세금·수익·권리 관계는 공식 기관 안내와 계약 조건에 따라 달라집니다.</span>
+    </div>
+    <div class="rel-links" style="margin-top:12px">
+      <a href="/">홈</a><a href="/calculator">계산기 허브</a><a href="/guide">가이드</a><a href="/about">소개</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  'use strict';
+  var CAP_AVG = 274575;      /* 2027 최고 보상기준 (고용노동부고시 제2026-113호) */
+  var MIN_STD = 85600;       /* 2027 최저 보상기준 = 최저임금액(10,700원 × 8시간) */
+  var LOW_LIMIT = 68480;     /* 최저 보상기준의 80% */
+  var MIN_WAGE_DAILY = 85600;
+  var AGE_NORMAL = {'61':[66,70], '62':[62,70], '63':[58,70], '64':[54,70], '65':[50,70]};
+  var AGE_LOW = {'61':[86,90], '62':[82,90], '63':[78,90], '64':[74,90], '65':[70,90]};
+
+  function krw(n){ return Math.round(n).toLocaleString('ko-KR')+'원'; }
+  function floorWon(x){ return Math.floor(x + 1e-7); }
+
+  function compute(input){
+    var mode = input.mode === 'earn' ? 'earn' : 'direct';
+    var avgRaw;
+    if(mode === 'earn'){
+      if(input.wage3m === '' || input.wage3m === null || input.wage3m === undefined || input.days3m === '' || input.days3m === null || input.days3m === undefined) return {error:'최근 3개월 임금 총액과 총일수를 입력하세요.'};
+      var w = Number(input.wage3m), d3 = Number(input.days3m);
+      if(!isFinite(w) || w < 0) return {error:'3개월 임금 총액은 0 이상 숫자로 입력하세요.'};
+      if(!isFinite(d3) || Math.floor(d3) !== d3 || d3 < 1 || d3 > 366) return {error:'그 기간의 총일수는 1~366 사이의 정수로 입력하세요.'};
+      avgRaw = Math.floor(w / d3);
+    } else {
+      if(input.avgWage === '' || input.avgWage === null || input.avgWage === undefined) return {error:'1일 평균임금을 입력하세요.'};
+      avgRaw = Number(input.avgWage);
+      if(!isFinite(avgRaw) || avgRaw < 0) return {error:'1일 평균임금은 0 이상 숫자로 입력하세요.'};
+      avgRaw = Math.floor(avgRaw);
+    }
+    if(input.days === '' || input.days === null || input.days === undefined) return {error:'휴업일수를 입력하세요.'};
+    var days = Number(input.days);
+    if(!isFinite(days) || Math.floor(days) !== days || days < 0) return {error:'휴업일수는 0 이상 정수로 입력하세요.'};
+    if(days > 3660) return {error:'휴업일수는 3,660일 이하로 입력하세요.'};
+    var ageKey = String(input.age || 'under60');
+    var isAged = AGE_NORMAL[ageKey] !== undefined;
+    var deferred = !!input.deferred;
+
+    var avgApplied = Math.min(avgRaw, CAP_AVG);
+    var capped = avgRaw > CAP_AVG;
+
+    var branch, dailyRaw;
+    if(avgApplied * 7 <= LOW_LIMIT * 10){
+      if(avgApplied * 9 > LOW_LIMIT * 10){ branch = 'low-cap'; dailyRaw = LOW_LIMIT; }
+      else { branch = 'low-min'; dailyRaw = MIN_WAGE_DAILY; }
+    } else {
+      branch = 'normal'; dailyRaw = avgApplied * 7 / 10;
+    }
+
+    var ageApplied = false, ageFromThird = false;
+    if(isAged && !deferred){
+      ageApplied = true;
+      var rn = AGE_NORMAL[ageKey], rl = AGE_LOW[ageKey];
+      if(branch === 'normal'){
+        var a1 = dailyRaw * rn[0] / rn[1];
+        var a3 = LOW_LIMIT * rl[0] / rl[1];
+        if(a1 < a3){ dailyRaw = a3; ageFromThird = true; } else { dailyRaw = a1; }
+      } else if(branch === 'low-min'){
+        dailyRaw = dailyRaw * rl[0] / rl[1];
+      } else {
+        dailyRaw = LOW_LIMIT * rl[0] / rl[1];
+      }
+    }
+    var daily = floorWon(dailyRaw);
+    var payableDays = days <= 3 ? 0 : days;
+    var payable = daily * payableDays;
+    return {mode:mode, avgRaw:avgRaw, avgApplied:avgApplied, capped:capped, branch:branch, daily:daily,
+      days:days, payableDays:payableDays, payable:payable, ageKey:ageKey, isAged:isAged, deferred:deferred,
+      ageApplied:ageApplied, ageFromThird:ageFromThird};
+  }
+  window.__autorichLeavePay = {compute: compute};
+
+  var $ = function(id){ return document.getElementById(id); };
+  var els = {avgMode:$('avgMode'), avgWage:$('avgWage'), wage3m:$('wage3m'), days3m:$('days3m'), days:$('days'), ageBand:$('ageBand'), deferred:$('deferred')};
+  var DEFAULTS = {avgMode:'direct', avgWage:'150000', wage3m:'9000000', days3m:'90', days:'30', ageBand:'under60', deferred:false};
+  var lastText = '';
+  function setText(id, v){ var e=$(id); if(e) e.textContent = v; }
+
+  function branchLabel(b){
+    if(b === 'low-cap') return '저소득 — 90% 재계산 후 최저 보상기준 80% 상한 (68,480원)';
+    if(b === 'low-min') return '저소득 — 최저임금액 (85,600원)';
+    return '평균임금 × 70%';
+  }
+  function ageLabel(r){
+    if(!r.isAged) return '해당 없음 (60세 이하)';
+    if(r.deferred) return '감액 유예 (시행령 제51조, 요양 시작일부터 2년)';
+    var rn = AGE_NORMAL[r.ageKey], rl = AGE_LOW[r.ageKey];
+    var base = (r.branch === 'normal') ? (rn[0]+'/'+rn[1]) : (rl[0]+'/'+rl[1]);
+    var txt = r.ageKey + (r.ageKey === '65' ? '세 이후' : '세') + ' 감액 ' + base;
+    if(r.ageFromThird) txt += ' (더 낮은 80% 상한 감액액 ' + rl[0] + '/' + rl[1] + ' 적용)';
+    return txt;
+  }
+
+  function render(){
+    var mode = els.avgMode.value;
+    $('avgWageWrap').hidden = (mode === 'earn');
+    $('earnWrap').hidden = (mode !== 'earn');
+    var r = compute({mode:mode, avgWage:els.avgWage.value, wage3m:els.wage3m.value, days3m:els.days3m.value,
+      days:els.days.value, age:els.ageBand.value, deferred:els.deferred.checked});
+    var hero=$('hero'), badge=$('verdictBadge'), note=$('verdictNote');
+    if(r.error){
+      hero.className='result-hero warn'; setText('benefitValue','—'); setText('heroSub', r.error);
+      badge.className='badge warn'; badge.textContent='입력 확인'; note.className='note warn'; note.textContent=r.error;
+      lastText='';
+      return;
+    }
+    setText('rowAvgRaw', krw(r.avgRaw) + (r.mode === 'earn' ? ' (3개월 임금 ÷ 총일수)' : ''));
+    setText('rowAvgApplied', krw(r.avgApplied) + (r.capped ? ' — 최고 보상기준 274,575원 적용' : ''));
+    setText('rowBranch', branchLabel(r.branch));
+    setText('rowAge', ageLabel(r));
+    setText('rowDaily', krw(r.daily));
+    setText('rowDays', r.payableDays === 0 ? ('0일 (휴업 ' + r.days + '일 — 3일 이내 미지급)') : (r.payableDays + '일'));
+    setText('rowTotal', krw(r.payable));
+
+    if(r.payableDays === 0){
+      hero.className='result-hero warn';
+      setText('benefitValue', '0원');
+      setText('heroSub', '취업하지 못한 기간이 ' + r.days + '일(3일 이내) — 지급 대상이 아닙니다');
+      badge.className='badge warn'; badge.textContent='3일 이내 — 휴업급여 지급 대상 아님';
+      note.className='note warn';
+      note.textContent='요양으로 취업하지 못한 기간이 3일 이내이면 휴업급여를 지급하지 않습니다(산재보험법 제52조 단서). 4일 이상이면 첫 3일을 빼지 않고 전체 기간을 계산합니다.';
+      lastText='';
+      return;
+    }
+    hero.className='result-hero';
+    setText('benefitValue', krw(r.payable));
+    setText('heroSub', '1일 ' + krw(r.daily) + ' × ' + r.payableDays + '일 · 평균임금 ' + krw(r.avgApplied) + (r.avgApplied !== r.avgRaw ? ' (상한 적용)' : ''));
+    badge.className='badge ok';
+    badge.textContent = krw(r.daily) + ' × ' + r.payableDays + '일 = ' + krw(r.payable);
+    note.className = (r.branch === 'low-cap' ? 'note warn' : 'note');
+    var msg = '';
+    if(r.branch === 'low-cap'){
+      msg = '평균임금의 70%가 최저 보상기준의 80%(68,480원) 이하여서 90%로 다시 계산했지만, 90%가 68,480원을 넘어 상한 68,480원을 적용했습니다(제54조 제1항 단서). 이 구간은 평균임금이 조금 더 높은 사람보다 1일 금액이 적을 수 있습니다.';
+    } else if(r.branch === 'low-min'){
+      msg = '평균임금의 70%와 90%가 모두 68,480원 이하라 최저임금액 85,600원(2027년 최저임금 10,700원 × 8시간)을 1일 지급액으로 적용했습니다(제54조 제2항).';
+    } else {
+      msg = '평균임금의 70%를 적용했습니다(산재보험법 제52조). 평균임금은 사고 전 3개월 임금 총액을 그 기간의 총일수로 나눈 금액이고, 2027년 최고 보상기준은 1일 274,575원입니다.';
+    }
+    if(r.capped) msg += ' 입력한 평균임금이 최고 보상기준 274,575원을 넘어 그 금액으로 계산했습니다.';
+    if(r.ageApplied) msg += ' 61세 이상은 별표 1에 따라 감액했고, 61세 이후 취업 중 재해 등은 시행령 제51조에 따라 2년간 감액하지 않습니다.';
+    if(r.deferred && r.isAged) msg += ' 감액 유예를 선택해 별표 1을 적용하지 않았습니다(요양 시작일부터 2년).';
+    note.textContent = msg;
+    lastText = '산재 휴업급여: 1일 ' + krw(r.daily) + ' × ' + r.payableDays + '일 = ' + krw(r.payable) + ' (평균임금 ' + krw(r.avgApplied) + ', ' + branchLabel(r.branch) + ')';
+  }
+
+  Object.keys(els).forEach(function(k){
+    els[k].addEventListener('input', render);
+    els[k].addEventListener('change', render);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#presets button'), function(b){
+    b.addEventListener('click', function(){
+      els.avgMode.value = b.getAttribute('data-mode');
+      els.avgWage.value = b.getAttribute('data-avg') || DEFAULTS.avgWage;
+      els.wage3m.value = b.getAttribute('data-wage') || DEFAULTS.wage3m;
+      els.days3m.value = b.getAttribute('data-d3') || DEFAULTS.days3m;
+      els.days.value = b.getAttribute('data-days');
+      els.ageBand.value = b.getAttribute('data-age');
+      els.deferred.checked = b.getAttribute('data-def') === '1';
+      render();
+    });
+  });
+  $('resetBtn').addEventListener('click', function(){
+    els.avgMode.value = DEFAULTS.avgMode; els.avgWage.value = DEFAULTS.avgWage; els.wage3m.value = DEFAULTS.wage3m;
+    els.days3m.value = DEFAULTS.days3m; els.days.value = DEFAULTS.days; els.ageBand.value = DEFAULTS.ageBand;
+    els.deferred.checked = DEFAULTS.deferred; render();
+  });
+  $('copyBtn').addEventListener('click', function(){
+    if(navigator.clipboard && lastText){ navigator.clipboard.writeText(lastText).then(function(){ $('copyBtn').textContent='복사됨'; setTimeout(function(){ $('copyBtn').textContent='결과 복사'; }, 1400); }); }
+  });
+  var nt=document.querySelector('.nav-toggle');
+  if(nt){ nt.addEventListener('click', function(){ var n=document.querySelector('.nav'); if(!n) return; var open=n.classList.toggle('open'); nt.setAttribute('aria-expanded', open ? 'true':'false'); }); }
+  render();
+})();
+</script>
+</body>
+</html>
